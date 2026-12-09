@@ -1,0 +1,45 @@
+# widdershins
+
+*observers, clocks, and improper motion*
+
+A walker leaves home, reverses at one of two stations, and comes back. You hear one tick. Did the walker visit station 2?
+
+| Private path | Sound at return | Terminal display (station, cycles, moves) | Visited 2? |
+| --- | --- | --- | --- |
+| $0\to1\to0$ | tick | $(0,1,2)$ | no |
+| $0\to2\to0$ | tick | $(0,1,2)$ | yes |
+
+You can count both moves and still owe opposite answers. Give the walker a latch that sets on visiting 2. If its value travels with the return tick, you can answer on receipt. The latch has to survive the trip home. [Run the excursions](experiments/reciprocal_returns.py) · [Read the checked impossibility proof](formal/Widdershins/Returns.lean)
+
+**What can a continuation make available that was not independently supplied—and what must remain recognizable for that new reference to support the next act?**
+
+We study an arithmetic procedure together with its observation, its clock, and its terminal predicate, written $\mathcal E=(P,O,K,\Phi)$. A reference has an owner, a construction and a permitted use. In a triangle circuit, a receiver given two labelled points in an oriented chart can locate all three local fixed points from the first measured segment. In a reflected equilateral pair, a receiver can have the centre in hand and still need a sighting to name the next vertex.
+
+**What relations does one tick certify, and what work between ticks keeps those relations available for the next certification?** A clock in this investigation earns its tick by departing, reversing and returning. The runner of a simulation can see many private acts between deliveries. A listener can count only what its interface supplies. [Programme and observation model](notes/programme.md) · [Clocks and references](notes/clocks-and-references.md)
+
+## Try a question
+
+| Question | Executable | Argument |
+| --- | --- | --- |
+| Did the returning walker visit 2? | [Two excursions](experiments/reciprocal_returns.py) | [Reports and latches](notes/clocks-and-references.md#two-excursions) |
+| Where are the local fixed points? Which label comes next after reflection? | [Exact triangle comparisons](experiments/triangle_continuation.py) | [Point construction and planar control](notes/three-point-construction.md) |
+| What does one halt signal tell a listener? | [Doubling loop](experiments/affine_halt.py) | [Affine traces and their domains](notes/affine-and-logarithmic.md#the-doubling-loop) |
+| How can one carry tape give deadlines 5 and 17? Who posts before the gate closes? | [Carry and gate replays](experiments/carry_deadlines.py) | [Two deadlines and a race](notes/clocks-and-references.md#one-tape-two-deadlines) |
+| Which logarithmic phase survives a crossing report? | [Harmonic crossings and return wheel](experiments/harmonic_reports.py) | [Averages and crossings](notes/affine-and-logarithmic.md#one-deterministic-sequence) |
+
+## Reproduce
+
+Install Git, Python 3.9 or newer, and Elan with its `lean` and `lake` commands on your path. The first full check fetches the pinned Lean toolchain, public Git dependencies and public compiled Mathlib modules. The Python experiments use the standard library. [Elan release used in CI](https://github.com/leanprover/elan/releases/tag/v4.4.0) · [Pinned Linux setup](.github/workflows/check.yml)
+
+```sh
+git clone --recurse-submodules https://github.com/Protonk/widdershins.git
+cd widdershins
+python3 experiments/reciprocal_returns.py
+./scripts/check.sh
+```
+
+For an existing clone, initialize the source with `git submodule update --init upstream/landfall`. The check verifies the gitlink and dependency revisions, runs exact regressions, builds both Lean targets, replays the local modules and the two named upstream carry modules with `leanchecker`, and checks documentation links. Build products live under `.build/`. The submodule supplies source through local links and stays read-only. [Check command](scripts/check.sh) · [Build layout](scripts/build_view.sh)
+
+[Proof and experiment status](STATUS.md) identifies the kernel results, paper proofs and open constructions. [Source ledger](SOURCES.md) records the revisions, hypotheses and uses. [Contributor instructions](AGENTS.md) give the rules for extending an experiment.
+
+**What does a continuation make available, and what must survive so that someone can legitimately continue from it?**

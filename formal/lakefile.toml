@@ -1,0 +1,14 @@
+name = "widdershins"
+version = "0.1.0"
+defaultTargets = ["Widdershins", "Clients"]
+
+[[require]]
+name = "landfall"
+path = "../upstream/landfall/formal"
+
+[[lean_lib]]
+name = "Widdershins"
+
+[[lean_lib]]
+name = "Clients"
+globs = ["Clients.+"]

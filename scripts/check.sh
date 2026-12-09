@@ -1,0 +1,29 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+python3 scripts/check_pins.py
+python3 -m unittest discover -s tests -v
+sh scripts/build_view.sh
+(
+    cd .build/formal
+    export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-3}"
+    # A large import closure can exceed the default macOS soft descriptor limit.
+    soft=$(ulimit -Sn)
+    hard=$(ulimit -Hn)
+    if [ "$soft" != unlimited ] && [ "$soft" -lt 16384 ]; then
+        if [ "$hard" = unlimited ] || [ "$hard" -ge 16384 ]; then ulimit -Sn 16384; fi
+    fi
+    lean --version | python3 -c 'import sys; s=sys.stdin.read(); print(s.strip()); sys.exit("version 4.33.1," not in s)'
+    lake exe cache get Mathlib.Analysis.SpecialFunctions.Log.Base Mathlib.Analysis.SpecialFunctions.Pow.Real \
+        Mathlib.Data.Complex.Basic Mathlib.Data.List.Induction Mathlib.Data.Rat.Defs Mathlib.Data.Real.Basic \
+        Mathlib.NumberTheory.Real.Irrational Mathlib.Order.Fin.Basic Mathlib.Tactic.FieldSimp \
+        Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity \
+        Mathlib.Tactic.Ring Mathlib.Topology.Algebra.Group.SubmonoidClosure Mathlib.Topology.Instances.AddCircle.DenseSubgroup
+    python3 ../../scripts/check_pins.py --resolved
+    lake --wfail build Widdershins Clients
+    # Each replay gets its own process so large imported environments are released.
+    lake env sh -ec 'for module do leanchecker -v "$module"; done' sh \
+        Widdershins.Observation Widdershins.Returns Widdershins.Landfall \
+        Clients.Observation Clients.Carry Arithmetic.CarryClock Arithmetic.CarryCells
+)
+python3 scripts/check_links.py

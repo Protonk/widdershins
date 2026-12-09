@@ -1,0 +1,3 @@
+[submodule "upstream/landfall"]
+	path = upstream/landfall
+	url = https://github.com/Protonk/landfall.git

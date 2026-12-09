@@ -1,0 +1,37 @@
+# What is available at the next act?
+
+What can a continuation make available that was not independently supplied—and what must remain recognizable for that new reference to support the next act?
+
+Write $\mathcal E=(P,O,K,\Phi)$. The procedure $P$ specifies legal transitions. The observation $O$ specifies initial holdings and deliveries to a particular receiver. The clock $K$ has its own state and earns a report by its stated rule. The terminal predicate $\Phi$ names a proposition about a history or an available operation. These roles may be implemented by different participants. Write down the coupling before relating their counts. [Worked return](../README.md) · [Clock protocols](clocks-and-references.md)
+
+## What enters a record
+
+A finite legal history has an initial holding $u$, an allowed initial state and a sequence of allowed transitions. A private state may contain procedure registers, clock phase and latches, and references retained by the producer. Each transition carries either a deliverable event or silence. The receiver separately has its memory and the sequence $w$ of events actually delivered. Its public record is $(u,w)$. Silence appends nothing. A blank appends a symbol, even if the symbol contains no payload. Count the list of blanks and one has learned how many were delivered.
+
+The checked model indexes a path by its first and last states. A transition relation may restrict the event as well as the next state. The observer initializes memory from $u$, runs a deterministic, terminating local routine, then receives and processes each delivered event in order, settling again after each. Counting, remembering a latch carried by a report, or performing a finite calculation on memory can all fit here. Autonomous computation uses instructions and local work. A separately advancing observer, random draw, timeout, read of a register or fresh sighting requires a transition or input policy of its own. [History, deterministic observer and decoder](../formal/Widdershins/Observation.lean)
+
+## When an answer factors
+
+Fix the family $H$ of legal histories for the question. Define $h\sim_O h'$ when their public records agree, including the initial holding. An answer $a:H\to A$ factors as $d\circ O$ on reachable records exactly when it agrees on every such pair. In one direction apply $d$ to equal records. In the other, for each reached record choose a history producing it and take its answer. Constancy makes the value independent of that choice. The construction covers an empty history family or answer type without choosing a default for an impossible record. Lean uses classical choice here. An executable decoder also needs an algorithm on the chosen representation. [Checked theorem `factors_iff`](../formal/Widdershins/Observation.lean)
+
+If initial holdings already contain different input bits, equal empty event lists do not identify the histories. If a decoder can inspect a private latch, the two-path return puzzle becomes solvable by that additional read. Reachability matters even for empty sets. With no histories, no answers and one syntactically valid record, the empty decoder works on the reached records. No function from the singleton into the empty answer set exists. [Return witness](clocks-and-references.md#two-excursions)
+
+For an effectivity test, take the record to be a program's code and the answer its eventual halting bit on empty input. Identity records have singleton fibers. Suppose there were an algorithm for the answers. From a program $p$ and input $x$, compile a program that runs $p(x)$ from empty input. The algorithm would then decide halting for arbitrary pairs. Write a program $D(p)$ which loops if the decider predicts that $p(p)$ halts and halts otherwise. Applying $D$ to its own code contradicts either prediction.
+
+## Constructing a reference
+
+For a deterministic constructor $g$, the record $(r,g(r))$ has precisely the fibers of $r$. Projection recovers the old record, and equality of inputs gives equality of constructed references. Throwing away $r$ may lose information. Asking for an extra measurement changes $r$.
+
+For example, a receiver knows labelled integer endpoints $a,b$ on a line. Its reflection instruction accepts a midpoint handle. Its slot starts empty. Construct and store $s=a+b$ with a certificate that $s$ is twice the midpoint. The instruction now maps $x$ to $s-x$ and in particular sends $a$ to $b$. Even an odd sum works. The receiver has gained a usable instruction operand through local arithmetic alone. Availability of the handle can end this task. A triangle receiver instead measures a transported directed segment, then computes three fixed points from the extended record. [Checked midpoint and derived-record results](../formal/Widdershins/Observation.lean) · [Triangle protocol](three-point-construction.md#when-the-first-report-suffices)
+
+## What it means to stop
+
+At a public prefix $r$, consider every legal history that could still be occurring with those holdings and that visible prefix. A verdict is justified when all such possibilities agree on it. Include possible futures when the question concerns an eventual outcome. A controller can delay a justified verdict, or wait indefinitely. An issued verdict can sit in a queue. Receiving its delivery is a further event. In the excursion, reaching 2 makes the visit true. The stored bit can certify it to its owner. The controller waits for home and the listener learns it only on delivery of the flagged tick.
+
+A gate can supply an external stop. In the shared-peg example Eve's third later halving closes it, the peg samples what Alice has posted and a referee may read the result. A reader given only Alice’s and Eve’s private arithmetic transcripts lacks that peg reading. A harness that reads the first 17 carries can stop recording at 17 while the walk continues. Exhausting a file of 17 entries establishes the end of that file. Either event needs an explicit machine signal to serve as a reported halt. [Gate schedules and arithmetic counts](clocks-and-references.md#the-closing-gate)
+
+Compare procedures along four separate promises. For a hidden bit $b$, a producer can always store final value $b$ and give its receiver a single unlabelled halt in both cases. That preserves the private answer while losing the existence of a justified readout. Deliver $b$ eventually in each implementation, once as the first report and once after a public `ready` common to both bits. Both now justify stopping, at report 1 and report 2 respectively. Finally insert a silent reversal before sending the same first bit. Both stop at the first report while their internal work differs. Transfers of first justified stops need a correspondence of compatible prefixes in report order. Timing or work needs a cost model and a schedule in addition.
+
+## What remains to construct
+
+One free point, two points with an axis, and three points with competing routes motivate a question about retained comparisons. The proposed toroidal organization still needs independent cyclic comparisons and a verified joining rule. The planar control exposes one exact failure of a shared central role. The reflected pair exposes a separate failure in naming the next act. We leave the meaning of *improper motion* to further examples that specify what their participants can recognize. [Three-point investigation](three-point-construction.md) · [Current status](../STATUS.md)
