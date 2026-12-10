@@ -45,6 +45,36 @@ theorem walk_append (r : Rule) (x : Point) (u v : List Move) :
   | nil => simp [walk]
   | cons m ms ih => simp [walk, ih, Nat.add_assoc]
 
+section
+open Fin.NatCast
+
+/-- A rim step spends one mark at fixed centre. A row step holds the rim fixed. -/
+theorem circuit_positions (r : Rule) (p h : Setting) (n : ℕ) :
+    (walk r (p, h) (List.replicate n .right)).1 = (p + (n : Setting), h) ∧
+    (walk r (p, h) (List.replicate n .up)).1 = (p, h + (n : Setting)) := by
+  induction n generalizing p h with
+  | zero => simp [walk]
+  | succ n ih =>
+    simp only [List.replicate_succ, walk, step, Nat.cast_succ]
+    rw [(ih (p + 1) h).1, (ih p (h + 1)).2]
+    constructor <;> congr 1 <;> ac_rfl
+
+/-- Starting anywhere on the marked torus, each coordinate first returns after twelve steps. -/
+theorem circuit_returns (r : Rule) (p h : Setting) (n : ℕ) :
+    ((walk r (p, h) (List.replicate n .right)).1 = (p, h) ↔ 12 ∣ n) ∧
+    ((walk r (p, h) (List.replicate n .up)).1 = (p, h) ↔ 12 ∣ n) := by
+  obtain ⟨rim, rows⟩ := circuit_positions r p h n
+  simp [rim, rows, Fin.natCast_eq_zero]
+
+/-- At a fixed rim position the hand retreats one mark for each row increase. -/
+theorem hand_after_row_steps (r : Rule) (p h : Setting) (n : ℕ) :
+    reading .hand (walk r (p, h) (List.replicate n .up)).1 =
+      reading .hand (p, h) - (n : Setting) := by
+  rw [(circuit_positions r p h n).2]
+  simp [reading, sub_add_eq_sub_sub]
+
+end
+
 def cardWalk (c : Card) : List Move :=
   c.credits.flatMap (fun n => List.replicate n .right)
 
@@ -99,6 +129,9 @@ theorem read_rule (x : Point) :
   rw [(up_twelve p h).1, (up_twelve p h).2]
   simp
 
+#print axioms circuit_positions
+#print axioms circuit_returns
+#print axioms hand_after_row_steps
 #print axioms card_laps
 #print axioms same_cards
 #print axioms little_squares

@@ -15,12 +15,14 @@ sh scripts/build_view.sh
         if [ "$hard" = unlimited ] || [ "$hard" -ge 16384 ]; then ulimit -Sn 16384; fi
     fi
     lean --version | python3 -c 'import sys; s=sys.stdin.read(); print(s.strip()); sys.exit("version 4.33.1," not in s)'
+    # The frozen carry clock declares its own Mathlib prerequisites.
+    clock_imports=$(awk '$1 == "import" && $2 ~ /^Mathlib[.]/ {print $2}' ../upstream/landfall/formal/Arithmetic/CarryClock.lean)
     lake exe cache get Mathlib.Analysis.SpecialFunctions.Log.Base Mathlib.Analysis.SpecialFunctions.Pow.Real \
         Mathlib.Data.Complex.Basic Mathlib.Data.ZMod.Basic Mathlib.Data.List.Induction Mathlib.Data.Fintype.Card Mathlib.Data.Fintype.Prod Mathlib.Data.Rat.Defs Mathlib.Data.Rat.Floor Mathlib.Data.Real.Basic \
         Mathlib.Algebra.BigOperators.Ring.Nat Mathlib.Algebra.GCDMonoid.Finset Mathlib.Algebra.Order.Archimedean.Basic Mathlib.Data.Nat.Factorization.Basic \
-        Mathlib.NumberTheory.Harmonic.Defs Mathlib.NumberTheory.Real.Irrational Mathlib.Order.Fin.Basic Mathlib.Tactic.FieldSimp \
+        Mathlib.NumberTheory.Harmonic.Defs Mathlib.Order.Fin.Basic Mathlib.Tactic.FieldSimp \
         Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity \
-        Mathlib.Tactic.Ring Mathlib.Topology.Algebra.Group.SubmonoidClosure Mathlib.Topology.Instances.AddCircle.DenseSubgroup
+        Mathlib.Tactic.Ring $clock_imports
     python3 ../../scripts/check_pins.py --resolved
     lake --wfail build Widdershins Clients
     # Each replay gets its own process so large imported environments are released.
