@@ -15,7 +15,7 @@ sh scripts/build_view.sh
     fi
     lean --version | python3 -c 'import sys; s=sys.stdin.read(); print(s.strip()); sys.exit("version 4.33.1," not in s)'
     lake exe cache get Mathlib.Analysis.SpecialFunctions.Log.Base Mathlib.Analysis.SpecialFunctions.Pow.Real \
-        Mathlib.Data.Complex.Basic Mathlib.Data.List.Induction Mathlib.Data.Fintype.Card Mathlib.Data.Fintype.Prod Mathlib.Data.Rat.Defs Mathlib.Data.Rat.Floor Mathlib.Data.Real.Basic \
+        Mathlib.Data.Complex.Basic Mathlib.Data.ZMod.Basic Mathlib.Data.List.Induction Mathlib.Data.Fintype.Card Mathlib.Data.Fintype.Prod Mathlib.Data.Rat.Defs Mathlib.Data.Rat.Floor Mathlib.Data.Real.Basic \
         Mathlib.Algebra.BigOperators.Ring.Nat Mathlib.Algebra.GCDMonoid.Finset Mathlib.Algebra.Order.Archimedean.Basic Mathlib.Data.Nat.Factorization.Basic \
         Mathlib.NumberTheory.Harmonic.Defs Mathlib.NumberTheory.Real.Irrational Mathlib.Order.Fin.Basic Mathlib.Tactic.FieldSimp \
         Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity \
@@ -30,6 +30,7 @@ sh scripts/build_view.sh
         Widdershins.CreditSession Widdershins.HarmonicSession Widdershins.ReciprocalBlock \
         Widdershins.HarmonicCells Widdershins.HarmonicHome Widdershins.HarmonicVisits \
         Widdershins.HarmonicWire Clients.Predetermined Widdershins.Closure Clients.Closure \
+        Widdershins.Tiles Widdershins.Spokes Clients.Tiles \
         Arithmetic.CarryClock Arithmetic.CarryCells
 )
 python3 scripts/check_links.py
