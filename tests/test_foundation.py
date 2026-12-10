@@ -188,6 +188,28 @@ class HarmonicTests(unittest.TestCase):
         self.assertEqual((), wheel.spend(0))
         self.assertEqual((0, False, 1), (wheel.position, wheel.returning, wheel.cycles))
 
+    def test_second_return_receipt_after_spending_term_four(self):
+        wheel = harmonic.Wheel()
+        for n in range(1, 4):
+            wheel.spend(Q(1, n))
+        receipts = wheel.spend(Q(1, 4))
+        self.assertEqual((Q(1, 12),), receipts)
+        self.assertEqual((2, Q(1, 12)), (wheel.cycles, wheel.phase))
+
+    def test_several_returns_in_one_spend(self):
+        wheel = harmonic.Wheel()
+        receipts = wheel.spend(Q(5, 2))
+        self.assertEqual((Q(3, 2), Q(1, 2)), receipts)
+        self.assertEqual((2, Q(1, 2), True), (wheel.cycles, wheel.phase, wheel.returning))
+
+    def test_negative_credit_preserves_state(self):
+        wheel = harmonic.Wheel()
+        wheel.spend(Q(7, 4))
+        before = (wheel.position, wheel.returning, wheel.cycles)
+        with self.assertRaises(ValueError):
+            wheel.spend(Q(-1, 4))
+        self.assertEqual(before, (wheel.position, wheel.returning, wheel.cycles))
+
 
 if __name__ == "__main__":
     unittest.main()
