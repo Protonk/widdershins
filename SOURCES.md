@@ -43,3 +43,9 @@ At the pinned Mathlib revision, `harmonic_zero` and `harmonic_succ` give the rat
 ## Questions behind the closed diagram
 
 The *Back Where?* brief carries forward three questions. Can a receiver reconstruct a discarded coordinate? Can a stop rule meet every play exactly once? What does a sum over matched internal labels count? The circles audit supplies an earlier example of discarded scale. The programme distinguishes a sound verdict, its issuance and its delivery. Here the end of a scheduled lap supplies a once-per-play boundary, and the finite trace expansion counts legal wheel labellings by their reports. The local proofs and counting tables supply the evidence for this construction. [Discarded scale](#historical-sources) · [Stopping questions](notes/programme.md#what-it-means-to-stop) · [Matched labels](notes/closed-diagrams.md#summing-over-the-joined-labels)
+
+## Sources for the two joined edges
+
+For the figure review, Adam Hyland's *Note on the Frequency of Leading Digits* (1 June 2026), §2, locates the seam at $0\equiv1$ after passing to a reading modulo one. In *Euclidean geometry in the asymptotic spectrum of tensors* (OpenAI, 24 November 2026), Figure 1 tracks which sites carry the same index. These prompted the checks that a row returns to itself and that the same centre label persists along its whole journey.
+
+R. Telgársky's *Topological games: on the 50th anniversary of the Banach–Mazur game* (1987), p. 251, describes Blackwell's designated stopping prefixes. We used that question to distinguish the unique delivered tick of each lap from its subsequent acknowledgement, including the zero-balance case. The exact prefix table is from the local executor. [Pausing the lap](notes/closed-diagrams.md#pausing-the-covered-lap-at-a-delivery)

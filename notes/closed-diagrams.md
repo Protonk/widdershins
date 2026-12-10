@@ -71,3 +71,19 @@ For a triple $(i,j,k)$ the three cut settings in increasing order are $0,k,12-i$
 | Fixed pairs | 3 | 48 | 310 | 864 | 1110 | 600 | 90 |
 
 Use $(6,4,2)$ first. When the tick is on leg two, Dido departs the second card at eight, giving $(8,2,2)$. Otherwise she departs at the marked two, giving $(2,2,8)$. Both branches ask a fresh question of the same setting. Ordinary reports give only three outcomes per lap, hence at most nine histories even with adaptive departure. With home reported, the two-lap decoder has twelve distinct rows. Dido sees only the two wires, parses and compresses the words, and names the setting on second completion. The harness can inspect Alice's phase and cycle count at both boundaries. [Checked strategy and lower bounds](../formal/Widdershins/Dial.lean) · [Three evaluations and exhaustive fixed pairs](../experiments/closed_diagrams.py)
+
+## Pausing the covered lap at a delivery
+
+Start idle at any of the twelve settings. For this experiment Dido supplies $6,4,2$ in twelfths and keeps the ordered wire prefix. Alice alone can inspect the phase, the stage and the unspent credit. At each delivery the trace harness samples the executor before resumption. Its unrolled coordinate $p$ is the credit admitted so far less the outstanding balance. Reading a directed spoke from centre $h$ to rim $p$ gives $a=p-h$ modulo twelve. For the first positive return we display the departure residue $h=0$ on row twelve.
+
+| Delivered prefix | Compatible $(p,h)$ in twelfths | Hand readings in the same row order |
+| --- | --- | --- |
+| Empty | $(0,h)$ for $h=1,\ldots,12$ | $11,10,\ldots,0$ |
+| Away | $(6,h)$ for $h=7,\ldots,12$ | $11,10,9,8,7,6$ |
+| Away, tick | $(7,7),(8,8),(9,9),(10,10)$ | $0,0,0,0$ |
+| Away, tick, away | $(10,7),(10,8),(10,9)$ | $3,2,1$ |
+| Away, tick, away, away | $(12,7),(12,8),(12,9)$ | $5,4,3$ |
+
+At the sound the outstanding balances are $3,2,1,0$. All four executors have delivered a tick and are waiting to resume. Row ten resumes with zero credit, goes to acknowledgement due, then delivers home. Rows seven and nine both give the entire displayed away-ending wire. Consequently any observer with equal public holdings has equal memory on those two histories. The once-per-lap stop can be defined on every play as the prefix ending at its first delivered tick. Its leg and earlier acknowledgements vary across plays. [Delivered-prefix experiment](../experiments/dial_pauses.py) · [Wheel states and observer client](../formal/Clients/DialPauses.lean)
+
+On one lap Alice's $h$ is constant. Varying $h$ at fixed $p$ compares different entries to the experiment. Each of the twelve rows closes horizontally at $p=12$, and the set of possible $h$ is cyclic. For the continuous display, extend both readings to real turns. The quotient of the unit square by opposite-edge translations is $(\mathbb R/\mathbb Z)^2$. Subtraction descends to a well-defined hand reading on this quotient. Home is the diagonal. The quotient argument and the interpolated surface are the paper construction. The finite prefix and hand claims are checked independently by the wheel and the kernel.
