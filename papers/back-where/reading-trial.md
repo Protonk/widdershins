@@ -40,3 +40,5 @@ The corrected PDF was on public main before the readings began. Twelve fresh Sol
 All 12 Sol readers completed their assigned calculations or traces. Six Luna readers completed every part and twelve produced partial answers. Excusing the missing credit-update instruction in L05 and L06 gives eight Luna readers who completed every scorable part. Recognition of a citation or diagram earned no credit. The groups saw different tasks and different material. These are observations from model readers. Human table play, including the proposed pencil spaces, remains untested in this trial.
 
 The evidence file gives each reader’s model, exact questions and answers, and the page and rectangle for each crop. The Sol input can be recovered with `pdftotext -layout back-where.pdf full.txt` from the edition linked above. [Packets and 34 responses](reader-evidence.jsonl)
+
+The next edition added pencil spaces for the tick and revised the closing reply. Fresh readers tried the earlier and revised sheets with the decoder withheld through both laps. [Follow-up report](reading-followup.md)

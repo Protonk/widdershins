@@ -23,6 +23,8 @@ The print check reads the supplied PDF. On sheets 6a–6b it locates the axes fr
 
 ## Reader tests
 
+The playable sheet now has three pencil spaces for each lap. In a follow-up tryout, all four readers playing both parts from the final card named the right second departure. Two recorded both reports correctly before seeing the key. In a separate game the reader playing Dido named EIGHT and submitted the three credits for TWO. The report follows both kinds of play, the closing reply and the two-finger pause. [Follow-up reading report](reading-followup.md) · [Questions, crops and responses](reader-followup.jsonl)
+
 After the Landfall-style edition was published, twelve Sol readers worked from its complete plain text and eighteen Luna readers tried individual puzzles. Both readers playing sheet 8 restored Alice's mark and used the lookup correctly on a separate example, yet chose the wrong second departure in their own play. The report traces each mistake to the first lap and records the other passages readers had to reread. [Reading trial](reading-trial.md) · [Questions and answers](reader-evidence.jsonl)
 
 In an earlier trial, one fresh AI reader saw only the reading-size image of the playable sheet. It recovered all twelve marks and verified both returns in all twelve games. Its print suggestion was to enlarge the card arrowheads, which the final cards incorporate.
