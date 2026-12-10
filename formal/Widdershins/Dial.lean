@@ -1,4 +1,5 @@
 import Widdershins.Closure
+import Widdershins.Spokes
 import Mathlib.Data.Finset.Max
 import Mathlib.Tactic.FinCases
 
@@ -109,6 +110,16 @@ theorem request_lap (a : Setting) (c : Card) (run : Requests j (phase a) c.order
     simpa [phase] using (cell_point (M := 12) (by decide) a (d := 0) (by norm_num [Phase])).1
   exact ⟨(actual_lap a c (grid_execution run)).1,
     run.integer_lap valid (m := 1) (by simpa using orders_sum c)⟩
+
+/-- The chosen departure is labelled outer zero on each card. Carrying the executor
+across that seam realizes equality of the two incoming spoke labels. -/
+theorem lap_spoke_transfer (a : Setting) (c : Card) (run : Requests j (phase a) c.orders log k f)
+    {h g : ZMod 12} (firstSpoke : 0-h = (a.val : ZMod 12))
+    (nextSpoke : 0-g = (residue 12 f : ZMod 12)) : h=g := by
+  obtain ⟨_,_,rfl⟩ := request_lap a c run
+  have cell : residue 12 (phase a) = a.val := by
+    simpa [phase] using (cell_point (M := 12) (by decide) a (d := 0) (by norm_num [Phase])).2.1
+  exact (Spokes.carried_spoke 0 h g).mp (firstSpoke.trans (cell ▸ nextSpoke).symm)
 
 /-- Dido chooses the second card from a parsed first wire. The same executor accepts it. -/
 theorem public_strategy (a : Setting) (one : Requests j (phase a) first.orders log₁ k f) :
