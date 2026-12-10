@@ -20,7 +20,7 @@ def rgb(value):
     return tuple(round(float(n) * factor) for n in re.findall(NUMBER, value))
 
 
-def circles(svg):
+def round_marks(svg):
     for path in svg.findall(".//{*}path"):
         attrs = dict(path.attrib)
         # Cairo versions serialize paint as either presentation attributes or CSS.
@@ -49,7 +49,7 @@ def check_strip_page(pdf, page_number, prefixes):
             command.append("-")
         return subprocess.check_output(command)
 
-    vector = list(circles(ET.fromstring(render("pdftocairo", "-svg"))))
+    vector = list(round_marks(ET.fromstring(render("pdftocairo", "-svg"))))
     words = []
     for w in ET.fromstring(render("pdftotext", "-bbox")).findall(".//{*}word"):
         x = (float(w.get("xMin")) + float(w.get("xMax"))) / 2

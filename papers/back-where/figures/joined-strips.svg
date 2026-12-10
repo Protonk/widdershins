@@ -36,27 +36,27 @@
   <line x1="238" y1="160" x2="238" y2="22" stroke="#4b605a" stroke-width="0.85" />
   <text x="238" y="174" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">12</text>
   <line x1="40" y1="160" x2="238" y2="22" stroke="#ab4627" stroke-width="1" />
-  <circle cx="40" cy="160" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="1.6" />
-  <circle cx="238" cy="160" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="1.6" />
-  <circle cx="40" cy="22" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="0" data-panel="seam" />
-  <circle cx="56.5" cy="148.5" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="1" data-p="1" data-panel="seam" />
-  <circle cx="73" cy="137" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="2" data-p="2" data-panel="seam" />
-  <circle cx="89.5" cy="125.5" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="3" data-p="3" data-panel="seam" />
-  <circle cx="106" cy="114" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="4" data-p="4" data-panel="seam" />
-  <circle cx="122.5" cy="102.5" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="5" data-p="5" data-panel="seam" />
-  <circle cx="139" cy="91" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="6" data-p="6" data-panel="seam" />
-  <circle cx="155.5" cy="79.5" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="7" data-p="7" data-panel="seam" />
-  <circle cx="172" cy="68" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="8" data-p="8" data-panel="seam" />
-  <circle cx="188.5" cy="56.5" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="9" data-p="9" data-panel="seam" />
-  <circle cx="205" cy="45" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="10" data-p="10" data-panel="seam" />
-  <circle cx="221.5" cy="33.5" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="11" data-p="11" data-panel="seam" />
-  <circle cx="238" cy="22" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="12" data-panel="seam" />
-  <circle cx="238" cy="79.5" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="seam" data-h="7" data-p="12" data-a="5" />
-  <circle cx="40" cy="79.5" r="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
-  <circle cx="238" cy="68" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="seam" data-h="8" data-p="12" data-a="4" />
-  <circle cx="40" cy="68" r="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
-  <circle cx="238" cy="56.5" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="seam" data-h="9" data-p="12" data-a="3" />
-  <circle cx="40" cy="56.5" r="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <ellipse cx="40" cy="160" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="1.6" />
+  <ellipse cx="238" cy="160" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="1.6" />
+  <ellipse cx="40" cy="22" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="0" data-panel="seam" />
+  <ellipse cx="56.5" cy="148.5" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="1" data-p="1" data-panel="seam" />
+  <ellipse cx="73" cy="137" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="2" data-p="2" data-panel="seam" />
+  <ellipse cx="89.5" cy="125.5" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="3" data-p="3" data-panel="seam" />
+  <ellipse cx="106" cy="114" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="4" data-p="4" data-panel="seam" />
+  <ellipse cx="122.5" cy="102.5" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="5" data-p="5" data-panel="seam" />
+  <ellipse cx="139" cy="91" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="6" data-p="6" data-panel="seam" />
+  <ellipse cx="155.5" cy="79.5" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="7" data-p="7" data-panel="seam" />
+  <ellipse cx="172" cy="68" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="8" data-p="8" data-panel="seam" />
+  <ellipse cx="188.5" cy="56.5" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="9" data-p="9" data-panel="seam" />
+  <ellipse cx="205" cy="45" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="10" data-p="10" data-panel="seam" />
+  <ellipse cx="221.5" cy="33.5" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="11" data-p="11" data-panel="seam" />
+  <ellipse cx="238" cy="22" rx="1.8" ry="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="12" data-panel="seam" />
+  <ellipse cx="238" cy="79.5" rx="3" ry="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="seam" data-h="7" data-p="12" data-a="5" />
+  <ellipse cx="40" cy="79.5" rx="2.6" ry="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <ellipse cx="238" cy="68" rx="3" ry="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="seam" data-h="8" data-p="12" data-a="4" />
+  <ellipse cx="40" cy="68" rx="2.6" ry="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <ellipse cx="238" cy="56.5" rx="3" ry="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="seam" data-h="9" data-p="12" data-a="3" />
+  <ellipse cx="40" cy="56.5" rx="2.6" ry="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
   <line x1="69.7" y1="22" x2="82.9" y2="22" stroke="#216457" stroke-width="1.2" />
   <polygon points="82.9,22 77.9,24.3 77.9,19.7" fill="#216457" stroke="none" stroke-width="1" />
   <line x1="40" y1="109.4" x2="40" y2="99.05" stroke="#192f2b" stroke-width="1.2" />
@@ -98,18 +98,18 @@
   <path d="M 288.026 91.048 L 288.103 90.099 L 288.231 89.152 L 288.41 88.212 L 288.64 87.278 L 288.92 86.353 L 289.25 85.44 L 289.628 84.538 L 290.055 83.651 L 290.53 82.78 L 291.051 81.926 L 291.617 81.092 L 292.228 80.278 L 292.883 79.486 L 293.579 78.719 L 294.317 77.976 L 295.094 77.261 L 295.908 76.573 L 296.759 75.915 L 297.645 75.287 L 298.563 74.692 L 299.513 74.129 L 300.493 73.6 L 301.5 73.106 L 302.533 72.648 L 303.589 72.227 L 304.668 71.844 L 305.765 71.499 L 306.881 71.193 L 308.012 70.927 L 309.156 70.7 L 310.311 70.515 L 311.476 70.37 L 312.647 70.266 L 313.822 70.204 L 315 70.183 L 316.178 70.204 L 317.353 70.266 L 318.524 70.37 L 319.689 70.515 L 320.844 70.7 L 321.988 70.927 L 323.119 71.193 L 324.235 71.499 L 325.332 71.844 L 326.411 72.227 L 327.467 72.648 L 328.5 73.106 L 329.507 73.6 L 330.487 74.129 L 331.437 74.692 L 332.355 75.287 L 333.241 75.915 L 334.092 76.573 L 334.906 77.261 L 335.683 77.976 L 336.421 78.719 L 337.117 79.486 L 337.772 80.278 L 338.383 81.092 L 338.949 81.926 L 339.47 82.78 L 339.945 83.651 L 340.372 84.538 L 340.75 85.44 L 341.08 86.353 L 341.36 87.278 L 341.59 88.212 L 341.769 89.152 L 341.897 90.099 L 341.974 91.048 L 342 92 L 341.974 92.952" stroke="#192f2b" fill="none" stroke-width="1.2" />
   <path d="M 442.62 157.699 L 443.046 157.475 L 443.453 157.203 L 443.842 156.883 L 444.21 156.517 L 444.559 156.105 L 444.886 155.647 L 445.191 155.145 L 445.475 154.6 L 445.735 154.012 L 445.972 153.383 L 446.186 152.714 L 446.375 152.006 L 446.54 151.26 L 446.68 150.478 L 446.795 149.662 L 446.885 148.813 L 446.949 147.932 L 446.987 147.021 L 447 146.083 L 446.987 145.118 L 446.949 144.129 L 446.885 143.117 L 446.795 142.085 L 446.68 141.034 L 446.54 139.967 L 446.375 138.885 L 446.186 137.79 L 445.972 136.685 L 445.735 135.572 L 445.475 134.452 L 445.191 133.329 L 444.886 132.203 L 444.559 131.078 L 444.21 129.955 L 443.842 128.836 L 443.453 127.724 L 443.046 126.621 L 442.62 125.529 L 442.178 124.449 L 441.718 123.385 L 441.243 122.337 L 440.754 121.309 L 440.25 120.301 L 439.734 119.316 L 439.205 118.356 L 438.666 117.423 L 438.117 116.517 L 437.56 115.642 L 436.994 114.799 L 436.422 113.989 L 435.844 113.214 L 435.262 112.475 L 434.677 111.774 L 434.089 111.112 L 433.5 110.49 L 432.911 109.91 L 432.323 109.373 L 431.738 108.879 L 431.156 108.429 L 430.578 108.026 L 430.006 107.668 L 429.44 107.357 L 428.883 107.094 L 428.334 106.879 L 427.795 106.712 L 427.266 106.594 L 426.75 106.525 L 426.246 106.505 L 425.757 106.534 L 425.282 106.612 L 424.822 106.739 L 424.38 106.915" stroke="#192f2b" fill="none" stroke-width="1.2" />
   <path d="M 303.728 52.592 L 302.357 54.31 L 301.224 56.078 L 300.328 57.89 L 299.671 59.739 L 299.251 61.616 L 299.064 63.515 L 299.109 65.43 L 299.38 67.353 L 299.873 69.277 L 300.582 71.197 L 301.5 73.106 L 302.62 74.999 L 303.933 76.87 L 305.432 78.714 L 307.106 80.526 L 308.946 82.302 L 310.942 84.038 L 313.083 85.731 L 315.359 87.378 L 317.758 88.975 L 320.269 90.522 L 322.881 92.015 L 325.584 93.454 L 328.365 94.838 L 331.215 96.167 L 334.121 97.439 L 337.074 98.656 L 340.064 99.818 L 343.08 100.926 L 346.114 101.981 L 349.156 102.985 L 352.198 103.939 L 355.232 104.846 L 358.252 105.707 L 361.25 106.525 L 364.22 107.303 L 367.158 108.042 L 370.058 108.745 L 372.916 109.415" stroke="#ab4627" fill="none" stroke-width="1.7" />
-  <circle cx="462.416" cy="90.546" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="1" data-p="1" data-panel="fold" />
-  <circle cx="440.25" cy="63.699" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="2" data-p="2" data-panel="fold" />
-  <circle cx="394" cy="42.59" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="3" data-p="3" data-panel="fold" />
-  <circle cx="341" cy="37.917" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="4" data-p="4" data-panel="fold" />
-  <circle cx="305.334" cy="50.933" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="5" data-p="5" data-panel="fold" />
-  <circle cx="301.5" cy="73.106" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="6" data-p="6" data-panel="fold" />
-  <circle cx="325.584" cy="93.454" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="7" data-p="7" data-panel="fold" />
-  <circle cx="361.25" cy="106.525" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="8" data-p="8" data-panel="fold" />
-  <circle cx="394" cy="113.858" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="9" data-p="9" data-panel="fold" />
-  <circle cx="420" cy="118.531" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="10" data-p="10" data-panel="fold" />
-  <circle cx="442.166" cy="119.292" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="11" data-p="11" data-panel="fold" />
-  <circle cx="459.5" cy="110.894" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="12" data-p="12" data-panel="fold" />
+  <ellipse cx="462.416" cy="90.546" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="1" data-p="1" data-panel="fold" />
+  <ellipse cx="440.25" cy="63.699" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="2" data-p="2" data-panel="fold" />
+  <ellipse cx="394" cy="42.59" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="3" data-p="3" data-panel="fold" />
+  <ellipse cx="341" cy="37.917" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="4" data-p="4" data-panel="fold" />
+  <ellipse cx="305.334" cy="50.933" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="5" data-p="5" data-panel="fold" />
+  <ellipse cx="301.5" cy="73.106" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="6" data-p="6" data-panel="fold" />
+  <ellipse cx="325.584" cy="93.454" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="7" data-p="7" data-panel="fold" />
+  <ellipse cx="361.25" cy="106.525" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="8" data-p="8" data-panel="fold" />
+  <ellipse cx="394" cy="113.858" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="9" data-p="9" data-panel="fold" />
+  <ellipse cx="420" cy="118.531" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="10" data-p="10" data-panel="fold" />
+  <ellipse cx="442.166" cy="119.292" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="11" data-p="11" data-panel="fold" />
+  <ellipse cx="459.5" cy="110.894" rx="1.9" ry="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="12" data-p="12" data-panel="fold" />
   <rect x="389.3" y="18.941" width="9.4" height="9" fill="#ffffff" />
   <text x="394" y="26.741" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">7</text>
   <rect x="389.3" y="29.817" width="9.4" height="9" fill="#ffffff" />
@@ -117,13 +117,13 @@
   <rect x="389.3" y="43.625" width="9.4" height="9" fill="#ffffff" />
   <text x="394" y="51.425" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">9</text>
   <line x1="500" y1="92" x2="511" y2="46" stroke="#4b605a" stroke-width="0.8" />
-  <circle cx="500" cy="92" r="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <ellipse cx="500" cy="92" rx="2.1" ry="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
   <text x="511" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="end" font-weight="bold">0 / 12</text>
   <line x1="288" y1="92" x2="278" y2="57" stroke="#4b605a" stroke-width="0.8" />
-  <circle cx="288" cy="92" r="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <ellipse cx="288" cy="92" rx="2.1" ry="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
   <text x="278" y="54" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="end" font-weight="bold">6</text>
   <line x1="445.191" y1="155.145" x2="472" y2="163" stroke="#4b605a" stroke-width="0.8" />
-  <circle cx="445.191" cy="155.145" r="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <ellipse cx="445.191" cy="155.145" rx="2.1" ry="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
   <text x="472" y="171" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="start" font-weight="bold">10</text>
   <line x1="390.572" y1="72.358" x2="380.382" y2="73.148" stroke="#216457" stroke-width="1.3" />
   <polygon points="380.382,73.148 385.574,70.254 385.958,75.207" fill="#216457" stroke="none" stroke-width="1" />

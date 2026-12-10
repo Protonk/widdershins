@@ -10,17 +10,17 @@
   <text x="78.5" y="75" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">Leg 2, away</text>
   <line x1="141" y1="70" x2="167" y2="70" stroke="#216457" stroke-width="1.4" />
   <path d="M 167 70 C 196 70 194 40 226 40" fill="none" stroke="#216457" stroke-width="1.4" />
-  <circle cx="226" cy="40" r="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
+  <ellipse cx="226" cy="40" rx="2.7" ry="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
   <text x="243" y="44" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 2, away</text>
   <line x1="337" y1="40" x2="432" y2="40" stroke="#adbfba" stroke-width="0.8" />
   <text x="469.5" y="45" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">3</text>
   <path d="M 167 70 C 196 70 194 70 226 70" fill="none" stroke="#216457" stroke-width="1.4" />
-  <circle cx="226" cy="70" r="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
+  <ellipse cx="226" cy="70" rx="2.7" ry="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
   <text x="243" y="74" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 1, home</text>
   <line x1="337" y1="70" x2="432" y2="70" stroke="#adbfba" stroke-width="0.8" />
   <text x="469.5" y="75" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">4</text>
   <path d="M 167 70 C 196 70 194 100 226 100" fill="none" stroke="#216457" stroke-width="1.4" />
-  <circle cx="226" cy="100" r="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
+  <ellipse cx="226" cy="100" rx="2.7" ry="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
   <text x="243" y="104" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 1, away</text>
   <line x1="337" y1="100" x2="432" y2="100" stroke="#adbfba" stroke-width="0.8" />
   <text x="469.5" y="105" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">5</text>

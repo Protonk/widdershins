@@ -20,11 +20,11 @@
   <line x1="34" y1="87" x2="458.667" y2="87" stroke="#4b605a" stroke-width="1" />
   <line x1="66.667" y1="77" x2="393.333" y2="77" stroke="#216457" stroke-width="3" />
   <polygon points="393.333,77 386.333,80.22 386.333,73.78" fill="#216457" stroke="none" stroke-width="1" />
-  <circle cx="66.667" cy="77" r="3" fill="#216457" stroke="none" stroke-width="1.6" />
+  <ellipse cx="66.667" cy="77" rx="3" ry="3" fill="#216457" stroke="none" stroke-width="1.6" />
   <line x1="393.333" y1="77" x2="458.667" y2="77" stroke="#ab4627" stroke-width="3" />
   <polygon points="458.667,77 451.667,80.22 451.667,73.78" fill="#ab4627" stroke="none" stroke-width="1" />
-  <circle cx="393.333" cy="77" r="3" fill="#ab4627" stroke="none" stroke-width="1.6" />
-  <circle cx="458.667" cy="77" r="3" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <ellipse cx="393.333" cy="77" rx="3" ry="3" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <ellipse cx="458.667" cy="77" rx="3" ry="3" fill="#ab4627" stroke="none" stroke-width="1.6" />
   <text x="230" y="61" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">submitted 5/6</text>
   <text x="426" y="49" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">close 1/6</text>
   <text x="34" y="105" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">0</text>

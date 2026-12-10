@@ -493,7 +493,9 @@ def around_the_seam(p):
     p.line(280, baseline - 2, 293, baseline - 11, GREEN, 1.3)
     p.line(280, baseline - 2, 297, baseline - 2, GREEN, 1.3)
     p.c.setFillColor(colors.HexColor(GREEN))
-    p.c.circle(280, HEIGHT - baseline + 2, 2.8, stroke=0, fill=1)
+    centre_y = HEIGHT - baseline + 2
+    radius = 2.8
+    p.c.ellipse(280 - radius, centre_y - radius, 280 + radius, centre_y + radius, stroke=0, fill=1)
     p.text(303, baseline, "0 / 12", ROMAN, 11, INK)
     p.y += 22
     p.para(

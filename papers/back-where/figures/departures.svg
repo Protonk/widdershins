@@ -2,41 +2,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="516" height="143" viewBox="0 0 516 143" role="img">
   <title>Second departure at eight on two covered settings</title>
   <text x="0" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#4b605a" text-anchor="start" font-weight="bold">ALICE'S REVEAL</text>
-  <circle cx="116" cy="42" r="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
+  <ellipse cx="116" cy="42" rx="14" ry="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
   <text x="116" y="47" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">3</text>
   <line x1="135" y1="42" x2="213" y2="42" stroke="#216457" stroke-width="1.5" />
   <polygon points="213,42 207,44.76 207,39.24" fill="#216457" stroke="none" stroke-width="1" />
   <text x="173" y="34" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">+8</text>
-  <circle cx="235" cy="42" r="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
+  <ellipse cx="235" cy="42" rx="14" ry="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
   <text x="235" y="47" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">11</text>
   <line x1="254" y1="42" x2="332" y2="42" stroke="#ab4627" stroke-width="1.5" />
   <polygon points="332,42 326,44.76 326,39.24" fill="#ab4627" stroke="none" stroke-width="1" />
   <text x="292" y="34" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">+2</text>
   <text x="292" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#ab4627" text-anchor="middle" font-weight="bold">tick / away</text>
-  <circle cx="353" cy="42" r="14" fill="#f7e6d8" stroke="none" stroke-width="1.6" />
+  <ellipse cx="353" cy="42" rx="14" ry="14" fill="#f7e6d8" stroke="none" stroke-width="1.6" />
   <text x="353" y="47" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">1</text>
   <line x1="372" y1="42" x2="450" y2="42" stroke="#216457" stroke-width="1.5" />
   <polygon points="450,42 444,44.76 444,39.24" fill="#216457" stroke="none" stroke-width="1" />
   <text x="410" y="34" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">+2</text>
-  <circle cx="471" cy="42" r="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
+  <ellipse cx="471" cy="42" rx="14" ry="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
   <text x="471" y="47" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">3</text>
   <text x="0" y="110" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#4b605a" text-anchor="start" font-weight="bold">ALICE'S REVEAL</text>
-  <circle cx="116" cy="109" r="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
+  <ellipse cx="116" cy="109" rx="14" ry="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
   <text x="116" y="114" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">4</text>
   <line x1="135" y1="109" x2="213" y2="109" stroke="#ab4627" stroke-width="1.5" />
   <polygon points="213,109 207,111.76 207,106.24" fill="#ab4627" stroke="none" stroke-width="1" />
   <text x="173" y="101" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">+8</text>
   <text x="173" y="127" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#ab4627" text-anchor="middle" font-weight="bold">tick / home</text>
-  <circle cx="235" cy="109" r="14" fill="#f7e6d8" stroke="none" stroke-width="1.6" />
+  <ellipse cx="235" cy="109" rx="14" ry="14" fill="#f7e6d8" stroke="none" stroke-width="1.6" />
   <text x="235" y="114" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">0</text>
   <line x1="254" y1="109" x2="332" y2="109" stroke="#216457" stroke-width="1.5" />
   <polygon points="332,109 326,111.76 326,106.24" fill="#216457" stroke="none" stroke-width="1" />
   <text x="292" y="101" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">+2</text>
-  <circle cx="353" cy="109" r="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
+  <ellipse cx="353" cy="109" rx="14" ry="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
   <text x="353" y="114" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">2</text>
   <line x1="372" y1="109" x2="450" y2="109" stroke="#216457" stroke-width="1.5" />
   <polygon points="450,109 444,111.76 444,106.24" fill="#216457" stroke="none" stroke-width="1" />
   <text x="410" y="101" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">+2</text>
-  <circle cx="471" cy="109" r="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
+  <ellipse cx="471" cy="109" rx="14" ry="14" fill="#e4efea" stroke="none" stroke-width="1.6" />
   <text x="471" y="114" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">4</text>
 </svg>

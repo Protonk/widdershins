@@ -43,8 +43,11 @@ class Figure:
     def line(self, p, q, color=GREEN, width=1.4):
         self.add("line", x1=p[0], y1=p[1], x2=q[0], y2=q[1], stroke=color, stroke_width=width)
 
-    def dot(self, p, r=3, fill=GREEN, stroke="none"):
-        self.add("circle", cx=p[0], cy=p[1], r=r, fill=fill, stroke=stroke, stroke_width=1.6)
+    def dot(self, p, r=3, fill=GREEN, stroke="none", stroke_width=1.6, **labels):
+        self.add(
+            "ellipse", cx=p[0], cy=p[1], rx=r, ry=r, fill=fill, stroke=stroke,
+            stroke_width=stroke_width, **labels,
+        )
 
     def poly(self, points, fill, stroke="none", width=1):
         self.add(
@@ -102,7 +105,7 @@ def rim_arrow(f, p, q, color=GREEN, width=2, head=6):
     f.arrow(interp(p, q, 0.55), interp(p, q, 0.64), color, width, head)
 
 
-def circle_point(x, y, r, phase):
+def rim_point(x, y, r, phase):
     a = 2 * pi * phase
     return x + r * sin(a), y - r * cos(a)
 
@@ -175,10 +178,10 @@ def wheel():
         cy, r = 88, 35
         f.dot((x, cy), r, WHITE, GREEN)
         for i in range(12):
-            f.line(circle_point(x, cy, r - 4, i / 12), circle_point(x, cy, r, i / 12), GRAY, 0.8)
+            f.line(rim_point(x, cy, r - 4, i / 12), rim_point(x, cy, r, i / 12), GRAY, 0.8)
         f.text(x, cy - r - 6, "0", 10, GRAY)
         f.text(x, cy + r + 16, "1/2", 10, GRAY)
-        f.arrow((x, cy), circle_point(x, cy, r - 5, float(st.phase)), RUST, 2.2, 6)
+        f.arrow((x, cy), rim_point(x, cy, r - 5, float(st.phase)), RUST, 2.2, 6)
         f.dot((x, cy), 2.8, RUST)
         f.text(x, 164, f"phase  {st.phase}", 13, INK)
         f.text(x, 185, f"credit owed  {st.pending}", 12, RUST, bold=True)
@@ -265,7 +268,7 @@ def spokes():
         f.text(x, 17, txt, 13, INK, bold=True)
     for pane, cx in [(0, 126), (1, 389)]:
         cy, r = 131, 64
-        outer = [circle_point(cx, cy, r, i / 3) for i in range(3)]
+        outer = [rim_point(cx, cy, r, i / 3) for i in range(3)]
         for i, k in enumerate(FIRST):
             p, q = outer[i], outer[(i + 1) % 3]
             mid = interp(p, q, 0.5)
@@ -393,9 +396,9 @@ def cards():
     cx, cy, r = 428, 102, 47
     f.dot((cx, cy), r + 2, WHITE, GREEN)
     for i in range(12):
-        p = circle_point(cx, cy, r, i / 12)
+        p = rim_point(cx, cy, r, i / 12)
         f.dot(p, 2.9, RUST if not i else GREEN)
-        x, y = circle_point(cx, cy, r + 15, i / 12)
+        x, y = rim_point(cx, cy, r + 15, i / 12)
         f.text(x, y + 3.5, i, 11, INK, bold=i == 0)
     f.path(f"M {cx - 12} {cy + 5} Q {cx - 4} {cy - 14} {cx + 11} {cy - 3}", GREEN, 1.4)
     f.arrow((cx + 8, cy - 6), (cx + 13, cy - 1), GREEN, 1, 6)

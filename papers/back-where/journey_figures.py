@@ -2,7 +2,7 @@
 
 from math import cos, pi, sin
 
-from figures import Figure, GRAY, GREEN, INK, LIGHT, RUST, WHITE, circle_point, interp, num
+from figures import Figure, GRAY, GREEN, INK, LIGHT, RUST, WHITE, interp, num, rim_point
 from experiments.dial_pauses import FOUR, SEAM, SIX, TICK, delivered_positions
 
 
@@ -11,8 +11,8 @@ def finger_marks():
     x, y, rad = 120, 51, 32
     f.dot((x, y), rad, WHITE, LIGHT)
     for k in range(12):
-        f.dot(circle_point(x, y, rad, k / 12), 2.4, RUST if k == 0 else GREEN)
-        tx, ty = circle_point(x, y, rad + 13, k / 12)
+        f.dot(rim_point(x, y, rad, k / 12), 2.4, RUST if k == 0 else GREEN)
+        tx, ty = rim_point(x, y, rad + 13, k / 12)
         f.text(tx, ty + 3.5, k, 10, INK, bold=k == 0)
     A, B, C = (385, 17), (464, 77), (307, 77)
     for start, end, credit in ((A, B, 6), (B, C, 4), (C, A, 2)):
@@ -69,11 +69,8 @@ def flat(f, left, top, step, pitch, marks, prefix):
             f.dot(point(p, 0), 1.8, WHITE, RUST)
     # The left seam also has a home point on row 12, at departure.
     for p, h in [(0, 12)] + [(h, h) for h in range(1, 13)]:
-        x, y = point(p, h)
-        f.add(
-            "circle",
-            cx=x,
-            cy=y,
+        f.dot(
+            point(p, h),
             r=1.8,
             fill=WHITE,
             stroke=RUST,
@@ -83,11 +80,8 @@ def flat(f, left, top, step, pitch, marks, prefix):
             data_panel=prefix,
         )
     for m in marks:
-        x, y = point(int(m.spent), m.row)
-        f.add(
-            "circle",
-            cx=x,
-            cy=y,
+        f.dot(
+            point(int(m.spent), m.row),
             r=3,
             fill=GREEN,
             stroke=WHITE,
@@ -166,10 +160,8 @@ def folded(f, marks):
         curve(lambda t: (t, t), RUST, 1.7, front)
     for h in range(1, 13):
         pos, _ = project(h, h)
-        f.add(
-            "circle",
-            cx=pos[0],
-            cy=pos[1],
+        f.dot(
+            pos,
             r=1.9,
             fill=WHITE,
             stroke=RUST,
