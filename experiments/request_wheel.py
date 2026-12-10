@@ -1,0 +1,157 @@
+"""A single-owner rational wheel. Only non-None deliveries enter the public record."""
+import json
+from dataclasses import dataclass, replace
+from enum import Enum
+from fractions import Fraction as Q
+from typing import Optional
+
+HALF = Q(1, 2)
+
+
+class Stage(Enum):
+    IDLE = "idle"
+    MOVING = "moving"
+    TICK_DUE = "tick due"
+    TICK_DELIVERED = "tick delivered"
+    COMPLETE_DUE = "completion due"
+
+
+@dataclass(frozen=True)
+class Snapshot:
+    cycles: int
+    phase: Q
+    pending: Q = Q(0)
+    request: Optional[Q] = None
+    stage: Stage = Stage.IDLE
+
+    @property
+    def inward(self):
+        return self.phase >= HALF
+
+    @property
+    def position(self):
+        return 1 - self.phase if self.inward else self.phase
+
+    @property
+    def accounted(self):
+        return self.cycles + self.phase + self.pending
+
+
+def rational(value):
+    if not isinstance(value, (int, Q)):
+        raise TypeError("an integer or exact Fraction is required")
+    return Q(value)
+
+
+class Executor:
+    """Private executor and driver controls. Transfer consumes this owner's authority."""
+
+    def __init__(self, phase=0, cycles=0):
+        phase = rational(phase)
+        if not 0 <= phase < 1 or not isinstance(cycles, int) or cycles < 0:
+            raise ValueError("invalid initial wheel position")
+        self._state = Snapshot(cycles, phase)
+
+    def inspect(self):
+        if self._state is None:
+            raise RuntimeError("owner suspended by transfer")
+        return self._state
+
+    def _require(self, *stages):
+        state = self.inspect()
+        if state.stage not in stages:
+            raise RuntimeError("act unavailable in " + state.stage.value)
+        return state
+
+    def accept(self, credit):
+        state = self._require(Stage.IDLE)
+        credit = rational(credit)
+        if credit < 0:
+            raise ValueError("negative credit")
+        self._state = replace(state, request=credit, pending=credit, stage=Stage.MOVING)
+
+    def move(self):
+        state = self._require(Stage.MOVING)
+        gate = Q(1) if state.inward else HALF
+        end = state.phase + state.pending
+        if end < gate:
+            self._state = replace(state, phase=end, pending=Q(0), stage=Stage.COMPLETE_DUE)
+        elif state.inward:
+            self._state = replace(state, cycles=state.cycles + 1, phase=Q(0),
+                                  pending=end - gate, stage=Stage.TICK_DUE)
+        else:
+            self._state = replace(state, phase=HALF, pending=end - gate)
+
+    def deliver(self):
+        state = self._require(Stage.TICK_DUE, Stage.COMPLETE_DUE)
+        if state.stage == Stage.TICK_DUE:
+            self._state = replace(state, stage=Stage.TICK_DELIVERED)
+            return "tick"
+        self._state = replace(state, request=None, stage=Stage.IDLE)
+        return "complete"
+
+    def resume(self):
+        state = self._require(Stage.TICK_DELIVERED)
+        self._state = replace(state, stage=Stage.MOVING)
+
+    def step(self):
+        """Private fair driver's next act. A silent act adds nothing to the record."""
+        stage = self.inspect().stage
+        if stage == Stage.MOVING:
+            self.move()
+        elif stage == Stage.TICK_DELIVERED:
+            self.resume()
+        elif stage in (Stage.TICK_DUE, Stage.COMPLETE_DUE):
+            return self.deliver()
+        else:
+            raise RuntimeError("no active request")
+        return None
+
+    def export(self):
+        """Export a trusted private packet and suspend this owner, even when idle."""
+        s = self.inspect()
+        packet = json.dumps([s.cycles, str(s.position), s.inward, str(s.pending),
+                             None if s.request is None else str(s.request), s.stage.value])
+        self._state = None
+        return packet.encode("ascii")
+
+    @classmethod
+    def restore(cls, packet):
+        """The recipient consumes the packet once under the single-owner protocol."""
+        cycles, position, inward, pending, request, stage = json.loads(packet)
+        phase = 1 - Q(position) if inward else Q(position)
+        owner = cls(phase, cycles)
+        owner._state = Snapshot(cycles, phase, Q(pending),
+                                None if request is None else Q(request), Stage(stage))
+        return owner
+
+
+def request(executor, credit):
+    """Public port. Accept now, then yield each delivery when the driver reaches it."""
+    executor.accept(credit)
+
+    def deliveries():
+        while True:
+            event = executor.step()
+            if event is not None:
+                yield event
+                if event == "complete":
+                    return
+
+    return deliveries()
+
+
+if __name__ == "__main__":
+    wheel = Executor()
+    for n in range(1, 4):
+        tuple(request(wheel, Q(1, n)))
+    wheel.accept(Q(1, 4))
+    while wheel.inspect().stage != Stage.TICK_DUE:
+        wheel.step()
+    print("private at issuance", wheel.inspect())
+    wheel = Executor.restore(wheel.export())
+    while wheel.inspect().stage != Stage.IDLE:
+        delivery = wheel.step()
+        if delivery is not None:
+            print("delivered", delivery)
+    print("private after acknowledgement", wheel.inspect())

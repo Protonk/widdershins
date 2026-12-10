@@ -1,0 +1,85 @@
+import unittest
+from fractions import Fraction as Q
+
+from experiments.request_wheel import Executor, Stage, request
+
+
+def suffix(machine, transfer_every_time=False):
+    events = []
+    while machine.inspect().stage != Stage.IDLE:
+        if transfer_every_time:
+            machine = Executor.restore(machine.export())
+        event = machine.step()
+        if event is not None:
+            events.append(event)
+    return events, machine.inspect()
+
+
+class RequestTests(unittest.TestCase):
+    def test_second_return_is_an_interruption(self):
+        w = Executor()
+        for n in range(1, 4):
+            tuple(request(w, Q(1, n)))
+        w.accept(Q(1, 4))
+        w.move()
+        s = w.inspect()
+        self.assertEqual((s.cycles, s.phase, s.pending, s.stage),
+                         (2, 0, Q(1, 12), Stage.TICK_DUE))
+        self.assertEqual(w.deliver(), "tick")
+        self.assertEqual(w.inspect().pending, Q(1, 12))
+        with self.assertRaises(RuntimeError):
+            w.move()
+        events, s = suffix(Executor.restore(w.export()))
+        self.assertEqual((events, s.cycles, s.phase, s.pending), (["complete"], 2, Q(1, 12), 0))
+
+    def test_admission_and_order_at_exact_exhaustion(self):
+        w = Executor()
+        with self.assertRaises(ValueError):
+            w.accept(Q(-1, 2))
+        self.assertEqual(w.inspect(), Executor().inspect())
+        for credit, expected in [(0, ["complete"]), (Q(1, 2), ["complete"]),
+                                 (Q(1, 2), ["tick", "complete"])]:
+            w.accept(credit)
+            actual = []
+            while w.inspect().stage != Stage.IDLE:
+                with self.assertRaises(RuntimeError):
+                    w.accept(0)
+                if w.inspect().stage not in (Stage.TICK_DUE, Stage.COMPLETE_DUE):
+                    with self.assertRaises(RuntimeError):
+                        w.deliver()
+                event = w.step()
+                if event is not None:
+                    actual.append(event)
+            self.assertEqual(actual, expected)
+            for act in (w.deliver, w.resume, w.move, w.step):
+                with self.assertRaises(RuntimeError):
+                    act()
+
+    def test_handoff_at_every_cut(self):
+        # Every prefix, including issued/undelivered and delivered/unresumed.
+        for i in range(6):
+            for k in range(16):
+                phase, credit = Q(i, 6), Q(k, 6)
+                original = Executor(phase, 7)
+                original.accept(credit)
+                cuts, delivered = [], []
+                while original.inspect().stage != Stage.IDLE:
+                    cuts.append((original.inspect(), len(delivered)))
+                    event = original.step()
+                    if event is not None:
+                        delivered.append(event)
+                final = original.inspect()
+                cuts.append((final, len(delivered)))
+                for index, (state, prefix) in enumerate(cuts):
+                    owner = Executor(phase, 7)
+                    owner.accept(credit)
+                    for _ in range(index):
+                        owner.step()
+                    packet = owner.export()
+                    self.assertIsInstance(packet, bytes)
+                    with self.assertRaises(RuntimeError):
+                        owner.step()
+                    new_owner = Executor.restore(packet)
+                    self.assertEqual(new_owner.inspect(), state)
+                    self.assertEqual(suffix(new_owner, transfer_every_time=True),
+                                     (delivered[prefix:], final))

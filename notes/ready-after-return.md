@@ -48,7 +48,7 @@ Drive the wheel from home with credits $1,1/2,1/3,1/4$, awaiting each completion
 | Paused at issuance of the second return | 2 | 0 | $1/12$ |
 | Resumed, term 4 exhausted and its acknowledgement delivered | 2 | $1/12$ | 0 |
 
-Test both uninterrupted execution and a handoff at the first row. Resumption must account for the full remainder and produce the second row and the promised deliveries.
+The executor now produces both rows. A private export suspends its owner and serializes the cycle count, physical position, direction, pending and original credit, and delivery stage into bytes. A new owner reconstructs the phase and the exact next enabled act from those values. The trusted recipient consumes a packet once. The model assumes reliable transfer and one owner. The ordinary port yields a tick while positive credit can still be pending. [Executor](../experiments/request_wheel.py) · [Private handoff theorem](../formal/Widdershins/Wheel.lean) · [Cut-by-cut tests](../tests/test_request_wheel.py)
 
 ### 2. Expose a discarded remainder
 
