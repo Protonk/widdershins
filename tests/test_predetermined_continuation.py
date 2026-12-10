@@ -28,7 +28,13 @@ class PredeterminedTests(unittest.TestCase):
             events = tuple(pc.deliveries(pc.harmonic_credits(16), submit))
             self.assertEqual(events, tuple(pc.floor_oracle(s, pc.harmonic_credits(16))))
             sums = list(pc.harmonic_sums(16))
-            self.assertEqual(list(pc.cumulative_counts(events)), [(s+h)//1 for h in sums])
+            counts = list(pc.cumulative_counts(events))
+            self.assertEqual(counts, [(s+h)//1 for h in sums])
+            rebuilt = []
+            for previous, current in zip([0] + counts, counts):
+                rebuilt.extend(["tick"] * (current-previous))
+                rebuilt.append("complete")
+            self.assertEqual(tuple(rebuilt), events)
             self.assertEqual(machine.inspect().phase, (s+sums[-1]) % 1)
             self.assertEqual(machine.inspect().cycles, 7 + (s+sums[-1])//1)
         self.assertEqual(list(pc.harmonic_credits(0)), [])
@@ -72,7 +78,12 @@ class PredeterminedTests(unittest.TestCase):
             self.assertEqual(len(seen), n)
 
     def test_split_location_and_local_refinement(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
         self.assertEqual(tuple(pc.emulate(0, 0)), ())
+        with redirect_stdout(StringIO()) as output:
+            pc.demonstrate(Q(1, 3), 0)
+        self.assertEqual(output.getvalue().strip(), "ack 0: compatible [0, 1), last refinement None")
         for n in range(1, 33):
             cells, after = pc.Partition(n), pc.Partition(n+1)
             cut = after.cuts[-1]
@@ -97,6 +108,8 @@ class PredeterminedTests(unittest.TestCase):
                     oracle = tuple(pc.floor_oracle(phase, pc.harmonic_credits(n), enhanced=True))
                     events = tuple(pc.emulate_home(n, message))
                     self.assertEqual(events, oracle)
+                    ordinary = tuple("complete" if isinstance(e, HomeCompletion) else e for e in events)
+                    self.assertEqual(ordinary, tuple(pc.floor_oracle(phase, pc.harmonic_credits(n))))
                     self.assertEqual(cells.encode_home(phase), message)
                     seen.add(events)
                     watcher = pc.identify(iter(events))

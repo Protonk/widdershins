@@ -1,4 +1,4 @@
-import Widdershins.HarmonicHome
+import Widdershins.HarmonicWire
 import Widdershins.HarmonicVisits
 
 namespace Widdershins.Clients
@@ -43,6 +43,8 @@ example : current (1/3) 64 ≠ 0 := third_never_home _ (by decide)
 #print axioms home_iff_integer
 #print axioms home_iff_cut
 #print axioms certificate
+#print axioms delivered_views
+#print axioms first_responses
 #print axioms home_record_data
 #print axioms home_cell
 #print axioms home_phase_bits
@@ -61,5 +63,9 @@ example : ∃ n, 12 < n ∧ total (1/12) n ≠ total (1/4) n :=
 #print axioms late_separation
 #print axioms fixed_schedule_separates
 #print axioms no_uniform_finite_message
+
+#print axioms wire_iff_totals
+#print axioms wire_iff_home_record
+#print axioms ordinary_prefix_ambiguous
 
 end Widdershins.Clients

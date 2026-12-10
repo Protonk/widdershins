@@ -35,10 +35,27 @@ theorem certificate (hs : Phase s) (h : current s n = 0) :
 
 def homeRecord (s : ℚ) (N : ℕ) := (audit s N).map enriched
 
+/-- Project any admitted execution onto either delivered port. -/
+theorem delivered_views (hs : Phase s) (run : Requests j s (schedule N) a k t) :
+    a.map ordinary = record s N ∧ a.map enriched = homeRecord s N ∧
+    k = j + total s N ∧ t = current s N := by
+  obtain ⟨rfl,rfl,rfl⟩ := actual_audit hs run
+  exact ⟨rfl,rfl,rfl,rfl⟩
+
 theorem homeRecord_succ (s : ℚ) (n : ℕ) :
     homeRecord s (n+1) = homeRecord s n ++
       [homeWord (increment s n) (decide (current s (n+1) = 0))] := by
   simp [homeRecord,audit,enriched,homeWord,word]
+
+theorem first_responses (hs : Phase s) :
+    record s 1 = [word 1] ∧ homeRecord s 1 = [homeWord 1 (decide (s = 0))] := by
+  have eq := threshold hs 1
+  rw [cut_one,if_pos hs.1,show ⌈harmonic 1⌉ = 1 by decide +kernel] at eq
+  have count : total s 1 = 1 := by exact_mod_cast eq
+  have one : increment s 0 = 1 := by change total s 1 - total s 0 = 1; rw [count,initial_count hs]
+  have home := (home_iff_cut hs 1).trans (by rw [cut_one])
+  rw [record_succ,homeRecord_succ,one]
+  simp [record,homeRecord,audit,home]
 
 private theorem same_home_word :
     homeWord q (decide (x = (0:ℚ))) = homeWord k (decide (y = (0:ℚ))) ↔

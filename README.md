@@ -19,6 +19,8 @@ We study an arithmetic procedure together with its observation, its clock, and i
 
 At the second harmonic return, the wheel is home and still owes $1/12$ of the fourth request. Its tick reports a completed stroke. Its later acknowledgement reports that the fourth request has finished. Once a request is acknowledged, a receiver on a $1/M$ grid can continue with exactly $M$ possible phase messages. Asking the acknowledgement to certify home requires $2M$. [Completed research account](notes/ready-after-return.md) · [Checked wheel and message bounds](formal/Widdershins/Home.lean)
 
+One predetermined continuation already forces indefinitely finer distinctions. Give every wheel the credits $1,1/2,1/3,\ldots$ and count delivered ticks at each acknowledgement. After $N\ge1$ requests there are exactly $N$ possible ordinary records. Recording home at every completion gives $2N$. A positive home acknowledgement recovers the exact initial phase. From $1/6$ this occurs at request 3; from $1/3$ it never occurs. The wheel follows the same schedule in both runs. [Predetermined continuation](notes/predetermined-continuation.md)
+
 ## Try a question
 
 | Question | Executable | Argument |
@@ -30,6 +32,7 @@ At the second harmonic return, the wheel is home and still owes $1/12$ of the fo
 | Which logarithmic phase survives a crossing report? | [Harmonic crossings and return wheel](experiments/harmonic_reports.py) | [Averages and crossings](notes/affine-and-logarithmic.md#one-deterministic-sequence) |
 | What has finished at a tick, and what is still owed? | [Transferable wheel](experiments/request_wheel.py) · [Discarded-credit control](experiments/discarded_credit.py) | [Request boundaries](notes/ready-after-return.md#one-accepted-instruction) |
 | Which phase information serves the next grid request? | [Ordinary and exact-home receivers](experiments/phase_summaries.py) | [Reusable phase classification](notes/ready-after-return.md#which-phase-information-can-be-reused) |
+| Can one scheduled continuation distinguish every pair of initial phases? | [Harmonic observer and handoff emulator](experiments/predetermined_continuation.py) | [Finite records, stopping and eventual separation](notes/predetermined-continuation.md) |
 | Does a returned station restore a second carried mark? | [Guard, next image and replacement](experiments/carried_mark.py) | [Geometric control](notes/ready-after-return.md#returning-a-station-and-reusing-a-mark) |
 
 ## Reproduce

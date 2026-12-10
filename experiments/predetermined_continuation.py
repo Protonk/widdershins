@@ -217,9 +217,11 @@ def demonstrate(phase, horizon, audit=False, enhanced=False):
             lo, hi, closed = observer.compatible()
             print(f"ack {n}: compatible {'[' if closed else '('}{lo}, {hi}), identification open")
         if audit:
-            print(f"  private audit: initial {phase}, current {machine.inspect().phase}")
+            print(f"  private audit after ack {horizon}: initial {phase}, current {machine.inspect().phase}")
         return
     machine, observer = Executor(phase), IdentifyingObserver()
+    if horizon == 0:
+        print("ack 0: compatible [0, 1), last refinement None")
     for event in deliveries(harmonic_credits(horizon), lambda u: request(machine, u)):
         observer.receive(event)
         if event == "complete":
