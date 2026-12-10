@@ -402,6 +402,29 @@ def cards():
     return f
 
 
+def coin_square():
+    f = Figure("One square from rim 11, row 11, with the rim and hand readings at its corners", 93)
+    f.text(0, 23, "One practice square", 12, GREEN, "start", True)
+    f.text(0, 42, "Begin at rim 11 on row 11.", 11, INK, "start")
+    f.text(0, 58, "Trace from each solid dot.", 11, INK, "start")
+    f.text(0, 80, "Cover the answer while you try.", 10.5, GRAY, "start")
+    # Lower left, lower right, upper right, upper left on the same lifted unit square.
+    vertices = [(p % 12, h % 12) for p, h in ((11, 11), (12, 11), (12, 12), (11, 12))]
+    for left, title, labels, fill in (
+        (182, "Rim reading", [p for p, h in vertices], PALE),
+        (353, "Hand reading", [(p - h) % 12 for p, h in vertices], PEACH),
+    ):
+        f.rect(left, 0, 163, 93, fill)
+        f.text(left + 81.5, 18, title, 12, INK, bold=True)
+        points = [(left + 58, 76), (left + 103, 76), (left + 103, 31), (left + 58, 31)]
+        for a, b in zip(points, points[1:] + points[:1]):
+            rim_arrow(f, a, b, GREEN, width=1.3, head=5.5)
+        for i, ((x, y), label) in enumerate(zip(points, labels)):
+            f.dot((x, y), 3.2, GREEN if i == 0 else WHITE, GREEN)
+            f.text(x - 12 if i in (0, 3) else x + 12, y + 4, label, 12, INK)
+    return f
+
+
 MASTERS = {
     "excursions": excursions,
     "latch": latch,
@@ -413,6 +436,7 @@ MASTERS = {
     "departures": departure_paths,
     "cuts": cuts,
     "cards": cards,
+    "coin-square": coin_square,
 }
 
 

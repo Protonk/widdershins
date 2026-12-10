@@ -90,11 +90,44 @@ def check_pause_diagrams(sound, join):
     assert "Twelve going out. 0 / 12 Three coming back." in " ".join(join.split())
 
 
+def check_coin_page(page):
+    # Track the rim and the hand directly, from the example's rim 11, row 11.
+    rim, hand = [11], [0]
+    for dp, dh in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+        rim.append((rim[-1] + dp) % 12)
+        hand.append((hand[-1] + dp - dh) % 12)
+    lines = [" ".join(line.split()) for line in page.splitlines()]
+    for left, right in ((3, 2), (0, 1)):
+        labels = f"{rim[left]} {rim[right]} {hand[left]} {hand[right]}"
+        assert any(line.endswith(labels) for line in lines)
+
+    edges = ("bottom", "right", "top", "left")
+
+    def crossings(readings):
+        return [edge for edge, a, b in zip(edges, readings, readings[1:]) if {a, b} == {0, 11}]
+
+    printed = " ".join(page.split())
+    rim_pair, hand_pair = (" and ".join(crossings(readings)) for readings in (rim, hand))
+    assert f"Rim flips along the {rim_pair} edges, Hand along the {hand_pair}." in printed
+    for start in range(12):
+        readings = [(start - i) % 12 for i in range(13)]
+        assert (
+            readings[-1] == start
+            and sum({a, b} == {0, 11} for a, b in zip(readings, readings[1:])) == 1
+        )
+    assert (
+        printed.index("find a closed walk")
+        < printed.index("Heads means Rim. Tails means Hand.")
+        < printed.index("Wilson loop")
+    )
+
+
 def verify(path):
     pages = subprocess.check_output(["pdftotext", "-layout", str(path), "-"], text=True).split("\f")
-    if len(pages) != 11 or pages[-1].strip():
-        raise ValueError("expected ten printed pages")
+    if len(pages) != 12 or pages[-1].strip():
+        raise ValueError("expected eleven printed pages")
     check_pause_diagrams(pages[6], pages[7])
+    check_coin_page(pages[10])
     if not re.search(r"phase 5/6\s+phase 0\s+phase 1/12", pages[1]):
         raise ValueError("wheel phase labels differ")
     if not re.search(r"credit owed 1/4\s+credit owed 1/12\s+credit owed 0", pages[1]):
@@ -131,8 +164,8 @@ def verify(path):
         " ".join([r] + [decoded.get((r, t), "·") for t in labels]) for r in labels
     ]
     print(
-        "Ten printed pages checked, including the two wheel balances, twelve trace rows, "
-        "the delivered-prefix diagrams, six departures and all 36 decoder cells."
+        "Eleven printed pages checked, including the two wheel balances, twelve trace rows, "
+        "the delivered-prefix diagrams, six departures, all 36 decoder cells and the coin square."
     )
 
 

@@ -585,15 +585,102 @@ def game(p):
         highlight=0,
     )
     p.para(
-        "When you crossed off a row, you gave that journey a zero. Give a one to each journey that "
-        "fits every reply and add them up. In the round on page 6b the sum was three. The first lap "
-        "returned every hand to its own mark, so you could choose a second question for the very same "
+        "When you crossed off a row, you gave that journey a zero. Count one for each journey that "
+        "fits every reply. In the round on page 6b this sum over histories was three. The first lap "
+        "returned each hand to its own mark, so you could choose a second question about the same "
         "setting. Now the sum is one, and you can point to the journey it counts. Working back from "
         "Alice’s replies to her starting mark is an <i>inverse problem</i>. You name the mark. "
         "Alice lifts the cover.",
         size=13.2,
         leading=16,
         space=0,
+    )
+    p.end()
+
+
+def coin(p):
+    p.begin("What flipped the coin?", "Optional game", folio=9)
+    p.para(
+        "Alice puts a coin heads up beside the covered dial. She secretly picks a rule and keeps it.",
+        space=5,
+    )
+    p.para(
+        "<b>Rim.</b> Flip when your place on the triangular rim crosses between 11 and 0.<br/>"
+        "<b>Hand.</b> Flip when the dial hand crosses between 11 and 0.",
+        leading=17.5,
+        space=6,
+    )
+    p.para(
+        "Either direction counts. You hear every tick and acknowledgement. The flips are silent. "
+        "Alice shows the coin only when you end a walk at its starting rim mark and row.",
+        size=13.5,
+        leading=16.8,
+        space=8,
+    )
+    p.para(
+        "You name Alice’s mark with the two cards. Can you also name her rule?",
+        size=16,
+        leading=19,
+        space=6,
+        ink=GREEN,
+    )
+    p.para(
+        "Each lap takes you once round the rim and the hand once round the dial. Either rule flips "
+        "the coin once. After two laps it shows heads. You know exactly which journey you made. "
+        "Play as many laps as you like and both rules still give the same sounds and the same face.",
+        size=13.5,
+        leading=16.8,
+        space=8,
+    )
+    p.para(
+        "Turn to the unfolded torus on page 6b. Alice now lets you do what only the reader could do "
+        "before. Hold your place <i>p</i> on the rim and ask her to move up one row. She adds one to "
+        "the centre reading <i>h</i>. The hand reads <i>p - h</i>, so it moves back one mark. You may also go left on "
+        "the rim or down a row.",
+        size=13.5,
+        leading=16.8,
+        space=7,
+    )
+    p.para(
+        "Try right, up, left, down around any little square. Now find a closed walk that gives the "
+        "secret away.",
+        size=16,
+        leading=19,
+        space=7,
+        ink=GREEN,
+    )
+    p.figure("coin-square", space=10)
+    p.line(MARGIN, p.y, WIDTH - MARGIN, p.y, RUST, 0.8)
+    p.y += 8
+    p.para(
+        "On this square Rim flips along the bottom and top edges, Hand along the top and left. "
+        "Both finish heads. On any little square the rim goes one step out and back. The hand "
+        "retraces its first dial edge on the second move and its third on the fourth. Every flip has a partner.",
+        size=13.5,
+        leading=16.8,
+        space=7,
+    )
+    p.para(
+        "Start heads up. Go straight up twelve rows. The rim stays put. The hand goes backwards "
+        "once around the dial, and you finish on your starting row. <b>Heads means Rim. Tails "
+        "means Hand.</b> To find out what flipped the coin, you walked around the circle that once "
+        "held the journeys you might have made.<super>1</super>",
+        size=13.5,
+        leading=16.8,
+        space=8,
+    )
+    p.line(MARGIN, p.y, MARGIN + 68, p.y, GRAY, 0.6)
+    p.y += 5
+    p.para(
+        "<super>1</super> Give each edge +1 for leaving the coin alone or −1 for a flip. Their product around "
+        "a closed walk is the <i>Wilson loop</i> of a <b>Z</b><sub>2</sub> lattice gauge field. Both rules give "
+        "+1 on every square. Their products differ around the circle through the rows. Adapted from "
+        '<link href="https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1">'
+        "<u>University of Cologne, <i>Quantum Field Theory III</i>, sheet 10, exercise 11(d–e)</u></link>.",
+        size=10.8,
+        leading=13.2,
+        space=0,
+        ink=GRAY,
     )
     p.end()
 
@@ -614,6 +701,7 @@ def main():
         around_the_seam,
         discovery,
         game,
+        coin,
     ):
         write(p)
     p.c.save()

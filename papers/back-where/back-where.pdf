@@ -34,7 +34,7 @@ endobj
 endobj
 7 0 obj
 <<
-/Annots [ 6 0 R ] /Contents 22 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Annots [ 6 0 R ] /Contents 24 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -49,7 +49,7 @@ endobj
 endobj
 9 0 obj
 <<
-/Contents 23 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 25 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -59,7 +59,7 @@ endobj
 endobj
 10 0 obj
 <<
-/Contents 24 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 26 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -69,7 +69,7 @@ endobj
 endobj
 11 0 obj
 <<
-/Contents 25 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 27 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -79,7 +79,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Contents 26 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 28 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -89,7 +89,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Contents 27 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 29 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -104,7 +104,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Contents 28 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 30 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -114,7 +114,7 @@ endobj
 endobj
 16 0 obj
 <<
-/Contents 29 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 31 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -124,7 +124,7 @@ endobj
 endobj
 17 0 obj
 <<
-/Contents 30 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 32 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -134,7 +134,7 @@ endobj
 endobj
 18 0 obj
 <<
-/Contents 31 0 R /MediaBox [ 0 0 612 792 ] /Parent 21 0 R /Resources <<
+/Contents 33 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -144,21 +144,39 @@ endobj
 endobj
 19 0 obj
 <<
-/PageMode /UseNone /Pages 21 0 R /Type /Catalog
+/A <<
+/S /URI /Type /Action /URI (https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1)
+>> /Border [ 0 0 0 ] /Rect [ 110.9856 83.44 443.6256 96.4 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
+<<
+/Annots [ 19 0 R ] /Contents 34 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+21 0 obj
+<<
+/PageMode /UseNone /Pages 23 0 R /Type /Catalog
+>>
+endobj
+22 0 obj
 <<
 /Author (Widdershins) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (Closing a walk and reading a covered dial in two laps) /Title (Back Where?) /Trapped /False
 >>
 endobj
-21 0 obj
+23 0 obj
 <<
-/Count 10 /Kids [ 7 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 15 0 R 16 0 R 17 0 R 18 0 R ] /Type /Pages
+/Count 11 /Kids [ 7 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 15 0 R 16 0 R 17 0 R 18 0 R 
+  20 0 R ] /Type /Pages
 >>
 endobj
-22 0 obj
+24 0 obj
 <<
 /Length 10759
 >>
@@ -875,7 +893,7 @@ BT 1 0 0 1 558.44 21 Tm (1) Tj T* ET
  
 endstream
 endobj
-23 0 obj
+25 0 obj
 <<
 /Length 10155
 >>
@@ -1551,7 +1569,7 @@ BT 1 0 0 1 558.44 21 Tm (2) Tj T* ET
  
 endstream
 endobj
-24 0 obj
+26 0 obj
 <<
 /Length 7276
 >>
@@ -1921,7 +1939,7 @@ BT 1 0 0 1 558.44 21 Tm (3) Tj T* ET
  
 endstream
 endobj
-25 0 obj
+27 0 obj
 <<
 /Length 13052
 >>
@@ -2815,7 +2833,7 @@ BT 1 0 0 1 558.44 21 Tm (4) Tj T* ET
  
 endstream
 endobj
-26 0 obj
+28 0 obj
 <<
 /Length 11562
 >>
@@ -3464,7 +3482,7 @@ BT 1 0 0 1 558.44 21 Tm (5) Tj T* ET
  
 endstream
 endobj
-27 0 obj
+29 0 obj
 <<
 /Length 14130
 >>
@@ -4104,7 +4122,7 @@ BT 1 0 0 1 558.44 21 Tm (6) Tj T* ET
  
 endstream
 endobj
-28 0 obj
+30 0 obj
 <<
 /Length 37562
 >>
@@ -6660,7 +6678,7 @@ BT 1 0 0 1 552.88 21 Tm (6a) Tj T* ET
  
 endstream
 endobj
-29 0 obj
+31 0 obj
 <<
 /Length 62068
 >>
@@ -8247,7 +8265,7 @@ BT 1 0 0 1 552.88 21 Tm (6b) Tj T* ET
  
 endstream
 endobj
-30 0 obj
+32 0 obj
 <<
 /Length 15089
 >>
@@ -9167,9 +9185,9 @@ BT 1 0 0 1 558.44 21 Tm (7) Tj T* ET
  
 endstream
 endobj
-31 0 obj
+33 0 obj
 <<
-/Length 19013
+/Length 19009
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -10152,7 +10170,7 @@ BT 1 0 0 1 526.081 146.8 Tm (1) Tj T* ET
 q
 1 0 0 1 48 53.7 cm
 q
-BT 1 0 0 1 0 66.8 Tm 16 TL /F3 13.2 Tf .098039 .184314 .168627 rg (When you crossed off a row, you gave that journey a zero. Give a one to each journey that fits) Tj T* (every reply and add them up. In the round on page 6b the sum was three. The first lap returned) Tj T* (every hand to its own mark, so you could choose a second question for the very same setting.) Tj T* (Now the sum is one, and you can point to the journey it counts. Working back from Alice\222s) Tj T* (replies to her starting mark is an ) Tj /F4 13.2 Tf (inverse problem) Tj /F3 13.2 Tf (. You name the mark. Alice lifts the cover.) Tj T* ET
+BT 1 0 0 1 0 66.8 Tm 16 TL /F3 13.2 Tf .098039 .184314 .168627 rg (When you crossed off a row, you gave that journey a zero. Count one for each journey that fits) Tj T* (every reply. In the round on page 6b this sum over histories was three. The first lap returned each) Tj T* (hand to its own mark, so you could choose a second question about the same setting. Now the) Tj T* (sum is one, and you can point to the journey it counts. Working back from Alice\222s replies to her) Tj T* (starting mark is an ) Tj /F4 13.2 Tf (inverse problem) Tj /F3 13.2 Tf (. You name the mark. Alice lifts the cover.) Tj T* ET
 Q
 Q
 .678431 .74902 .729412 RG
@@ -10167,8 +10185,593 @@ BT 1 0 0 1 558.44 21 Tm (8) Tj T* ET
  
 endstream
 endobj
+34 0 obj
+<<
+/Length 10688
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 9 Tf 10.8 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 48 758 Tm (BACK WHERE?) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 498.97 758 Tm (Optional game) Tj T* ET
+.678431 .74902 .729412 RG
+.65 w
+n 48 749 m 564 749 l S
+BT /F3 34 Tf 40.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 48 696 Tm (What flipped the coin?) Tj T* ET
+q
+1 0 0 1 48 661.6 cm
+q
+.098039 .184314 .168627 rg
+BT 1 0 0 1 0 4.4 Tm /F3 14 Tf 18.4 TL (Alice puts a coin heads up beside the covered dial. She secretly picks a rule and keeps it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 621.6 cm
+q
+BT 1 0 0 1 0 21 Tm 17.5 TL /F5 14 Tf .098039 .184314 .168627 rg (Rim.) Tj /F3 14 Tf ( Flip when your place on the triangular rim crosses between 11 and 0.) Tj  T* /F5 14 Tf (Hand.) Tj /F3 14 Tf ( Flip when the dial hand crosses between 11 and 0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 582 cm
+q
+.098039 .184314 .168627 rg
+BT 1 0 0 1 0 20.1 Tm /F3 13.5 Tf 16.8 TL (Either direction counts. You hear every tick and acknowledgement. The flips are silent. Alice) Tj T* (shows the coin only when you end a walk at its starting rim mark and row.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 555 cm
+q
+.129412 .392157 .341176 rg
+BT 1 0 0 1 0 3 Tm /F3 16 Tf 19 TL (You name Alice\222s mark with the two cards. Can you also name her rule?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 498.6 cm
+q
+.098039 .184314 .168627 rg
+BT 1 0 0 1 0 36.9 Tm /F3 13.5 Tf 16.8 TL (Each lap takes you once round the rim and the hand once round the dial. Either rule flips the) Tj T* (coin once. After two laps it shows heads. You know exactly which journey you made. Play as) Tj T* (many laps as you like and both rules still give the same sounds and the same face.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 423.4 cm
+q
+BT 1 0 0 1 0 53.7 Tm 16.8 TL /F3 13.5 Tf .098039 .184314 .168627 rg (Turn to the unfolded torus on page 6b. Alice now lets you do what only the reader could do) Tj T* (before. Hold your place ) Tj /F4 13.5 Tf (p) Tj /F3 13.5 Tf ( on the rim and ask her to move up one row. She adds one to the) Tj T* (centre reading ) Tj /F4 13.5 Tf (h) Tj /F3 13.5 Tf (. The hand reads ) Tj /F4 13.5 Tf (p - h) Tj /F3 13.5 Tf (, so it moves back one mark. You may also go left on the) Tj T* (rim or down a row.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 378.4 cm
+q
+.129412 .392157 .341176 rg
+BT 1 0 0 1 0 22 Tm /F3 16 Tf 19 TL (Try right, up, left, down around any little square. Now find a closed walk that) Tj T* (gives the secret away.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 278.4 cm
+q
+1 0 0 1 0 0 cm
+0 0 0 RG
+1 w
+0 J
+0 j
+[] 0 d
+0 0 0 rg
+BT /F3 10 Tf 12 TL ET
+BT /F3 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+1 0 0 -1 0 93 cm
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 0 -23 Tm (One practice square) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 0 -42 Tm (Begin at rim 11 on row 11.) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 0 -58 Tm (Trace from each solid dot.) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 10.5 Tf 12.6 TL ET
+BT /F1 10.5 Tf 12.6 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 0 -80 Tm (Cover the answer while you try.) Tj T* ET
+Q
+Q
+q
+.894118 .937255 .917647 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 182 0 163 93 re f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 228.826 -18 Tm (Rim reading) Tj T* ET
+Q
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 240 76 m 285 76 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 264.75 76 m 268.8 76 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 268.8 76 m 263.3 78.53 l 263.3 73.47 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 285 76 m 285 31 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 285 51.25 m 285 47.2 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 285 47.2 m 287.53 52.7 l 282.47 52.7 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 285 31 m 240 31 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 260.25 31 m 256.2 31 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 256.2 31 m 261.7 28.47 l 261.7 33.53 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 240 31 m 240 76 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 240 55.75 m 240 59.8 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 240 59.8 m 237.47 54.3 l 242.53 54.3 l h
+f
+Q
+q
+.129412 .392157 .341176 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+243.2 76 m
+243.2 77.76731 241.7673 79.2 240 79.2 c
+238.2327 79.2 236.8 77.76731 236.8 76 c
+236.8 74.23269 238.2327 72.8 240 72.8 c
+241.7673 72.8 243.2 74.23269 243.2 76 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 221.328 -80 Tm (11) Tj T* ET
+Q
+Q
+q
+1 1 1 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+288.2 76 m
+288.2 77.76731 286.7673 79.2 285 79.2 c
+283.2327 79.2 281.8 77.76731 281.8 76 c
+281.8 74.23269 283.2327 72.8 285 72.8 c
+286.7673 72.8 288.2 74.23269 288.2 76 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 293.664 -80 Tm (0) Tj T* ET
+Q
+Q
+q
+1 1 1 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+288.2 31 m
+288.2 32.76731 286.7673 34.2 285 34.2 c
+283.2327 34.2 281.8 32.76731 281.8 31 c
+281.8 29.23269 283.2327 27.8 285 27.8 c
+286.7673 27.8 288.2 29.23269 288.2 31 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 293.664 -35 Tm (0) Tj T* ET
+Q
+Q
+q
+1 1 1 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+243.2 31 m
+243.2 32.76731 241.7673 34.2 240 34.2 c
+238.2327 34.2 236.8 32.76731 236.8 31 c
+236.8 29.23269 238.2327 27.8 240 27.8 c
+241.7673 27.8 243.2 29.23269 243.2 31 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 221.328 -35 Tm (11) Tj T* ET
+Q
+Q
+q
+.968627 .901961 .847059 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 353 0 163 93 re f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 396.16 -18 Tm (Hand reading) Tj T* ET
+Q
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 411 76 m 456 76 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 435.75 76 m 439.8 76 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 439.8 76 m 434.3 78.53 l 434.3 73.47 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 456 76 m 456 31 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 456 51.25 m 456 47.2 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 456 47.2 m 458.53 52.7 l 453.47 52.7 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 456 31 m 411 31 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 431.25 31 m 427.2 31 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 427.2 31 m 432.7 28.47 l 432.7 33.53 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 411 31 m 411 76 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.3 w
+0 J
+0 j
+[] 0 d
+n 411 55.75 m 411 59.8 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 411 59.8 m 408.47 54.3 l 413.53 54.3 l h
+f
+Q
+q
+.129412 .392157 .341176 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+414.2 76 m
+414.2 77.76731 412.7673 79.2 411 79.2 c
+409.2327 79.2 407.8 77.76731 407.8 76 c
+407.8 74.23269 409.2327 72.8 411 72.8 c
+412.7673 72.8 414.2 74.23269 414.2 76 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 395.664 -80 Tm (0) Tj T* ET
+Q
+Q
+q
+1 1 1 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+459.2 76 m
+459.2 77.76731 457.7673 79.2 456 79.2 c
+454.2327 79.2 452.8 77.76731 452.8 76 c
+452.8 74.23269 454.2327 72.8 456 72.8 c
+457.7673 72.8 459.2 74.23269 459.2 76 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 464.664 -80 Tm (1) Tj T* ET
+Q
+Q
+q
+1 1 1 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+459.2 31 m
+459.2 32.76731 457.7673 34.2 456 34.2 c
+454.2327 34.2 452.8 32.76731 452.8 31 c
+452.8 29.23269 454.2327 27.8 456 27.8 c
+457.7673 27.8 459.2 29.23269 459.2 31 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 464.664 -35 Tm (0) Tj T* ET
+Q
+Q
+q
+1 1 1 rg
+.129412 .392157 .341176 RG
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+414.2 31 m
+414.2 32.76731 412.7673 34.2 411 34.2 c
+409.2327 34.2 407.8 32.76731 407.8 31 c
+407.8 29.23269 409.2327 27.8 411 27.8 c
+412.7673 27.8 414.2 29.23269 414.2 31 c
+B*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 12 Tf 14.4 TL ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 392.328 -35 Tm (11) Tj T* ET
+Q
+Q
+Q
+Q
+Q
+Q
+.670588 .27451 .152941 RG
+.8 w
+n 48 268.4 m 564 268.4 l S
+q
+1 0 0 1 48 210 cm
+q
+.098039 .184314 .168627 rg
+BT 1 0 0 1 0 36.9 Tm /F3 13.5 Tf 16.8 TL (On this square Rim flips along the bottom and top edges, Hand along the top and left. Both) Tj T* (finish heads. On any little square the rim goes one step out and back. The hand retraces its first) Tj T* (dial edge on the second move and its third on the fourth. Every flip has a partner.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 135.8 cm
+q
+BT 1 0 0 1 0 53.7 Tm 16.8 TL /F3 13.5 Tf .098039 .184314 .168627 rg (Start heads up. Go straight up twelve rows. The rim stays put. The hand goes backwards once) Tj T* (around the dial, and you finish on your starting row. ) Tj /F5 13.5 Tf (Heads means Rim. Tails means Hand.) Tj /F3 13.5 Tf  T* (To find out what flipped the coin, you walked around the circle that once held the journeys you) Tj T* (might have made.) Tj /F3 11.5 Tf 6.75 Ts (1) Tj T* ET
+Q
+Q
+.294118 .376471 .352941 RG
+.6 w
+n 48 127.8 m 116 127.8 l S
+q
+1 0 0 1 48 83.2 cm
+q
+n 62.9856 1.05 m 395.6256 1.05 l S
+BT 1 0 0 1 0 28.8 Tm -0.076736 Tw 13.2 TL /F3 8.8 Tf .294118 .376471 .352941 rg 5.4 Ts (1) Tj /F3 10.8 Tf 0 Ts ( Give each edge +1 for leaving the coin alone or ) Tj /F6 10.8 Tf 13.2 TL (-) Tj /F3 10.8 Tf 13.2 TL (1 for a flip. Their product around a closed walk is the ) Tj /F4 10.8 Tf (Wilson loop) Tj /F3 10.8 Tf ( of) Tj T* 0 Tw (a ) Tj /F5 10.8 Tf (Z) Tj /F3 8.8 Tf -5.4 Ts (2) Tj /F3 10.8 Tf 0 Ts ( lattice gauge field. Both rules give +1 on every square. Their products differ around the circle through the rows.) Tj T* (Adapted from ) Tj (University of Cologne, ) Tj /F4 10.8 Tf (Quantum Field Theory III) Tj /F3 10.8 Tf (, sheet 10, exercise 11\(d\226e\)) Tj (.) Tj T* ET
+Q
+Q
+.678431 .74902 .729412 RG
+.65 w
+n 48 40 m 564 40 l S
+BT /F4 10 Tf 12 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 48 21 Tm (Widdershins) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 558.44 21 Tm (9) Tj T* ET
+ 
+endstream
+endobj
 xref
-0 32
+0 35
 0000000000 65535 f 
 0000000061 00000 n 
 0000000143 00000 n 
@@ -10189,28 +10792,31 @@ xref
 0000002596 00000 n 
 0000002792 00000 n 
 0000002988 00000 n 
-0000003058 00000 n 
-0000003367 00000 n 
-0000003490 00000 n 
-0000014302 00000 n 
-0000024510 00000 n 
-0000031838 00000 n 
-0000044943 00000 n 
-0000056558 00000 n 
-0000070741 00000 n 
-0000108356 00000 n 
-0000170477 00000 n 
-0000185619 00000 n 
+0000003207 00000 n 
+0000003422 00000 n 
+0000003492 00000 n 
+0000003801 00000 n 
+0000003934 00000 n 
+0000014746 00000 n 
+0000024954 00000 n 
+0000032282 00000 n 
+0000045387 00000 n 
+0000057002 00000 n 
+0000071185 00000 n 
+0000108800 00000 n 
+0000170921 00000 n 
+0000186063 00000 n 
+0000205125 00000 n 
 trailer
 <<
 /ID 
 [<66fa2440dbc6fc1bd3353558ae301c29><66fa2440dbc6fc1bd3353558ae301c29>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 20 0 R
-/Root 19 0 R
-/Size 32
+/Info 22 0 R
+/Root 21 0 R
+/Size 35
 >>
 startxref
-204685
+215866
 %%EOF

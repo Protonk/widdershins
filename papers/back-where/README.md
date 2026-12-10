@@ -1,6 +1,6 @@
 # Back Where?
 
-A ten-page illustrated paper. Pages 6a and 6b pause the first lap at its tick and follow the journeys Dido could still be making. The last sheet, numbered 8, is a complete two-person game with a twelve-mark dial, two triangular cards, and a coverable decoder. Print at actual size on US Letter, or fit the whole page to A4. Alice needs a pencil tip or small counter and something to screen the dial. [Read or print the paper](back-where.pdf) · [Theorem-to-paper guide](theorem-to-paper.md)
+An eleven-page illustrated paper. Pages 6a and 6b pause the first lap at its tick and follow the journeys Dido could still be making. Sheet 8 is a complete two-person game with a twelve-mark dial, two triangular cards, and a coverable decoder. Its conclusion counts the journeys that fit the replies. The optional final sheet, *What flipped the coin?*, lets Dido request a change of row. Print at actual size on US Letter, or fit the whole page to A4. Alice needs a pencil tip or small counter and something to screen the dial. [Read or print the paper](back-where.pdf) · [Theorem-to-paper guide](theorem-to-paper.md)
 
 ## Build from the checkout root
 
@@ -18,7 +18,7 @@ pdftoppm -r 108 -png papers/back-where/back-where.pdf .build/pages/back-where
 
 [Paper text and layout](build.py) use the checked-in [SVG masters](figures). They are editable in a vector editor. [Figure source](figures.py) regenerates them with `--write` and compares them with exact traces by default. The wheel, latch and lap labels come from their executors. Only drawing coordinates use floating point. The PDF uses standard types and invariant metadata. For a second build, pass `--output .build/reprint.pdf` to the typesetter and compare the two files with `cmp`.
 
-The print check extracts the printed axes, trace rows, six second-card choices and all 36 decoder cells. It locates each solid dot from its vector coordinates and compares it with the executor sampled at delivery. The two joins share the same corner labels, marked home readings and three surviving rows. [Print check](verify.py) · [Journey drawings](journey_figures.py) · [Delivered traces](../../experiments/dial_pauses.py)
+The print check extracts the printed axes, trace rows, six second-card choices and all 36 decoder cells. It locates each solid dot from its vector coordinates and compares it with the executor sampled at delivery. The two joins share the same corner labels, marked home readings and three surviving rows. The check also traces the four edges of the coin exercise and reads the example’s two sets of corner marks back from the printed page. [Print check](verify.py) · [Journey drawings](journey_figures.py) · [Delivered traces](../../experiments/dial_pauses.py)
 
 ## Reader tests
 
