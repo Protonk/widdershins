@@ -33,6 +33,24 @@ class PredeterminedTests(unittest.TestCase):
             self.assertEqual(machine.inspect().cycles, 7 + (s+sums[-1])//1)
         self.assertEqual(list(pc.harmonic_credits(0)), [])
 
+    def test_cuts_and_reciprocal_blocks(self):
+        from math import lcm
+        cuts = list(pc.initial_cuts(64))
+        self.assertEqual(cuts[:4], [0, Q(1, 2), Q(1, 6), Q(11, 12)])
+        self.assertEqual(len(set(cuts)), 64)
+        sums = [Q(0), *pc.harmonic_sums(32)]
+        for n in range(1, 21):
+            for m in range(n + 1, n + 13):
+                block = sums[m] - sums[n]
+                self.assertNotEqual(block.denominator, 1)
+                if m > n + 1:
+                    indices = range(n + 1, m + 1)
+                    common = lcm(*indices)
+                    numerators = [common // i for i in indices]
+                    self.assertEqual(sum(x % 2 for x in numerators), 1)
+                    self.assertEqual(common % 2, 0)
+                    self.assertEqual(block, Q(sum(numerators), common))
+
     def test_generator_and_acknowledgements(self):
         for phase in (Q(0), Q(1, 3), Q(11, 12)):
             for port in (request, home_request):

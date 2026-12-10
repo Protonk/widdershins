@@ -31,6 +31,11 @@ def harmonic_sums(horizon):
         yield total
 
 
+def initial_cuts(horizon):
+    """Cut positions in the initial phase space, in request order."""
+    return ((-h) % 1 for h in harmonic_sums(horizon))
+
+
 def floor_oracle(phase, credits, enhanced=False):
     """Independent lifted-coordinate calculation for a legal initial phase."""
     if not isinstance(phase, (Q, int)) or not 0 <= phase < 1:
