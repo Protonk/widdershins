@@ -16,6 +16,10 @@ In the existing oriented planar control, the receiver knows labelled $A,B$ in a 
 
 The following contracts, expected traces and theorem statements are targets for future work.
 
+Two additional obligations govern this investigation. Derive the completed-request floor and remainder from the interruptible gate transitions, prove that a full private handoff preserves the remaining execution, and compare the executable with the independent batch wheel.
+
+Also test a second delivery policy that measures exact home at completion. For grid size $M$, determine whether the residue together with exact grid alignment gives precisely $2M$ reusable classes. Prove the update, separate all classes by common requests, and include the integer grid $M=1$.
+
 ### 1. Deliver a return during an active request
 
 Give the caller a point at which it can receive a tick and pause before the executor spends the rest of the credit. Preserve the batch wheel as a reference or keep its contract through a wrapper that runs to exhaustion.
