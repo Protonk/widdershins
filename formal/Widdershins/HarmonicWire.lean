@@ -4,7 +4,7 @@ namespace Widdershins.Continuation
 open Wheel
 
 /-- Only an acknowledgement closes a word. A trailing run of ticks is still pending. -/
-private def frame [DecidableEq α] (tick : α) (count : ℕ) : List α → List (List α)
+def frame [DecidableEq α] (tick : α) (count : ℕ) : List α → List (List α)
   | [] => []
   | e::rest => if e = tick then frame tick (count+1) rest
                else (List.replicate count tick ++ [e]) :: frame tick 0 rest
@@ -19,7 +19,7 @@ private theorem read_word [DecidableEq α] {tick ack : α} (ha : ack ≠ tick) (
     rw [List.replicate_succ,List.cons_append,frame,if_pos rfl,ih]
     rw [show k+1+q = k+(q+1) by omega]
 
-private theorem read_complete [DecidableEq α] (tick : α) (ws : List (List α))
+theorem read_complete [DecidableEq α] (tick : α) (ws : List (List α))
     (valid : ∀ w ∈ ws, ∃ q ack, ack ≠ tick ∧ w = List.replicate q tick ++ [ack]) :
     frame tick 0 ws.flatten = ws := by
   induction ws with
