@@ -2,77 +2,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="516" height="200" viewBox="0 0 516 200" role="img">
   <title>The scalar triangle with its free momentum named on CA and then on AB</title>
   <rect x="0" y="0" width="254" height="200" fill="#e4efea" />
-  <text x="127" y="19" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Name the momentum on CA</text>
-  <line x1="127" y1="65" x2="65" y2="128" stroke="#216457" stroke-width="1.8" />
-  <line x1="92.9" y1="99.65" x2="87.32" y2="105.32" stroke="#216457" stroke-width="1.8" />
-  <polygon points="87.32,105.32 89.935,98.072 94.525,102.589" fill="#216457" stroke="none" stroke-width="1" />
-  <line x1="65" y1="128" x2="189" y2="128" stroke="#216457" stroke-width="1.8" />
-  <line x1="133.2" y1="128" x2="144.36" y2="128" stroke="#216457" stroke-width="1.8" />
-  <polygon points="144.36,128 137.36,131.22 137.36,124.78" fill="#216457" stroke="none" stroke-width="1" />
-  <line x1="189" y1="128" x2="127" y2="65" stroke="#216457" stroke-width="1.8" />
-  <line x1="154.9" y1="93.35" x2="149.32" y2="87.68" stroke="#216457" stroke-width="1.8" />
-  <polygon points="149.32,87.68 156.525,90.411 151.935,94.928" fill="#216457" stroke="none" stroke-width="1" />
-  <line x1="27" y1="158" x2="65" y2="128" stroke="#ab4627" stroke-width="1.4" />
-  <line x1="47.9" y1="141.5" x2="51.32" y2="138.8" stroke="#ab4627" stroke-width="1.4" />
-  <polygon points="51.32,138.8 48.321,144.684 44.9,140.352" fill="#ab4627" stroke="none" stroke-width="1" />
+  <text x="127" y="19" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Name the momentum on CA</text>
+  <line x1="65" y1="128" x2="127" y2="65" stroke="#216457" stroke-width="1.8" />
+  <line x1="99.1" y1="93.35" x2="104.68" y2="87.68" stroke="#216457" stroke-width="1.8" />
+  <polygon points="104.68,87.68 102.065,94.928 97.475,90.411" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="127" y1="65" x2="189" y2="128" stroke="#216457" stroke-width="1.8" />
+  <line x1="161.1" y1="99.65" x2="166.68" y2="105.32" stroke="#216457" stroke-width="1.8" />
+  <polygon points="166.68,105.32 159.475,102.589 164.065,98.072" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="189" y1="128" x2="65" y2="128" stroke="#216457" stroke-width="1.8" />
+  <line x1="120.8" y1="128" x2="109.64" y2="128" stroke="#216457" stroke-width="1.8" />
+  <polygon points="109.64,128 116.64,124.78 116.64,131.22" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="127" y1="30" x2="127" y2="65" stroke="#ab4627" stroke-width="1.4" />
+  <line x1="127" y1="49.25" x2="127" y2="52.4" stroke="#ab4627" stroke-width="1.4" />
+  <polygon points="127,52.4 124.24,46.4 129.76,46.4" fill="#ab4627" stroke="none" stroke-width="1" />
   <line x1="227" y1="158" x2="189" y2="128" stroke="#ab4627" stroke-width="1.4" />
   <line x1="206.1" y1="141.5" x2="202.68" y2="138.8" stroke="#ab4627" stroke-width="1.4" />
   <polygon points="202.68,138.8 209.1,140.352 205.679,144.684" fill="#ab4627" stroke="none" stroke-width="1" />
-  <line x1="127" y1="65" x2="127" y2="30" stroke="#ab4627" stroke-width="1.4" />
-  <line x1="127" y1="45.75" x2="127" y2="42.6" stroke="#ab4627" stroke-width="1.4" />
-  <polygon points="127,42.6 129.76,48.6 124.24,48.6" fill="#ab4627" stroke="none" stroke-width="1" />
-  <circle cx="65" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="53" y="126" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
-  <circle cx="189" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="201" y="126" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <line x1="65" y1="128" x2="27" y2="158" stroke="#ab4627" stroke-width="1.4" />
+  <line x1="44.1" y1="144.5" x2="40.68" y2="147.2" stroke="#ab4627" stroke-width="1.4" />
+  <polygon points="40.68,147.2 43.679,141.316 47.1,145.648" fill="#ab4627" stroke="none" stroke-width="1" />
   <circle cx="127" cy="65" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="114" y="63" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
-  <text x="25" y="151" font-family="Helvetica" font-size="11" fill="#ab4627" text-anchor="end" font-weight="normal">6 in</text>
-  <text x="229" y="151" font-family="Helvetica" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">4 in</text>
-  <text x="136" y="38" font-family="Helvetica" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">10 out</text>
-  <text x="86" y="96" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="end" font-weight="normal">q</text>
-  <text x="127" y="149" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="normal">q + 6</text>
-  <text x="168" y="96" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">q + 10</text>
+  <text x="115" y="63" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <circle cx="189" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="201" y="126" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <circle cx="65" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="52" y="126" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
+  <text x="6" y="149" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">10 out</text>
+  <text x="229" y="151" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">4 in</text>
+  <text x="136" y="38" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">6 in</text>
+  <text x="86" y="96" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="end" font-weight="normal">q</text>
+  <text x="127" y="149" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="normal">q + 10</text>
+  <text x="168" y="96" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">q + 6</text>
   <line x1="14" y1="166" x2="240" y2="166" stroke="#adbfba" stroke-width="0.7" />
-  <text x="18" y="187" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">q = 3</text>
-  <text x="94" y="187" font-family="Helvetica" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">CA  3</text>
-  <text x="158" y="187" font-family="Helvetica" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">AB  9</text>
-  <text x="220" y="187" font-family="Helvetica" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">BC  13</text>
+  <text x="18" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">q = 3</text>
+  <text x="94" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">CA  3</text>
+  <text x="158" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">AB  9</text>
+  <text x="220" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">BC  13</text>
   <rect x="262" y="0" width="254" height="200" fill="#e4efea" />
-  <text x="389" y="19" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Name the momentum on AB</text>
-  <line x1="389" y1="65" x2="327" y2="128" stroke="#216457" stroke-width="1.8" />
-  <line x1="354.9" y1="99.65" x2="349.32" y2="105.32" stroke="#216457" stroke-width="1.8" />
-  <polygon points="349.32,105.32 351.935,98.072 356.525,102.589" fill="#216457" stroke="none" stroke-width="1" />
-  <line x1="327" y1="128" x2="451" y2="128" stroke="#216457" stroke-width="1.8" />
-  <line x1="395.2" y1="128" x2="406.36" y2="128" stroke="#216457" stroke-width="1.8" />
-  <polygon points="406.36,128 399.36,131.22 399.36,124.78" fill="#216457" stroke="none" stroke-width="1" />
-  <line x1="451" y1="128" x2="389" y2="65" stroke="#216457" stroke-width="1.8" />
-  <line x1="416.9" y1="93.35" x2="411.32" y2="87.68" stroke="#216457" stroke-width="1.8" />
-  <polygon points="411.32,87.68 418.525,90.411 413.935,94.928" fill="#216457" stroke="none" stroke-width="1" />
-  <line x1="289" y1="158" x2="327" y2="128" stroke="#ab4627" stroke-width="1.4" />
-  <line x1="309.9" y1="141.5" x2="313.32" y2="138.8" stroke="#ab4627" stroke-width="1.4" />
-  <polygon points="313.32,138.8 310.321,144.684 306.9,140.352" fill="#ab4627" stroke="none" stroke-width="1" />
+  <text x="389" y="19" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Name the momentum on AB</text>
+  <line x1="327" y1="128" x2="389" y2="65" stroke="#216457" stroke-width="1.8" />
+  <line x1="361.1" y1="93.35" x2="366.68" y2="87.68" stroke="#216457" stroke-width="1.8" />
+  <polygon points="366.68,87.68 364.065,94.928 359.475,90.411" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="389" y1="65" x2="451" y2="128" stroke="#216457" stroke-width="1.8" />
+  <line x1="423.1" y1="99.65" x2="428.68" y2="105.32" stroke="#216457" stroke-width="1.8" />
+  <polygon points="428.68,105.32 421.475,102.589 426.065,98.072" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="451" y1="128" x2="327" y2="128" stroke="#216457" stroke-width="1.8" />
+  <line x1="382.8" y1="128" x2="371.64" y2="128" stroke="#216457" stroke-width="1.8" />
+  <polygon points="371.64,128 378.64,124.78 378.64,131.22" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="389" y1="30" x2="389" y2="65" stroke="#ab4627" stroke-width="1.4" />
+  <line x1="389" y1="49.25" x2="389" y2="52.4" stroke="#ab4627" stroke-width="1.4" />
+  <polygon points="389,52.4 386.24,46.4 391.76,46.4" fill="#ab4627" stroke="none" stroke-width="1" />
   <line x1="489" y1="158" x2="451" y2="128" stroke="#ab4627" stroke-width="1.4" />
   <line x1="468.1" y1="141.5" x2="464.68" y2="138.8" stroke="#ab4627" stroke-width="1.4" />
   <polygon points="464.68,138.8 471.1,140.352 467.679,144.684" fill="#ab4627" stroke="none" stroke-width="1" />
-  <line x1="389" y1="65" x2="389" y2="30" stroke="#ab4627" stroke-width="1.4" />
-  <line x1="389" y1="45.75" x2="389" y2="42.6" stroke="#ab4627" stroke-width="1.4" />
-  <polygon points="389,42.6 391.76,48.6 386.24,48.6" fill="#ab4627" stroke="none" stroke-width="1" />
-  <circle cx="327" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="315" y="126" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
-  <circle cx="451" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="463" y="126" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <line x1="327" y1="128" x2="289" y2="158" stroke="#ab4627" stroke-width="1.4" />
+  <line x1="306.1" y1="144.5" x2="302.68" y2="147.2" stroke="#ab4627" stroke-width="1.4" />
+  <polygon points="302.68,147.2 305.679,141.316 309.1,145.648" fill="#ab4627" stroke="none" stroke-width="1" />
   <circle cx="389" cy="65" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="376" y="63" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
-  <text x="287" y="151" font-family="Helvetica" font-size="11" fill="#ab4627" text-anchor="end" font-weight="normal">6 in</text>
-  <text x="491" y="151" font-family="Helvetica" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">4 in</text>
-  <text x="398" y="38" font-family="Helvetica" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">10 out</text>
-  <text x="348" y="96" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="end" font-weight="normal">r − 6</text>
-  <text x="389" y="149" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="normal">r</text>
-  <text x="430" y="96" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">r + 4</text>
+  <text x="377" y="63" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <circle cx="451" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="463" y="126" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <circle cx="327" cy="128" r="3.5" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="314" y="126" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
+  <text x="268" y="149" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">10 out</text>
+  <text x="491" y="151" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">4 in</text>
+  <text x="398" y="38" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#ab4627" text-anchor="start" font-weight="normal">6 in</text>
+  <text x="348" y="96" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="end" font-weight="normal">r − 6</text>
+  <text x="389" y="149" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="normal">r + 4</text>
+  <text x="430" y="96" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">r</text>
   <line x1="276" y1="166" x2="502" y2="166" stroke="#adbfba" stroke-width="0.7" />
-  <text x="280" y="187" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">r = 9</text>
-  <text x="356" y="187" font-family="Helvetica" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">CA  3</text>
-  <text x="420" y="187" font-family="Helvetica" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">AB  9</text>
-  <text x="482" y="187" font-family="Helvetica" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">BC  13</text>
+  <text x="280" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">r = 9</text>
+  <text x="356" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">CA  3</text>
+  <text x="420" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">AB  9</text>
+  <text x="482" y="187" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="normal">BC  13</text>
 </svg>

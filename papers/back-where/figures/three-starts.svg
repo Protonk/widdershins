@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="516" height="116" viewBox="0 0 516 116" role="img">
   <title>One first-card report branches into three audible second-card reports</title>
-  <text x="16" y="17" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">First card   /   6, 4, 2</text>
-  <text x="243" y="17" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">Second card   /   8, 2, 2</text>
+  <text x="16" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">First card   /   6, 4, 2</text>
+  <text x="243" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="start" font-weight="bold">Second card   /   8, 2, 2</text>
   <rect x="423" y="0" width="93" height="116" fill="#f7e6d8" />
-  <text x="469.5" y="17" font-family="Helvetica" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">Alice’s mark</text>
+  <text x="469.5" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">Alice’s mark</text>
   <line x1="16" y1="26" x2="408" y2="26" stroke="#adbfba" stroke-width="0.7" />
   <rect x="16" y="56" width="125" height="28" fill="#e4efea" />
-  <text x="78.5" y="75" font-family="Helvetica" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">Leg 2, away</text>
+  <text x="78.5" y="75" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#192f2b" text-anchor="middle" font-weight="bold">Leg 2, away</text>
   <line x1="141" y1="70" x2="167" y2="70" stroke="#216457" stroke-width="1.4" />
   <path d="M 167 70 C 196 70 194 40 226 40" fill="none" stroke="#216457" stroke-width="1.4" />
   <circle cx="226" cy="40" r="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
-  <text x="243" y="44" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 2, away</text>
+  <text x="243" y="44" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 2, away</text>
   <line x1="337" y1="40" x2="432" y2="40" stroke="#adbfba" stroke-width="0.8" />
-  <text x="469.5" y="45" font-family="Helvetica" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">3</text>
+  <text x="469.5" y="45" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">3</text>
   <path d="M 167 70 C 196 70 194 70 226 70" fill="none" stroke="#216457" stroke-width="1.4" />
   <circle cx="226" cy="70" r="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
-  <text x="243" y="74" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 1, home</text>
+  <text x="243" y="74" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 1, home</text>
   <line x1="337" y1="70" x2="432" y2="70" stroke="#adbfba" stroke-width="0.8" />
-  <text x="469.5" y="75" font-family="Helvetica" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">4</text>
+  <text x="469.5" y="75" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">4</text>
   <path d="M 167 70 C 196 70 194 100 226 100" fill="none" stroke="#216457" stroke-width="1.4" />
   <circle cx="226" cy="100" r="2.7" fill="#216457" stroke="none" stroke-width="1.6" />
-  <text x="243" y="104" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 1, away</text>
+  <text x="243" y="104" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="start" font-weight="normal">Leg 1, away</text>
   <line x1="337" y1="100" x2="432" y2="100" stroke="#adbfba" stroke-width="0.8" />
-  <text x="469.5" y="105" font-family="Helvetica" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">5</text>
+  <text x="469.5" y="105" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">5</text>
 </svg>

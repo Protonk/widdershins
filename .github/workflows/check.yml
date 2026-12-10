@@ -39,3 +39,4 @@ jobs:
           "$RUNNER_TEMP/paper/bin/python" papers/back-where/build.py --output "$RUNNER_TEMP/back-where.pdf"
           cmp papers/back-where/back-where.pdf "$RUNNER_TEMP/back-where.pdf"
           python3 papers/back-where/verify.py "$RUNNER_TEMP/back-where.pdf"
+          "$RUNNER_TEMP/paper/bin/python" papers/back-where/test_print.py

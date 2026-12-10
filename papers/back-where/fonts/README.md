@@ -1,0 +1,5 @@
+# The print faces in Back Where?
+
+Six of the OpenType files supply the original Latin Modern Roman and Sans faces by Bogusław Jackowski and Janusz M. Nowacki. The seventh face, Latin Modern Math, supplies such signs as ≡ and ∈. These copies come from Debian’s `fonts-lmodern_2.005-1_all.deb`, SHA-256 `027cd4ddc91b9254bd7fd9b9ce55d58c095319f691d4d7cbd09d2e4a99c58398`. The upstream fonts are distributed under the GUST Font License and LPPL. [Latin Modern](https://ctan.org/pkg/lm) · [Latin Modern Math](https://ctan.org/pkg/lm-math) · [Debian distribution](https://deb.debian.org/debian/pool/main/l/lmodern/) · [Font license](GUST-FONT-LICENSE.TXT)
+
+The typesetter reads these files directly. For ReportLab it converts the selected cubic outlines to quadratic outlines in memory with FontTools, keeps the original advances and embeds named BW subsets in the PDF. The Roman 17 cut supplies the title, Roman 10 supplies text, italic and bold, and Sans 10 supplies the diagram lettering. [Embedding code](../print_fonts.py)

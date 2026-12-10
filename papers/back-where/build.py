@@ -5,6 +5,7 @@ from pathlib import Path
 
 from reportlab.graphics import renderPDF
 from reportlab.lib import colors
+from reportlab.lib.enums import TA_JUSTIFY, TA_LEFT
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfgen.canvas import Canvas
@@ -12,24 +13,30 @@ from reportlab.platypus import Paragraph
 from svglib.svglib import svg2rlg
 
 from figures import FIRST, GRAY, GREEN, HERE, INK, LIGHT, RUST, private_trace
+from print_fonts import BOLD, ITALIC, ROMAN, TITLE, register_print_fonts
 from experiments.closed_diagrams import compact, decoder_rows, departure, fixed_pairs
 
 
 WIDTH, HEIGHT = letter
-MARGIN = 48
+MARGIN = 0.85 * 72
 MEASURE = WIDTH - 2 * MARGIN
 HOME = {True: "home", False: "away"}
+AUTHOR = "Adam (adam@adampunk.com)"
+TEXT = "#161616"
 
 
 class Paper:
     def __init__(self, output):
-        self.c = Canvas(str(output), pagesize=letter, pageCompression=0, invariant=1)
+        register_print_fonts()
+        self.c = Canvas(
+            str(output), pagesize=letter, pageCompression=0, invariant=1, initialFontName=ROMAN
+        )
         self.c.setTitle("Back Where?")
-        self.c.setAuthor("Widdershins")
+        self.c.setAuthor(AUTHOR)
         self.c.setSubject("Closing a walk and reading a covered dial in two laps")
         self.number = 0
 
-    def text(self, x, top, string, font="Helvetica", size=11, ink=INK, align="left"):
+    def text(self, x, top, string, font=ROMAN, size=11, ink=TEXT, align="left"):
         c = self.c
         c.setFont(font, size)
         c.setFillColor(colors.HexColor(ink))
@@ -41,28 +48,26 @@ class Paper:
         self.c.setLineWidth(width)
         self.c.line(x1, HEIGHT - y1, x2, HEIGHT - y2)
 
-    def rect(self, x, top, w, h, fill):
-        self.c.setFillColor(colors.HexColor(fill))
-        self.c.rect(x, HEIGHT - top - h, w, h, fill=1, stroke=0)
-
-    def begin(self, title, section, *, cover=False, folio=None):
+    def begin(self, title, *, note=None, cover=False, folio=None):
         self.number += 1
         self.folio = folio if folio is not None else self.number
-        self.text(MARGIN, 34, "WIDDERSHINS" if cover else "BACK WHERE?", "Helvetica-Bold", 9, GREEN)
-        self.text(WIDTH - MARGIN, 34, section, "Helvetica", 10, GRAY, "right")
-        self.line(MARGIN, 43, WIDTH - MARGIN, 43)
-        if title is None:
-            self.y = 66
-            return
-        self.text(MARGIN, 92 if cover else 96, title, "Times-Roman", 50 if cover else 34, INK)
-        self.y = 103 if cover else 112
+        self.y = MARGIN
+        if cover:
+            self.text(WIDTH / 2, self.y + 14, title, TITLE, 18, align="center")
+            self.y += 31
+        elif title:
+            self.text(MARGIN, self.y + 11, title, BOLD, 15)
+            if note:
+                self.text(WIDTH - MARGIN, self.y + 10, note, ITALIC, 10, align="right")
+            self.y += 26
 
-    def para(self, content, *, size=14, leading=18.4, space=10, font="Times-Roman", ink=INK):
+    def para(self, content, *, size=11, leading=14.2, space=10, font=ROMAN, ink=TEXT):
         style = ParagraphStyle(
             "prose",
             fontName=font,
             fontSize=size,
             leading=leading,
+            alignment=TA_JUSTIFY if font == ROMAN and size <= 11 else TA_LEFT,
             textColor=colors.HexColor(ink),
             allowWidows=0,
             allowOrphans=0,
@@ -75,15 +80,16 @@ class Paper:
         self.y += h + space
 
     def small(self, content, space=10):
-        self.para(content, size=11.5, leading=15, space=space, font="Helvetica", ink=GRAY)
+        self.para(content, size=9.6, leading=12.6, space=space, font=ITALIC)
 
     def heading(self, content):
         self.y += 13
-        self.text(MARGIN, self.y, content, "Helvetica-Bold", 12, GREEN)
+        self.text(MARGIN, self.y, content, BOLD, 11.6)
         self.y += 8
 
     def figure(self, name, scale=1, space=7):
         drawing = svg2rlg(str(HERE / "figures" / (name + ".svg")))
+        scale = min(scale, MEASURE / drawing.width)
         w, h = drawing.width * scale, drawing.height * scale
         self.c.saveState()
         self.c.translate((WIDTH - w) / 2, HEIGHT - self.y - h)
@@ -95,46 +101,47 @@ class Paper:
     def table(self, headers, rows, widths, *, row=21, body=11, header=10, highlight=None):
         x = MARGIN
         y = self.y
-        self.rect(x, y, sum(widths), row, GREEN)
+        factor = MEASURE / sum(widths)
+        widths = [w * factor for w in widths]
+        self.line(x, y, x + MEASURE, y, GREEN, 0.85)
         for h, w in zip(headers, widths):
-            self.text(x + w / 2, y + row * 0.69, h, "Helvetica-Bold", header, "#ffffff", "center")
+            self.text(x + w / 2, y + row * 0.69, h, BOLD, header, TEXT, "center")
             x += w
+        self.line(MARGIN, y + row, MARGIN + MEASURE, y + row, LIGHT, 0.6)
         for i, values in enumerate(rows):
             top = y + (i + 1) * row
-            if i % 2 == 0:
-                self.rect(MARGIN, top, sum(widths), row, "#f1f5f2")
             x = MARGIN
             for j, (v, w) in enumerate(zip(values, widths)):
                 self.text(
                     x + w / 2,
                     top + row * 0.70,
                     v,
-                    "Helvetica-Bold" if j == highlight else "Helvetica",
+                    BOLD if j == highlight else ROMAN,
                     body,
-                    GREEN if j == highlight else INK,
+                    GREEN if j == highlight else TEXT,
                     "center",
                 )
                 x += w
-        self.y += row * (len(rows) + 1) + 8
+        self.y += row * (len(rows) + 1)
+        self.line(MARGIN, self.y, MARGIN + MEASURE, self.y, GREEN, 0.85)
+        self.y += 8
 
     def end(self):
         if self.y > 740:
             raise ValueError(f"page {self.number} runs to {self.y:.1f} pt, beyond its text area")
-        self.line(MARGIN, 752, WIDTH - MARGIN, 752)
-        self.text(MARGIN, 771, "Widdershins", "Times-Italic", 10, GRAY)
-        self.text(WIDTH - MARGIN, 771, str(self.folio), "Helvetica", 10, GRAY, "right")
+        self.text(WIDTH / 2, 763, self.folio, ROMAN, 10.5, align="center")
         self.c.showPage()
 
 
 def beginning(p):
-    p.begin("Back Where?", "A game for two people", cover=True)
+    p.begin("Back Where?", cover=True)
     p.para(
         '<para leftIndent="12"><i>“So what I told you was true… from a certain point of view.”</i><br/>'
         '<font size="10.5">— Obi-Wan Kenobi, <i>Return of the Jedi</i> &nbsp;'
         '<link href="https://clip.cafe/star-wars-episode-vi-return-of-the-jedi-1983/your-father/t/22?utm_source=chatgpt.com">'
         "<u>Clip Cafe</u></link></font></para>",
-        size=12.5,
-        leading=15,
+        size=10,
+        leading=13,
         space=10,
         ink=GRAY,
     )
@@ -145,21 +152,17 @@ def beginning(p):
         "making, for all you know. In one round of the game, three of those journeys sound exactly "
         "alike, down to Alice’s last reply. You know you’re back where you started. You gave every "
         "instruction and heard every answer. Which of the three journeys did you make?",
-        size=13.5,
-        leading=16.7,
         space=16,
     )
     p.para(
         "A walker leaves home, turns around at one of two stations, and comes back.<br/>"
         "You hear one tick. Did the walker visit station 2?",
-        size=16.8,
-        leading=21.5,
+        size=13,
+        leading=16.5,
         space=6,
     )
     p.para(
         "Try answering before you uncover the walker's two possible routes.",
-        size=13,
-        leading=16.5,
         space=8,
     )
     p.figure("excursions", 0.88, space=6)
@@ -167,31 +170,25 @@ def beginning(p):
         "On either route the walker makes two moves and ends at station 0. The clock arms on departure, "
         "waits for a turn, and ticks once on return. Cover the walker's side of the picture. "
         "What could you say that would be right for both walks?",
-        size=13.5,
-        leading=16.7,
         space=4,
     )
     p.heading("Give the walker something to carry home")
     p.para(
         "Start a latch at 0. Visiting station 2 sets it to 1, and the return trip preserves it. "
         "Have the walker send its value with the tick. Now the two replies differ.",
-        size=13.5,
-        leading=16.7,
         space=4,
     )
     p.figure("latch", 0.94, space=4)
     p.para(
         "That little latch remembers a place the walker has left. What could a traveller learn about "
         "the place she comes <i>back to</i>?",
-        size=14,
-        leading=17,
         space=0,
     )
     p.end()
 
 
 def wheel(p):
-    p.begin("What has finished at a tick?", "The wheel")
+    p.begin("What has finished at a tick?")
     p.para(
         "Let one unit of credit pay for a complete outward and inward stroke. A hand shows the wheel's "
         "<i>phase</i>, its progress through the stroke. At zero the walker departs. At half a turn "
@@ -205,7 +202,7 @@ def wheel(p):
     p.figure("wheel")
     p.para(
         "Only 1/6 of the fourth credit was needed to reach home. At the <b>second tick</b> there is "
-        "still 1/4 - 1/6 = <b>1/12</b> owed. The wheel resumes, spends that last twelfth and acknowledges. "
+        "still <nobr>1/4&nbsp;−&nbsp;1/6&nbsp;=&nbsp;<b>1/12</b></nobr> owed. The wheel resumes, spends that last twelfth and acknowledges. "
         "The hand is already away from home when that acknowledgement arrives."
     )
     p.heading("Dido gets the controls")
@@ -223,18 +220,18 @@ def wheel(p):
 
 
 def close(p):
-    p.begin("Close it with one more credit", "The two questions")
+    p.begin("Close it with one more credit")
     p.para(
         "We can close every finite walk by arithmetic. The traveller can know she is back where she "
         "started and still be unable to say where that is.",
-        size=18,
-        leading=22,
+        size=14,
+        leading=17.5,
         ink=GREEN,
         space=10,
     )
     p.para(
         "Add the credits to get <i>U</i>. Let <i>m</i> be the least whole number at least <i>U</i>. "
-        "Send <i>m - U</i>. The total is now exactly <i>m</i> turns. From any start <i>s</i> the hand "
+        "Send <i>m&nbsp;−&nbsp;U</i>. The total is now exactly <i>m</i> turns. From any start <i>s</i> the hand "
         "finishes at <i>s</i>, with <i>m</i> more cycles complete and the wheel ready again. "
         "Only one credit from zero up to one, excluding one, makes the total whole. "
         "An empty walk or a whole total takes a zero credit and still earns an acknowledgement."
@@ -247,13 +244,13 @@ def close(p):
     p.heading("Have you returned to your starting position?")
     p.para(
         "Yes. The schedule already tells Dido which instruction closes the walk. She can predict its reply. She has tallied <i>T</i> ticks, and the "
-        "whole trip gives <i>m</i>. Alice must deliver <i>m - T</i> more ticks and then say <i>done</i>. "
+        "whole trip gives <i>m</i>. Alice must deliver <i>m&nbsp;−&nbsp;T</i> more ticks and then say <i>done</i>. "
         "Dido can append that word herself or remove it again."
     )
     p.heading("Which position is it?")
     p.para(
         "Unroll the dial. After each partial sum <i>V</i>, the tally is the whole-number part of "
-        "<i>s + V</i>. Shift the start a little to the right. Choose a positive rational shift smaller "
+        "<i>s&nbsp;+&nbsp;V</i>. Shift the start a little to the right. Choose a positive rational shift smaller "
         "than the distance to 1 from the start and to the next <i>strictly greater</i> integer from "
         "every endpoint, including the close. There are finitely many positive distances. "
         "Even an exact landing has room on its right. Every tally and every ordinary reply stays the same."
@@ -267,7 +264,7 @@ def close(p):
 
 
 def plane(p):
-    p.begin("Continue the route", "Two coordinates")
+    p.begin("Continue the route")
     p.para(
         "Take three named reversible steps <i>u, v, w</i>. Allow steps to commute. Let one of each "
         "cancel together, so <i>u + v + w = 0</i>. These rules and inverse cancellation give "
@@ -275,7 +272,7 @@ def plane(p):
     )
     p.para(
         "Count the signed steps as <i>(a, b, c)</i>. Subtract <i>c</i> copies of the cancelling triple. "
-        "Its normal address is <nobr><b>(a - c, b - c, 0)</b></nobr>. Both differences survive every allowed change. "
+        "Its normal address is <nobr><b>(a&nbsp;−&nbsp;c,&nbsp;b&nbsp;−&nbsp;c,&nbsp;0)</b></nobr>. Both differences survive every allowed change. "
         "Every integer pair is reachable and two different pairs can never be joined."
     )
     p.figure("tiles", space=3)
@@ -295,13 +292,13 @@ def plane(p):
     p.para(
         "Read <i>u, v, w</i> as 6, 4, 2 twelfths. Their sum is twelve. The same readings work on all "
         "three surfaces. Take two <i>u</i> steps from the origin. The dial reads zero again, "
-        "while the address has changed from (0, 0) to (2, 0)."
+        "while the address has changed from (0,&nbsp;0) to (2,&nbsp;0)."
     )
     p.end()
 
 
 def assembly(p):
-    p.begin("Join the spokes", "An interior place")
+    p.begin("Join the spokes")
     p.para(
         "Cut out three separate triangles in imagination. Each piece has one outer edge to travel along. "
         "Its other two edges are spokes, one at the incoming outer endpoint and one at the outgoing endpoint."
@@ -317,9 +314,9 @@ def assembly(p):
     p.para(
         "Call its reading <i>h</i>. Start the outer rim at zero and add 6, 4, 2, wrapping at twelve. "
         "The corner readings <i>p</i> are 0, 6, 10, then 0 again. The incoming spoke reading <i>a</i> "
-        "also adds the edge credit. At every corner <i>p - a</i> is therefore the same number. "
+        "also adds the edge credit. At every corner <i>p&nbsp;−&nbsp;a</i> is therefore the same number. "
         "It is <i>h</i>, and every choice of <i>h</i> works. The covered wheel starts at "
-        "<i>a = -h</i>, with all numbers taken around the dial."
+        "<i>a = −h</i>, with all numbers taken around the dial."
     )
     p.para(
         "If Alice reports home at B, the spoke there reads zero and Dido learns <i>h = 6</i>. She "
@@ -327,16 +324,18 @@ def assembly(p):
         "The report supplied its value."
     )
     p.para(
-        "Two neighbouring triangles may share the same outer edge while their inner values differ. "
-        "Carry a spoke at an equally labelled endpoint into the next triangle and its value travels too. "
-        "The shared <i>p</i> and <i>a</i> fix the difference. Alice can give Dido a second lap "
-        "around the very same setting."
+        "Two triangles can share both marks on an outer edge and still have different centre readings. "
+        "Now carry the spoke into the next triangle at a corner with the same rim mark <i>p</i>. "
+        "Both triangles have the same hand reading <i>a</i> there. Each centre must read "
+        "<i>h = p&nbsp;−&nbsp;a</i>, so the difference between the two centres is zero modulo twelve. "
+        "At rim zero, for instance, carrying a hand reading of 3 gives 9 at both centres. "
+        "Dido can change cards at that corner while Alice leaves the hand on 3."
     )
     p.end()
 
 
 def twelve(p):
-    p.begin("Twelve ways around one triangle", "Home and away")
+    p.begin("Twelve ways around one triangle")
     p.para(
         "Give request number <i>n</i> a credit of <i>1/n</i>. Stop at request <i>N</i>. "
         "If their sum is <i>H</i>, the gap from <i>H</i> to its ceiling has two uses. It is the "
@@ -379,24 +378,22 @@ def twelve(p):
         "say away. Even with home measured throughout, closing leaves their answers tied. Among rational starts, ambiguity "
         "persists from 1/3 at every finite harmonic horizon. It never hits a home cut, so its open interval "
         "always supplies a rival. That rival can change with the horizon. Across all starts, the closed harmonic walk has <i>N</i> ordinary report types and <i>2N</i> with home measured.",
-        size=13,
-        leading=16.8,
     )
     p.end()
 
 
 def at_the_sound(p):
-    p.begin("At the sound", "The covered lap", folio="6a")
+    p.begin("At the sound", folio="6a")
     p.para(
         "Dido asks for six on Alice's covered dial. No tick. Alice says <i>Away.</i> Dido asks for four.",
         space=3,
     )
-    p.para("<i>Tick.</i>", size=24, leading=28, space=7, ink=RUST)
+    p.para("<i>Tick.</i>", size=18, leading=22, space=7, ink=RUST)
     p.para(
         "Put your finger where the hand is on the dial.<br/>"
         "Now put your other finger where Dido has got to on the triangle.",
-        size=16,
-        leading=20,
+        size=12.5,
+        leading=16,
         space=7,
     )
     p.figure("finger-marks", space=9)
@@ -415,8 +412,8 @@ def at_the_sound(p):
     p.para(
         "Unfold the rim. The distance spent is <i>p</i>, which Dido knows at each acknowledgement. "
         "Draw a whole strip for each possible centre reading <i>h</i>. Read the spoke arrow from "
-        "centre to rim. Its end minus its start gives the hand, <i>a = p - h</i> modulo twelve. "
-        "At departure <i>p</i> is zero, so the hand reads <i>-h</i>.",
+        "centre to rim. Its end minus its start gives the hand, <i>a = p&nbsp;−&nbsp;h</i> modulo twelve. "
+        "At departure <i>p</i> is zero, so the hand reads <i>−h</i>.",
         space=5,
     )
     p.figure("pause-strips", space=5)
@@ -429,7 +426,7 @@ def at_the_sound(p):
 
 
 def around_the_seam(p):
-    p.begin("Follow one row", "The same corner", folio="6b")
+    p.begin("Follow one row", folio="6b")
     p.para(
         "After the six, rows seven through twelve fit. At the tick, your finger lay on the home "
         "diagonal at seven, eight, nine or ten. Row ten spent its last unit reaching zero. Only "
@@ -452,15 +449,15 @@ def around_the_seam(p):
     p.para(
         "Dido travels around one circle of this torus. The other runs through the journeys she "
         "might be making, for all she knows.",
-        size=17,
-        leading=20.5,
+        size=13.5,
+        leading=17,
         space=8,
         ink=GREEN,
     )
     p.para(
         "The dial gives twelve marked rows. Fill the surface by letting both readings vary through "
         "whole circles. In turns, (<i>p</i>, <i>h</i>) ∈ (<b>R</b>/<b>Z</b>)<super>2</super>, "
-        "<i>a = p - h</i> modulo one. Moving up tries another setting Alice might have chosen at the "
+        "<i>a = p&nbsp;−&nbsp;h</i> modulo one. Moving up tries another setting Alice might have chosen at the "
         "outset. Alice keeps one <i>h</i> throughout the lap.",
         space=7,
     )
@@ -471,18 +468,18 @@ def around_the_seam(p):
     )
     p.para(
         "When Dido first stood at this corner, how many rows could she have been on? How many now?",
-        size=15.5,
-        leading=18,
+        size=12,
+        leading=15,
         space=6,
     )
     baseline = p.y + 12
-    p.text(MARGIN, baseline, "Twelve going out.", "Helvetica-Bold", 12, GREEN)
-    p.text(WIDTH - MARGIN, baseline, "Three coming back.", "Helvetica-Bold", 12, GREEN, "right")
+    p.text(MARGIN, baseline, "Twelve going out.", BOLD, 11, GREEN)
+    p.text(WIDTH - MARGIN, baseline, "Three coming back.", BOLD, 11, GREEN, "right")
     p.line(280, baseline - 2, 293, baseline - 11, GREEN, 1.3)
     p.line(280, baseline - 2, 297, baseline - 2, GREEN, 1.3)
     p.c.setFillColor(colors.HexColor(GREEN))
     p.c.circle(280, HEIGHT - baseline + 2, 2.8, stroke=0, fill=1)
-    p.text(303, baseline, "0 / 12", "Helvetica", 11, INK)
+    p.text(303, baseline, "0 / 12", ROMAN, 11, INK)
     p.y += 22
     p.para(
         "The joined edges identify a place. Dido has brought a record back with her.",
@@ -492,7 +489,7 @@ def around_the_seam(p):
 
 
 def discovery(p):
-    p.begin("Change the departure", "Two questions of one setting", folio=7)
+    p.begin("Change the departure", folio=7)
     p.para(
         "Dido has a second triangular card with 2, 2, 8 around its rim. She can start at the first "
         "two or at the eight. Her choice depends on the first tick. The chosen corner is the new rim zero. Alice carries the same wheel reading into that corner.",
@@ -536,19 +533,15 @@ def discovery(p):
         f"The pictured pair attains ten. Checking all {sum(hist.values()):,} ordered pairs gives the "
         "same maximum. Without the home bit, two adaptive laps have at most 3 × 3 = 9 histories. "
         "With it, the two departures on the next page can name all twelve.",
-        size=13,
-        leading=16.6,
     )
     p.end()
 
 
 def game(p):
-    p.begin("Read a covered dial", "Play this page with a friend", folio=8)
+    p.begin("Read a covered dial", note="Play this page with a friend", folio=8)
     p.para(
         "<b>Alice</b>, set a pencil tip on one of the twelve marks behind a screen. You may use a "
         "clock with twelve as zero. <b>Dido</b>, cover the decoder and take both cards.",
-        size=13.4,
-        leading=17.2,
         space=5,
     )
     p.figure("cards", space=5)
@@ -556,8 +549,6 @@ def game(p):
         "<b>Play one edge at a time.</b> Dido reads its number. Alice advances that many marks clockwise. "
         "Say <b>tick</b> each time you move from 11 to 0. At the end of every edge say <b>done, home</b> "
         "if you are at zero, or <b>done, away</b> otherwise. Dido waits for done before reading the next edge.",
-        size=13,
-        leading=16.7,
         space=6,
     )
     p.para(
@@ -565,8 +556,6 @@ def game(p):
         "or away answer <i>on that leg</i>. Leave Alice's dial in place. If that tick was on leg two, "
         "start card two at the square marked EIGHT. Otherwise start at the dot marked TWO. Number the "
         "legs afresh from the chosen corner. Finish the second lap and write its pair.",
-        size=13,
-        leading=16.7,
         space=9,
     )
     p.line(MARGIN, p.y, WIDTH - MARGIN, p.y, RUST, 1.1)
@@ -594,17 +583,15 @@ def game(p):
         "setting. Now the sum is one, and you can point to the journey it counts. Working back from "
         "Alice’s replies to her starting mark is an <i>inverse problem</i>. You name the mark. "
         "Alice lifts the cover.",
-        size=13.2,
-        leading=16,
         space=0,
     )
     p.end()
 
 
 def ways_back(p):
-    p.begin(None, "What counts as the same?", folio="8a")
+    p.begin(None, folio="8a")
     p.para(
-        "Inverse problems are hard and the constellations of ways back through them is sometimes "
+        "Inverse problems are hard and the constellations of ways back through them are sometimes "
         "impossibly large. We built a dial small enough to lay every journey on the table. Did the "
         "hand come back on page 6b? You spent twelve, a whole turn. That answers for all three "
         "surviving journeys at once. The arithmetic works even for starts between marks. Did Alice "
@@ -621,25 +608,28 @@ def ways_back(p):
         "a whole row. Each internal line gets a weight from its momentum. Multiply the three weights "
         "for each choice and add up the products to get the diagram’s share of a prediction. The "
         "free momentum varies continuously, so this sum is an integral. Try 3 on CA in the left "
-        "drawing and 9 on AB in the right. You have filled in the very same triangle twice. Every "
+        "drawing and 9 on AB in the right. Both give 3, 9, 13. On the dial, 13 reads 1 and the "
+        "last two marks bring you back to 3. You have just traced mark three’s row on page 6. Every "
         "<i>q</i> pairs with exactly one <i>r</i> = <i>q</i> + 6, with the same weight on each "
         "line. Sliding the labels by six preserves their spacing, so both drawings give the same integral.",
         space=13,
     )
     p.figure("loop-momentum", space=5)
     source = "Ellis and Zanderighi, Scalar one-loop integrals for QCD, §2.1, Fig. 1."
-    p.text(WIDTH - MARGIN, p.y + 9, source, "Times-Italic", 10, GRAY, "right")
-    source_width = p.c.stringWidth(source, "Times-Italic", 10)
+    p.text(WIDTH - MARGIN, p.y + 9, source, ITALIC, 9.5, GRAY, "right")
+    source_width = p.c.stringWidth(source, ITALIC, 9.5)
     p.c.linkURL(
         "https://arxiv.org/pdf/0712.1851#page=4",
         (WIDTH - MARGIN - source_width, HEIGHT - p.y - 12, WIDTH - MARGIN, HEIGHT - p.y),
     )
-    p.y += 12
+    p.y += 25
+    p.para("This idea came to me when I was doing something else.", space=3)
+    p.para(AUTHOR, space=0)
     p.end()
 
 
 def coin(p):
-    p.begin("What flipped the coin?", "Optional game", folio=9)
+    p.begin("What flipped the coin?", note="Optional game", folio=9)
     p.para(
         "Alice puts a coin heads up beside the covered dial. She secretly picks a rule and keeps it.",
         space=5,
@@ -647,20 +637,18 @@ def coin(p):
     p.para(
         "<b>Rim.</b> Flip when your place on the triangular rim crosses between 11 and 0.<br/>"
         "<b>Hand.</b> Flip when the dial hand crosses between 11 and 0.",
-        leading=17.5,
+        leading=14.2,
         space=6,
     )
     p.para(
         "Either direction counts. You hear every tick and acknowledgement. The flips are silent. "
         "Alice shows the coin only when you end a walk at its starting rim mark and row.",
-        size=13.5,
-        leading=16.8,
         space=8,
     )
     p.para(
         "You name Alice’s mark with the two cards. Can you also name her rule?",
-        size=16,
-        leading=19,
+        size=12.5,
+        leading=16,
         space=6,
         ink=GREEN,
     )
@@ -668,24 +656,20 @@ def coin(p):
         "Each lap takes you once round the rim and the hand once round the dial. Either rule flips "
         "the coin once. After two laps it shows heads. You know exactly which journey you made. "
         "Play as many laps as you like and both rules still give the same sounds and the same face.",
-        size=13.5,
-        leading=16.8,
         space=8,
     )
     p.para(
         "Turn to the unfolded torus on page 6b. Alice now lets you do what only the reader could do "
         "before. Hold your place <i>p</i> on the rim and ask her to move up one row. She adds one to "
-        "the centre reading <i>h</i>. The hand reads <i>p - h</i>, so it moves back one mark. You may also go left on "
+        "the centre reading <i>h</i>. The hand reads <i>p&nbsp;−&nbsp;h</i>, so it moves back one mark. You may also go left on "
         "the rim or down a row.",
-        size=13.5,
-        leading=16.8,
         space=7,
     )
     p.para(
         "Try right, up, left, down around any little square. Now find a closed walk that gives the "
         "secret away.",
-        size=16,
-        leading=19,
+        size=12.5,
+        leading=16,
         space=7,
         ink=GREEN,
     )
@@ -696,8 +680,6 @@ def coin(p):
         "On this square Rim flips along the bottom and top edges, Hand along the top and left. "
         "Both finish heads. On any little square the rim goes one step out and back. The hand "
         "retraces its first dial edge on the second move and its third on the fourth. Every flip has a partner.",
-        size=13.5,
-        leading=16.8,
         space=7,
     )
     p.para(
@@ -705,8 +687,6 @@ def coin(p):
         "once around the dial, and you finish on your starting row. <b>Heads means Rim. Tails "
         "means Hand.</b> To find out what flipped the coin, you walked around the circle that once "
         "held the journeys you might have made.<super>1</super>",
-        size=13.5,
-        leading=16.8,
         space=8,
     )
     p.line(MARGIN, p.y, MARGIN + 68, p.y, GRAY, 0.6)
@@ -717,19 +697,16 @@ def coin(p):
         "+1 on every square. Their products differ around the circle through the rows. Adapted from "
         '<link href="https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1">'
         "<u>University of Cologne, <i>Quantum Field Theory III</i>, sheet 10, exercise 11(d–e)</u></link>.",
-        size=10.8,
-        leading=13.2,
+        size=9,
+        leading=11.5,
         space=0,
         ink=GRAY,
     )
     p.end()
 
 
-def main():
-    parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=HERE / "back-where.pdf")
-    args = parser.parse_args()
-    p = Paper(args.output)
+def build_pdf(output):
+    p = Paper(output)
     for write in (
         beginning,
         wheel,
@@ -746,8 +723,10 @@ def main():
     ):
         write(p)
     p.c.save()
-    print(f"Built {p.number} pages at {args.output}")
+    print(f"Built {p.number} pages at {output}")
 
 
 if __name__ == "__main__":
-    main()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=HERE / "back-where.pdf")
+    build_pdf(parser.parse_args().output)

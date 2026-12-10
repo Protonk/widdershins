@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="516" height="226" viewBox="0 0 516 226" role="img">
   <title>Square address display and the same tiles with equilateral edges</title>
-  <text x="122" y="18" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Square addresses</text>
-  <text x="390" y="18" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Equilateral tiles</text>
+  <text x="122" y="18" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Square addresses</text>
+  <text x="390" y="18" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Equilateral tiles</text>
   <line x1="258" y1="32" x2="258" y2="216" stroke="#adbfba" stroke-width="1" />
   <polygon points="29,204 78,204 78,155" fill="#ffffff" stroke="#adbfba" stroke-width="0.7" />
   <polygon points="29,204 29,155 78,155" fill="#ffffff" stroke="#adbfba" stroke-width="0.7" />
@@ -41,10 +41,10 @@
   <circle cx="127" cy="155" r="2.4" fill="#192f2b" stroke="none" stroke-width="1.6" />
   <circle cx="78" cy="106" r="2.4" fill="#192f2b" stroke="none" stroke-width="1.6" />
   <circle cx="127" cy="106" r="2.4" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="69" y="170" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x</text>
-  <text x="140" y="170" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x+u</text>
-  <text x="64" y="99" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x+v</text>
-  <text x="145" y="99" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x+u+v</text>
+  <text x="69" y="170" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x</text>
+  <text x="140" y="170" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x+u</text>
+  <text x="64" y="99" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x+v</text>
+  <text x="145" y="99" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">x+u+v</text>
   <polygon points="347.5,191.24 390.5,191.24 369,154" fill="#ffffff" stroke="#adbfba" stroke-width="0.7" />
   <polygon points="347.5,191.24 326,154 369,154" fill="#ffffff" stroke="#adbfba" stroke-width="0.7" />
   <polygon points="326,154 369,154 347.5,116.76" fill="#ffffff" stroke="#adbfba" stroke-width="0.7" />
@@ -82,7 +82,7 @@
   <circle cx="412" cy="154" r="2.4" fill="#192f2b" stroke="none" stroke-width="1.6" />
   <circle cx="347.5" cy="116.76" r="2.4" fill="#192f2b" stroke="none" stroke-width="1.6" />
   <circle cx="390.5" cy="116.76" r="2.4" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="389" y="170" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">u</text>
-  <text x="344" y="142" font-family="Helvetica" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">v</text>
-  <text x="371.04" y="138.146" font-family="Helvetica" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="bold">w</text>
+  <text x="389" y="170" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">u</text>
+  <text x="344" y="142" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">v</text>
+  <text x="371.04" y="138.146" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="bold">w</text>
 </svg>

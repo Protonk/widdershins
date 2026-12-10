@@ -3,38 +3,38 @@
   <title>Five joint cuts from two fixed cards</title>
   <line x1="25" y1="37" x2="66" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="25" cy="37" r="5" fill="#ab4627" stroke="none" stroke-width="1.6" />
-  <text x="25" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">0</text>
+  <text x="25" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">0</text>
   <line x1="66" y1="37" x2="107" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="66" cy="37" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
-  <text x="66" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">1</text>
+  <text x="66" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">1</text>
   <line x1="107" y1="37" x2="148" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="107" cy="37" r="5" fill="#ab4627" stroke="none" stroke-width="1.6" />
-  <text x="107" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">2</text>
+  <text x="107" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">2</text>
   <line x1="148" y1="37" x2="189" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="148" cy="37" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
-  <text x="148" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">3</text>
+  <text x="148" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">3</text>
   <line x1="189" y1="37" x2="230" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="189" cy="37" r="5" fill="#ab4627" stroke="none" stroke-width="1.6" />
-  <text x="189" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">4</text>
+  <text x="189" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">4</text>
   <line x1="230" y1="37" x2="271" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="230" cy="37" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
-  <text x="230" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">5</text>
+  <text x="230" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">5</text>
   <line x1="271" y1="37" x2="312" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="271" cy="37" r="5" fill="#ab4627" stroke="none" stroke-width="1.6" />
-  <text x="271" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">6</text>
+  <text x="271" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">6</text>
   <line x1="312" y1="37" x2="353" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="312" cy="37" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
-  <text x="312" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">7</text>
+  <text x="312" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">7</text>
   <line x1="353" y1="37" x2="394" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="353" cy="37" r="5" fill="#ab4627" stroke="none" stroke-width="1.6" />
-  <text x="353" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">8</text>
+  <text x="353" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">8</text>
   <line x1="394" y1="37" x2="435" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="394" cy="37" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
-  <text x="394" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">9</text>
+  <text x="394" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">9</text>
   <line x1="435" y1="37" x2="476" y2="37" stroke="#adbfba" stroke-width="1.5" />
   <circle cx="435" cy="37" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
-  <text x="435" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">10</text>
+  <text x="435" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">10</text>
   <circle cx="476" cy="37" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
-  <text x="476" y="60" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">11</text>
-  <text x="0" y="12" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="start" font-weight="bold">CUT SETTINGS FOR  6, 4, 2   AND   4, 4, 4</text>
+  <text x="476" y="60" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">11</text>
+  <text x="0" y="12" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="start" font-weight="bold">CUT SETTINGS FOR  6, 4, 2   AND   4, 4, 4</text>
 </svg>

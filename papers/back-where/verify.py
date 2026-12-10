@@ -3,16 +3,14 @@
 import argparse
 from collections import defaultdict
 from fractions import Fraction
-from math import isclose
 from pathlib import Path
 import re
 import subprocess
 import sys
-from xml.etree import ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
-from experiments.dial_pauses import FOUR, SEAM, SIX, TICK, delivered_positions
+from printed_strips import check_printed_strips
 from experiments.request_wheel import Executor, HomeCompletion, home_request
 
 
@@ -35,54 +33,6 @@ def advance(wheel, card):
 
 
 def check_pause_diagrams(sound, join):
-    at = delivered_positions()
-    first_returns = {
-        (m.spent, m.row) for prefix, marks in at.items() if prefix[-1:] == ("tick",) for m in marks
-    }
-    strips = ET.parse(HERE / "figures/pause-strips.svg")
-    joined = ET.parse(HERE / "figures/joined-strips.svg")
-    for svg, panel, key in (
-        (strips, "six", SIX),
-        (strips, "tick", TICK),
-        (strips, "four", FOUR),
-        (joined, "seam", SEAM),
-    ):
-        # Read the printed axes and locate each dot from its actual vector coordinates.
-        axes = svg.findall(f".//*[@data-p-axis='{panel}']")
-        x = {int(n.text): float(n.get("x")) for n in axes}
-        assert set(x) == {0, 6, 10, 12}
-        step = (x[12] - x[0]) / 12
-        assert all(isclose(x[p], x[0] + p * step) for p in x)
-        labels = svg.findall(f".//*[@data-h-axis='{panel}']")
-        assert [n.text for n in labels] == [str(h) for h in range(1, 12)] + ["12 ≡ 0"]
-        baselines = [float(n.get("y")) for n in labels]
-        pitch = baselines[0] - baselines[1]
-        assert all(isclose(y, baselines[0] - i * pitch) for i, y in enumerate(baselines))
-        circles = svg.findall(f".//*[@data-panel='{panel}']")
-        top = next(
-            float(c.get("cy")) for c in circles if c.get("data-home") == "12" and c.get("data-p") == "0"
-        )
-        assert 0 < baselines[-1] - top < pitch / 2
-
-        def locate(circle):
-            p = (float(circle.get("cx")) - x[0]) / step
-            h = 12 - (float(circle.get("cy")) - top) / pitch
-            assert isclose(p, round(p), abs_tol=0.001) and isclose(h, round(h), abs_tol=0.001)
-            return round(p), round(h)
-
-        dots = [c for c in circles if c.get("data-h")]
-        assert sorted((*locate(c), int(c.get("data-a"))) for c in dots) == sorted(
-            (m.spent, m.row, m.dial) for m in at[key]
-        )
-        assert len({(c.get("r"), c.get("fill"), c.get("stroke")) for c in dots}) == 1
-        assert {locate(c) for c in circles if c.get("data-home")} == first_returns | {(0, 12)}
-
-    assert [int(n.text) for n in joined.findall(".//*[@data-row-label='fold']")] == [
-        m.row for m in at[SEAM]
-    ]
-    assert {int(c.get("data-home")) for c in joined.findall(".//*[@data-panel='fold']")} == {
-        h for _, h in first_returns
-    }
     printed = printed_rows(sound, "Six ends away Tick Four ends away", 13)
     assert printed == ["12 ≡ 0 12 ≡ 0 12 ≡ 0"] + [f"{h} {h} {h}" for h in range(11, 0, -1)] + [
         "0 6 10 12 0 6 10 12 0 6 10 12"
@@ -146,9 +96,10 @@ def check_ways_back(page, decoded):
 
     q = labels("q", offsets[0])
     r = labels("r", offsets[1])
-    assert "10out10out" in lines
-    assert q[0] + q[2] + r[0] + r[2] in lines
-    assert f"6in{q[1]}4in6in{r[1]}4in" in lines
+    assert {"AA", "CBCB"} <= lines
+    assert "6in6in" in lines
+    assert q[0] + q[1] + r[0] + r[1] in lines
+    assert f"10out{q[2]}4in10out{r[2]}4in" in lines
     trial = 3
     values = "".join(f"{edge}{trial + d}" for edge, d in zip(("CA", "AB", "BC"), offsets))
     assert f"q={trial}{values}r={trial + offsets[1]}{values}" in lines
@@ -158,6 +109,13 @@ def verify(path):
     pages = subprocess.check_output(["pdftotext", "-layout", str(path), "-"], text=True).split("\f")
     if len(pages) != 13 or pages[-1].strip():
         raise ValueError("expected twelve printed pages")
+    check_printed_strips(path)
+    fonts = subprocess.check_output(["pdffonts", str(path)], text=True).splitlines()[2:]
+    assert fonts and all(re.search(r"\byes\s+yes\s+yes\s+\d+\s+\d+\s*$", row) for row in fonts)
+    assert any("1/4 − 1/6 = 1/12" in " ".join(line.split()) for line in pages[1].splitlines())
+    assert "This idea came to me when I was doing something else. Adam (adam@adampunk.com)" in " ".join(
+        pages[10].split()
+    )
     check_pause_diagrams(pages[6], pages[7])
     check_coin_page(pages[11])
     if not re.search(r"phase 5/6\s+phase 0\s+phase 1/12", pages[1]):

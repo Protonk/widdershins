@@ -2,39 +2,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="516" height="193" viewBox="0 0 516 193" role="img">
   <title>The same rows, three rim corners and home diagonal on the joined surface</title>
   <line x1="40" y1="148.5" x2="238" y2="148.5" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="151.4" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">1</text>
+  <text x="34" y="151.4" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">1</text>
   <line x1="40" y1="137" x2="238" y2="137" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="139.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">2</text>
+  <text x="34" y="139.9" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">2</text>
   <line x1="40" y1="125.5" x2="238" y2="125.5" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="128.4" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">3</text>
+  <text x="34" y="128.4" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">3</text>
   <line x1="40" y1="114" x2="238" y2="114" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="116.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">4</text>
+  <text x="34" y="116.9" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">4</text>
   <line x1="40" y1="102.5" x2="238" y2="102.5" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="105.4" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">5</text>
+  <text x="34" y="105.4" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">5</text>
   <line x1="40" y1="91" x2="238" y2="91" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="93.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">6</text>
+  <text x="34" y="93.9" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">6</text>
   <line x1="40" y1="79.5" x2="238" y2="79.5" stroke="#216457" stroke-width="1.4" />
-  <text x="34" y="82.4" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="seam">7</text>
+  <text x="34" y="82.4" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="seam">7</text>
   <line x1="40" y1="68" x2="238" y2="68" stroke="#216457" stroke-width="1.4" />
-  <text x="34" y="70.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="seam">8</text>
+  <text x="34" y="70.9" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="seam">8</text>
   <line x1="40" y1="56.5" x2="238" y2="56.5" stroke="#216457" stroke-width="1.4" />
-  <text x="34" y="59.4" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="seam">9</text>
+  <text x="34" y="59.4" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="seam">9</text>
   <line x1="40" y1="45" x2="238" y2="45" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="47.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">10</text>
+  <text x="34" y="47.9" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">10</text>
   <line x1="40" y1="33.5" x2="238" y2="33.5" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="36.4" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">11</text>
+  <text x="34" y="36.4" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">11</text>
   <line x1="40" y1="22" x2="238" y2="22" stroke="#adbfba" stroke-width="0.6" />
-  <text x="34" y="24.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">12 ≡ 0</text>
+  <text x="34" y="24.9" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="seam">12 ≡ 0</text>
   <line x1="40" y1="160" x2="238" y2="160" stroke="#adbfba" stroke-width="0.7" />
-  <text x="34" y="162.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal">0</text>
+  <text x="34" y="162.9" font-family="'Latin Modern Sans', sans-serif" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal">0</text>
   <line x1="40" y1="160" x2="40" y2="22" stroke="#4b605a" stroke-width="0.85" />
-  <text x="40" y="174" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">0</text>
+  <text x="40" y="174" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">0</text>
   <line x1="139" y1="160" x2="139" y2="22" stroke="#adbfba" stroke-width="0.85" />
-  <text x="139" y="174" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">6</text>
+  <text x="139" y="174" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">6</text>
   <line x1="205" y1="160" x2="205" y2="22" stroke="#adbfba" stroke-width="0.85" />
-  <text x="205" y="174" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">10</text>
+  <text x="205" y="174" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">10</text>
   <line x1="238" y1="160" x2="238" y2="22" stroke="#4b605a" stroke-width="0.85" />
-  <text x="238" y="174" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">12</text>
+  <text x="238" y="174" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="seam">12</text>
   <line x1="40" y1="160" x2="238" y2="22" stroke="#ab4627" stroke-width="1" />
   <circle cx="40" cy="160" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="1.6" />
   <circle cx="238" cy="160" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="1.6" />
@@ -61,8 +61,8 @@
   <polygon points="82.9,22 77.9,24.3 77.9,19.7" fill="#216457" stroke="none" stroke-width="1" />
   <line x1="40" y1="109.4" x2="40" y2="99.05" stroke="#192f2b" stroke-width="1.2" />
   <polygon points="40,99.05 42.3,104.05 37.7,104.05" fill="#192f2b" stroke="none" stroke-width="1" />
-  <text x="40" y="9" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="bold">h</text>
-  <text x="250" y="174" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="start" font-weight="bold">p</text>
+  <text x="40" y="9" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="bold">h</text>
+  <text x="250" y="174" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="start" font-weight="bold">p</text>
   <path d="M 473 113.817 L 472.925 111.787 L 472.699 109.76 L 472.324 107.742 L 471.8 105.735 L 471.127 103.743 L 470.308 101.771 L 469.344 99.821 L 468.236 97.898 L 466.986 96.006 L 465.598 94.147 L 464.074 92.326 L 462.416 90.546 L 460.628 88.81 L 458.713 87.121 L 456.675 85.484 L 454.518 83.9 L 452.245 82.373 L 449.861 80.906 L 447.372 79.502 L 444.78 78.163 L 442.092 76.892 L 439.313 75.691 L 436.447 74.563 L 433.5 73.51 L 430.478 72.533 L 427.387 71.635 L 424.232 70.817 L 421.02 70.081 L 417.756 69.428 L 414.447 68.86 L 411.099 68.378 L 407.718 67.981 L 404.312 67.672 L 400.885 67.451 L 397.446 67.319 L 394 67.274 L 390.554 67.319 L 387.115 67.451 L 383.688 67.672 L 380.282 67.981 L 376.901 68.378 L 373.553 68.86 L 370.244 69.428 L 366.98 70.081 L 363.768 70.817 L 360.613 71.635 L 357.522 72.533 L 354.5 73.51 L 351.553 74.563 L 348.687 75.691 L 345.908 76.892 L 343.22 78.163 L 340.628 79.502 L 338.139 80.906 L 335.755 82.373 L 333.482 83.9 L 331.325 85.484 L 329.287 87.121 L 327.372 88.81 L 325.584 90.546 L 323.926 92.326 L 322.402 94.147 L 321.014 96.006 L 319.764 97.898 L 318.656 99.821 L 317.692 101.771 L 316.873 103.743 L 316.2 105.735 L 315.676 107.742 L 315.301 109.76 L 315.075 111.787 L 315 113.817 L 315.075 115.847 L 315.301 117.873 L 315.676 119.892 L 316.2 121.899 L 316.873 123.89 L 317.692 125.863 L 318.656 127.812 L 319.764 129.735 L 321.014 131.628 L 322.402 133.486 L 323.926 135.308 L 325.584 137.088 L 327.372 138.824 L 329.287 140.512 L 331.325 142.15 L 333.482 143.734 L 335.755 145.26 L 338.139 146.727 L 340.628 148.131 L 343.22 149.47 L 345.908 150.741 L 348.687 151.942 L 351.553 153.07 L 354.5 154.124 L 357.522 155.1 L 360.613 155.999 L 363.768 156.816 L 366.98 157.552 L 370.244 158.205 L 373.553 158.773 L 376.901 159.256 L 380.282 159.652 L 383.688 159.961 L 387.115 160.182 L 390.554 160.315 L 394 160.359 L 397.446 160.315 L 400.885 160.182 L 404.312 159.961 L 407.718 159.652 L 411.099 159.256 L 414.447 158.773 L 417.756 158.205 L 421.02 157.552 L 424.232 156.816 L 427.387 155.999 L 430.478 155.1 L 433.5 154.124 L 436.447 153.07 L 439.313 151.942 L 442.092 150.741 L 444.78 149.47 L 447.372 148.131 L 449.861 146.727 L 452.245 145.26 L 454.518 143.734 L 456.675 142.15 L 458.713 140.512 L 460.628 138.824 L 462.416 137.088 L 464.074 135.308 L 465.598 133.486 L 466.986 131.628 L 468.236 129.735 L 469.344 127.812 L 470.308 125.863 L 471.127 123.89 L 471.8 121.899 L 472.324 119.892 L 472.699 117.873 L 472.925 115.847 L 473 113.817" stroke="#adbfba" fill="none" stroke-width="0.578" stroke-dasharray="2.1 2" />
   <path d="M 486.5 110.894 L 486.412 108.517 L 486.148 106.144 L 485.709 103.781 L 485.095 101.431 L 484.307 99.099 L 483.348 96.789 L 482.219 94.507 L 480.922 92.255 L 479.459 90.039 L 477.833 87.863 L 476.049 85.73 L 474.107 83.646 L 472.014 81.613 L 469.772 79.636 L 467.385 77.719 L 464.859 75.865 L 462.198 74.077 L 459.407 72.359 L 456.492 70.715 L 453.458 69.148 L 450.31 67.659 L 447.056 66.253 L 443.7 64.932 L 440.25 63.699 L 436.712 62.555 L 433.092 61.504 L 429.398 60.546 L 425.637 59.684 L 421.815 58.92 L 417.941 58.255 L 414.021 57.69 L 410.062 57.226 L 406.074 56.864 L 402.062 56.605 L 398.035 56.45 L 394 56.398 L 389.965 56.45 L 385.938 56.605 L 381.926 56.864 L 377.938 57.226 L 373.979 57.69 L 370.059 58.255 L 366.185 58.92 L 362.363 59.684 L 358.602 60.546 L 354.908 61.504 L 351.288 62.555 L 347.75 63.699 L 344.3 64.932 L 340.944 66.253 L 337.69 67.659 L 334.542 69.148 L 331.508 70.715 L 328.593 72.359 L 325.802 74.077 L 323.141 75.865 L 320.615 77.719 L 318.228 79.636 L 315.986 81.613 L 313.893 83.646 L 311.951 85.73 L 310.167 87.863 L 308.541 90.039 L 307.078 92.255 L 305.781 94.507 L 304.652 96.789 L 303.693 99.099 L 302.905 101.431 L 302.291 103.781 L 301.852 106.144 L 301.588 108.517 L 301.5 110.894 L 301.588 113.271 L 301.852 115.643 L 302.291 118.007 L 302.905 120.357 L 303.693 122.689 L 304.652 124.998 L 305.781 127.281 L 307.078 129.533 L 308.541 131.749 L 310.167 133.925 L 311.951 136.057 L 313.893 138.142 L 315.986 140.174 L 318.228 142.151 L 320.615 144.069 L 323.141 145.923 L 325.802 147.711 L 328.593 149.428 L 331.508 151.072 L 334.542 152.64 L 337.69 154.128 L 340.944 155.534 L 344.3 156.855 L 347.75 158.089 L 351.288 159.232 L 354.908 160.284 L 358.602 161.241 L 362.363 162.103 L 366.185 162.868 L 370.059 163.533 L 373.979 164.098 L 377.938 164.562 L 381.926 164.924 L 385.938 165.182 L 389.965 165.338 L 394 165.39 L 398.035 165.338 L 402.062 165.182 L 406.074 164.924 L 410.062 164.562 L 414.021 164.098 L 417.941 163.533 L 421.815 162.868 L 425.637 162.103 L 429.398 161.241 L 433.092 160.284 L 436.712 159.232 L 440.25 158.089 L 443.7 156.855 L 447.056 155.534 L 450.31 154.128 L 453.458 152.64 L 456.492 151.072 L 459.407 149.428 L 462.198 147.711 L 464.859 145.923 L 467.385 144.069 L 469.772 142.151 L 472.014 140.174 L 474.107 138.142 L 476.049 136.057 L 477.833 133.925 L 479.459 131.749 L 480.922 129.533 L 482.219 127.281 L 483.348 124.998 L 484.307 122.689 L 485.095 120.357 L 485.709 118.007 L 486.148 115.643 L 486.412 113.271 L 486.5 110.894" stroke="#adbfba" fill="none" stroke-width="0.578" stroke-dasharray="2.1 2" />
   <path d="M 496.383 102.908 L 496.285 100.277 L 495.993 97.651 L 495.507 95.035 L 494.827 92.434 L 493.956 89.853 L 492.894 87.297 L 491.644 84.77 L 490.208 82.278 L 488.589 79.826 L 486.79 77.417 L 484.815 75.057 L 482.666 72.749 L 480.349 70.499 L 477.867 68.311 L 475.226 66.189 L 472.43 64.137 L 469.484 62.158 L 466.395 60.257 L 463.169 58.437 L 459.81 56.702 L 456.327 55.055 L 452.724 53.499 L 449.01 52.036 L 445.191 50.671 L 441.275 49.405 L 437.269 48.241 L 433.18 47.182 L 429.017 46.228 L 424.787 45.382 L 420.499 44.645 L 416.16 44.02 L 411.779 43.507 L 407.364 43.106 L 402.923 42.82 L 398.466 42.648 L 394 42.59 L 389.534 42.648 L 385.077 42.82 L 380.636 43.106 L 376.221 43.507 L 371.84 44.02 L 367.501 44.645 L 363.213 45.382 L 358.983 46.228 L 354.82 47.182 L 350.731 48.241 L 346.725 49.405 L 342.809 50.671 L 338.99 52.036 L 335.276 53.499 L 331.673 55.055 L 328.19 56.702 L 324.831 58.437 L 321.605 60.257 L 318.516 62.158 L 315.57 64.137 L 312.774 66.189 L 310.133 68.311 L 307.651 70.499 L 305.334 72.749 L 303.185 75.057 L 301.21 77.417 L 299.411 79.826 L 297.792 82.278 L 296.356 84.77 L 295.106 87.297 L 294.044 89.853 L 293.173 92.434 L 292.493 95.035 L 292.007 97.651 L 291.715 100.277 L 291.617 102.908 L 291.715 105.539 L 292.007 108.165 L 292.493 110.781 L 293.173 113.383 L 294.044 115.964 L 295.106 118.52 L 296.356 121.046 L 297.792 123.538 L 299.411 125.991 L 301.21 128.4" stroke="#adbfba" fill="none" stroke-width="0.578" stroke-dasharray="2.1 2" />
@@ -111,24 +111,24 @@
   <circle cx="442.166" cy="119.292" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="11" data-p="11" data-panel="fold" />
   <circle cx="459.5" cy="110.894" r="1.9" fill="#ffffff" stroke="#ab4627" stroke-width="0.9" data-home="12" data-p="12" data-panel="fold" />
   <rect x="389.3" y="18.941" width="9.4" height="9" fill="#ffffff" />
-  <text x="394" y="26.741" font-family="Helvetica" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">7</text>
+  <text x="394" y="26.741" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">7</text>
   <rect x="389.3" y="29.817" width="9.4" height="9" fill="#ffffff" />
-  <text x="394" y="37.617" font-family="Helvetica" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">8</text>
+  <text x="394" y="37.617" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">8</text>
   <rect x="389.3" y="43.625" width="9.4" height="9" fill="#ffffff" />
-  <text x="394" y="51.425" font-family="Helvetica" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">9</text>
+  <text x="394" y="51.425" font-family="'Latin Modern Sans', sans-serif" font-size="9" fill="#216457" text-anchor="middle" font-weight="bold" data-row-label="fold">9</text>
   <line x1="500" y1="92" x2="511" y2="46" stroke="#4b605a" stroke-width="0.8" />
   <circle cx="500" cy="92" r="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="511" y="43" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="end" font-weight="bold">0 / 12</text>
+  <text x="511" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="end" font-weight="bold">0 / 12</text>
   <line x1="288" y1="92" x2="278" y2="57" stroke="#4b605a" stroke-width="0.8" />
   <circle cx="288" cy="92" r="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="278" y="54" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="end" font-weight="bold">6</text>
+  <text x="278" y="54" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="end" font-weight="bold">6</text>
   <line x1="445.191" y1="155.145" x2="472" y2="163" stroke="#4b605a" stroke-width="0.8" />
   <circle cx="445.191" cy="155.145" r="2.1" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="472" y="171" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="start" font-weight="bold">10</text>
+  <text x="472" y="171" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="start" font-weight="bold">10</text>
   <line x1="390.572" y1="72.358" x2="380.382" y2="73.148" stroke="#216457" stroke-width="1.3" />
   <polygon points="380.382,73.148 385.574,70.254 385.958,75.207" fill="#216457" stroke="none" stroke-width="1" />
   <line x1="483.982" y1="72.069" x2="477.92" y2="70.549" stroke="#192f2b" stroke-width="1.3" />
   <polygon points="477.92,70.549 483.763,69.453 482.554,74.272" fill="#192f2b" stroke="none" stroke-width="1" />
-  <text x="139" y="191" font-family="Helvetica" font-size="10.3" fill="#4b605a" text-anchor="middle" font-weight="normal">Across the rim  ·  up through settings</text>
-  <text x="394" y="191" font-family="Helvetica" font-size="10.3" fill="#4b605a" text-anchor="middle" font-weight="normal">Same three corners and twelve rows</text>
+  <text x="139" y="191" font-family="'Latin Modern Sans', sans-serif" font-size="10.3" fill="#4b605a" text-anchor="middle" font-weight="normal">Across the rim  ·  up through settings</text>
+  <text x="394" y="191" font-family="'Latin Modern Sans', sans-serif" font-size="10.3" fill="#4b605a" text-anchor="middle" font-weight="normal">Same three corners and twelve rows</text>
 </svg>

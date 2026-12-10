@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="516" height="155" viewBox="0 0 516 155" role="img">
   <title>Private settings three and four take the same reported circuit</title>
   <rect x="1" y="0" width="246" height="155" fill="#e4efea" />
-  <text x="124" y="20" font-family="Helvetica" font-size="10" fill="#216457" text-anchor="middle" font-weight="bold">ALICE'S REVEAL   /   3 TWELFTHS</text>
+  <text x="124" y="20" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#216457" text-anchor="middle" font-weight="bold">ALICE'S REVEAL   /   3 TWELFTHS</text>
   <line x1="124" y1="52" x2="178" y2="118" stroke="#216457" stroke-width="2" />
   <line x1="153.7" y1="88.3" x2="158.56" y2="94.24" stroke="#216457" stroke-width="2" />
   <polygon points="158.56,94.24 152.624,91.344 156.897,87.849" fill="#216457" stroke="none" stroke-width="1" />
@@ -13,14 +13,14 @@
   <line x1="99.7" y1="81.7" x2="104.56" y2="75.76" stroke="#216457" stroke-width="2" />
   <polygon points="104.56,75.76 102.897,82.151 98.624,78.656" fill="#216457" stroke="none" stroke-width="1" />
   <circle cx="124" cy="52" r="3" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="124" y="43" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">3  (start and finish)</text>
+  <text x="124" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">3  (start and finish)</text>
   <circle cx="178" cy="118" r="3" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="178" y="136" font-family="Helvetica" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">9</text>
+  <text x="178" y="136" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">9</text>
   <circle cx="70" cy="118" r="3" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="70" y="136" font-family="Helvetica" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">1</text>
-  <text x="124" y="113" font-family="Helvetica" font-size="10" fill="#ab4627" text-anchor="middle" font-weight="bold">tick</text>
+  <text x="70" y="136" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">1</text>
+  <text x="124" y="113" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#ab4627" text-anchor="middle" font-weight="bold">tick</text>
   <rect x="269" y="0" width="246" height="155" fill="#e4efea" />
-  <text x="392" y="20" font-family="Helvetica" font-size="10" fill="#216457" text-anchor="middle" font-weight="bold">ALICE'S REVEAL   /   4 TWELFTHS</text>
+  <text x="392" y="20" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#216457" text-anchor="middle" font-weight="bold">ALICE'S REVEAL   /   4 TWELFTHS</text>
   <line x1="392" y1="52" x2="446" y2="118" stroke="#216457" stroke-width="2" />
   <line x1="421.7" y1="88.3" x2="426.56" y2="94.24" stroke="#216457" stroke-width="2" />
   <polygon points="426.56,94.24 420.624,91.344 424.897,87.849" fill="#216457" stroke="none" stroke-width="1" />
@@ -31,10 +31,10 @@
   <line x1="367.7" y1="81.7" x2="372.56" y2="75.76" stroke="#216457" stroke-width="2" />
   <polygon points="372.56,75.76 370.897,82.151 366.624,78.656" fill="#216457" stroke="none" stroke-width="1" />
   <circle cx="392" cy="52" r="3" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="392" y="43" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">4  (start and finish)</text>
+  <text x="392" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">4  (start and finish)</text>
   <circle cx="446" cy="118" r="3" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="446" y="136" font-family="Helvetica" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">10</text>
+  <text x="446" y="136" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">10</text>
   <circle cx="338" cy="118" r="3" fill="#192f2b" stroke="none" stroke-width="1.6" />
-  <text x="338" y="136" font-family="Helvetica" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">2</text>
-  <text x="392" y="113" font-family="Helvetica" font-size="10" fill="#ab4627" text-anchor="middle" font-weight="bold">tick</text>
+  <text x="338" y="136" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="bold">2</text>
+  <text x="392" y="113" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#ab4627" text-anchor="middle" font-weight="bold">tick</text>
 </svg>

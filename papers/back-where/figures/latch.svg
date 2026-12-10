@@ -1,32 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="516" height="86" viewBox="0 0 516 86" role="img">
   <title>The visit latch travels with the walker</title>
-  <text x="0" y="16" font-family="Helvetica" font-size="10" fill="#216457" text-anchor="start" font-weight="bold">ROUTE</text>
-  <text x="0" y="42" font-family="Helvetica" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">Route via 1</text>
+  <text x="0" y="16" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#216457" text-anchor="start" font-weight="bold">ROUTE</text>
+  <text x="0" y="42" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">Route via 1</text>
   <rect x="101" y="28" width="22" height="19" fill="#e4efea" />
-  <text x="112" y="42" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
+  <text x="112" y="42" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
   <rect x="231" y="28" width="22" height="19" fill="#e4efea" />
-  <text x="242" y="42" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
+  <text x="242" y="42" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
   <rect x="363" y="28" width="22" height="19" fill="#e4efea" />
-  <text x="374" y="42" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
+  <text x="374" y="42" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
   <line x1="129" y1="37" x2="218" y2="37" stroke="#4b605a" stroke-width="1" />
   <polygon points="218,37 213,39.3 213,34.7" fill="#4b605a" stroke="none" stroke-width="1" />
   <line x1="260" y1="37" x2="350" y2="37" stroke="#4b605a" stroke-width="1" />
   <polygon points="350,37 345,39.3 345,34.7" fill="#4b605a" stroke="none" stroke-width="1" />
-  <text x="397" y="42" font-family="Helvetica" font-size="11" fill="#4b605a" text-anchor="start" font-weight="normal">tick + latch</text>
-  <text x="0" y="72" font-family="Helvetica" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">Route via 2</text>
+  <text x="397" y="42" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="start" font-weight="normal">tick + latch</text>
+  <text x="0" y="72" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">Route via 2</text>
   <rect x="101" y="58" width="22" height="19" fill="#e4efea" />
-  <text x="112" y="72" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
+  <text x="112" y="72" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">0</text>
   <rect x="231" y="58" width="22" height="19" fill="#f7e6d8" />
-  <text x="242" y="72" font-family="Helvetica" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">1</text>
+  <text x="242" y="72" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">1</text>
   <rect x="363" y="58" width="22" height="19" fill="#f7e6d8" />
-  <text x="374" y="72" font-family="Helvetica" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">1</text>
+  <text x="374" y="72" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">1</text>
   <line x1="129" y1="67" x2="218" y2="67" stroke="#4b605a" stroke-width="1" />
   <polygon points="218,67 213,69.3 213,64.7" fill="#4b605a" stroke="none" stroke-width="1" />
   <line x1="260" y1="67" x2="350" y2="67" stroke="#4b605a" stroke-width="1" />
   <polygon points="350,67 345,69.3 345,64.7" fill="#4b605a" stroke="none" stroke-width="1" />
-  <text x="397" y="72" font-family="Helvetica" font-size="11" fill="#4b605a" text-anchor="start" font-weight="normal">tick + latch</text>
-  <text x="112" y="16" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">at home</text>
-  <text x="242" y="16" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">at the turn</text>
-  <text x="374" y="16" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">back home</text>
+  <text x="397" y="72" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="start" font-weight="normal">tick + latch</text>
+  <text x="112" y="16" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">at home</text>
+  <text x="242" y="16" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">at the turn</text>
+  <text x="374" y="16" font-family="'Latin Modern Sans', sans-serif" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">back home</text>
 </svg>

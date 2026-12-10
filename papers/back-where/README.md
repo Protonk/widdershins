@@ -4,7 +4,7 @@ A twelve-page illustrated paper. Pages 6a and 6b pause the first lap at its tick
 
 ## Build from the checkout root
 
-Use Python 3.11 or 3.12 for the paper environment. Poppler supplies `pdftotext` and `pdftoppm` for verification and rendering.
+Use Python 3.11 or 3.12 for the paper environment. Install Poppler for its text, vector, raster and font inspection commands.
 
 ```sh
 python3 -m venv .build/paper
@@ -12,13 +12,14 @@ python3 -m venv .build/paper
 python3 papers/back-where/figures.py
 .build/paper/bin/python papers/back-where/build.py
 python3 papers/back-where/verify.py
+.build/paper/bin/python papers/back-where/test_print.py
 mkdir -p .build/pages
 pdftoppm -r 108 -png papers/back-where/back-where.pdf .build/pages/back-where
 ```
 
-[Paper text and layout](build.py) use the checked-in [SVG masters](figures). They are editable in a vector editor. [Figure source](figures.py) regenerates them with `--write` and compares them with exact traces by default. The wheel, latch and lap labels come from their executors. Only drawing coordinates use floating point. The PDF uses standard types and invariant metadata. For a second build, pass `--output .build/reprint.pdf` to the typesetter and compare the two files with `cmp`.
+[Paper text and layout](build.py) use the checked-in [SVG masters](figures). They are editable in a vector editor. [Figure source](figures.py) regenerates them with `--write` and compares them with exact traces by default. The wheel, latch and lap labels come from their executors. Only drawing coordinates use floating point. The paper follows Landfall’s Letter article measure, 0.85-inch margins, 11-point Roman text, centered title and folios. The font outlines and math signs are embedded. Adam signs the note on sheet 8a as he signs the book’s opening note. For a second build, pass `--output .build/reprint.pdf` to the typesetter and compare the two files with `cmp`. [Landfall print source](../../upstream/landfall/papers/reading_copy.py) · [Signature](../../upstream/landfall/papers/book/three-questions.md) · [Fonts and provenance](fonts/README.md)
 
-The print check extracts the printed axes, trace rows, six second-card choices and all 36 decoder cells. It locates each solid dot from its vector coordinates and compares it with the executor sampled at delivery. The two joins share the same corner labels, marked home readings and three surviving rows. On sheet 8a it compares the three branches with wheel runs and checks the symbolic and numerical momentum on each line in both drawings. It also traces the four edges of the coin exercise and reads the example’s two sets of corner marks back from the printed page. [Print check](verify.py) · [Journey drawings](journey_figures.py) · [Delivered traces](../../experiments/dial_pauses.py)
+The print check reads the supplied PDF. On sheets 6a–6b it locates the axes from the printed number positions, measures the colored circles in Poppler’s vector rendering and samples the raster ink at each surviving mark. It matches these against the executor’s delivered prefixes. The fold has its own home rings and row labels. The regression moves a dot from row seven to row three, prints the altered sheet and requires rejection. It tries both sheets while the original masters remain available. The same print check reads the trace rows, six second-card choices, all 36 decoder cells, the report branches, the two momentum assignments and the coin square. [Print check](verify.py) · [Printed geometry](printed_strips.py) · [Displaced-dot regression](test_print.py) · [Delivered traces](../../experiments/dial_pauses.py)
 
 ## Reader tests
 

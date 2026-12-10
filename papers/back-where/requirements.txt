@@ -1,5 +1,6 @@
 # PDF authoring and SVG import, including the resolved rendering dependencies.
 reportlab==4.4.9
+fonttools==4.62.1
 svglib==1.5.1
 charset-normalizer==3.5.3
 cssselect2==0.10.1

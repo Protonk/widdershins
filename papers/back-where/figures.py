@@ -63,7 +63,7 @@ class Figure:
             "text",
             x=x,
             y=y,
-            font_family="Helvetica",
+            font_family="'Latin Modern Sans', sans-serif",
             font_size=size,
             fill=color,
             text_anchor=align,
@@ -438,21 +438,21 @@ def loop_momentum():
     ):
         f.rect(cx - 127, 0, 254, 200, PALE)
         f.text(cx, 19, f"Name the momentum on {free_edge}", 12, GREEN, bold=True)
-        a, b, c = (cx - 62, 128), (cx + 62, 128), (cx, 65)
+        a, b, c = (cx, 65), (cx + 62, 128), (cx - 62, 128)
         # All arrows orient momentum. At each vertex inflow equals outflow.
         for start, end in ((c, a), (a, b), (b, c)):
             rim_arrow(f, start, end, GREEN, width=1.8, head=7)
-        for start, end in (((cx - 100, 158), a), ((cx + 100, 158), b), (c, (cx, 30))):
+        for start, end in (((cx, 30), a), ((cx + 100, 158), b), (c, (cx - 100, 158))):
             rim_arrow(f, start, end, RUST, width=1.4, head=6)
         for (x, y), letter, dx in ((a, "A", -12), (b, "B", 12), (c, "C", -13)):
             f.dot((x, y), 3.5, INK)
             f.text(x + dx, y - 2, letter, 11, INK, bold=True)
-        f.text(cx - 102, 151, "6 in", 11, RUST, "end")
+        f.text(cx - 121, 149, "10 out", 11, RUST, "start")
         f.text(cx + 102, 151, "4 in", 11, RUST, "start")
-        f.text(cx + 9, 38, "10 out", 11, RUST, "start")
+        f.text(cx + 9, 38, "6 in", 11, RUST, "start")
         f.text(cx - 41, 96, labels[0], 13, INK, "end")
-        f.text(cx, 149, labels[1], 13, INK)
-        f.text(cx + 41, 96, labels[2], 13, INK, "start")
+        f.text(cx, 149, labels[2], 13, INK)
+        f.text(cx + 41, 96, labels[1], 13, INK, "start")
         f.line((cx - 113, 166), (cx + 113, 166), LIGHT, 0.7)
         f.text(cx - 109, 187, trial, 12, GREEN, "start", True)
         for x, edge, value in zip((cx - 33, cx + 31, cx + 93), ("CA", "AB", "BC"), (3, 9, 13)):
