@@ -245,8 +245,9 @@ def close(p):
     p.para(
         "Yes. The schedule already tells Dido which instruction closes the walk. She can predict its reply. She has tallied <i>T</i> ticks, and the "
         "whole trip gives <i>m</i>. The closing reply is <i>m&nbsp;−&nbsp;T</i> more ticks followed by <i>done</i>. "
-        "Alice still sends the closing reply. Dido can write it in her record before she hears it. "
-        "She waits for Alice’s <i>done</i> before sending another credit. Two starts that sounded "
+        "Dido can pencil that prediction in her notebook before she submits the credit. Alice sends the "
+        "reply. Each tick and the final <i>done</i> enter Dido’s record as she hears them. She waits "
+        "for that <i>done</i> before sending another credit. Two starts that sounded "
         "alike before the close still sound alike afterward."
     )
     p.heading("Which position is it?")
@@ -395,7 +396,9 @@ def twelve(p):
 def at_the_sound(p):
     p.begin("At the sound", folio="6a")
     p.para(
-        "Dido asks for six on Alice's covered dial. No tick. Alice says <i>Done, away.</i> Dido asks for four.",
+        "Alice has chosen a starting mark and covered the hand. At the end of each request she says "
+        "<i>done, home</i> at zero or <i>done, away</i> anywhere else. Dido asks for six. No tick. "
+        "<i>Done, away.</i> Dido asks for four.",
         space=3,
     )
     p.para("<i>Tick.</i>", size=18, leading=22, space=7, ink=RUST)
@@ -415,8 +418,9 @@ def at_the_sound(p):
         space=7,
     )
     p.para(
-        "Let Alice spend what is left of the four. <i>Done, away.</i> Place both fingers again. The triangle finger goes "
-        "straight to ten. The dial finger could be on one, two or three.",
+        "Let Alice spend what is left of the four. <i>Done, away.</i> Place both fingers again. Which "
+        "of your four places on the rim would have made Alice say <i>home</i>? The triangle finger "
+        "goes straight to ten. The dial finger could be on one, two or three.",
         space=7,
     )
     p.para(
