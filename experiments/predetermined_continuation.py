@@ -24,6 +24,40 @@ def deliveries(credits, submit):
             raise RuntimeError("the request ended before its acknowledgement")
 
 
+def harmonic_sums(horizon):
+    total = Q(0)
+    for credit in harmonic_credits(horizon):
+        total += credit
+        yield total
+
+
+def floor_oracle(phase, credits, enhanced=False):
+    """Independent lifted-coordinate calculation for a legal initial phase."""
+    if not isinstance(phase, (Q, int)) or not 0 <= phase < 1:
+        raise ValueError("an exact phase in [0,1) is required")
+    lifted, previous = Q(phase), 0
+    for credit in credits:
+        if not isinstance(credit, (Q, int)) or credit < 0:
+            raise ValueError("a nonnegative exact credit is required")
+        lifted += credit
+        ticks = lifted // 1
+        for _ in range(ticks - previous):
+            yield "tick"
+        yield HomeCompletion(lifted == ticks) if enhanced else "complete"
+        previous = ticks
+
+
+def cumulative_counts(events):
+    ticks = 0
+    for event in events:
+        if event == "tick":
+            ticks += 1
+        elif event == "complete" or isinstance(event, HomeCompletion):
+            yield ticks
+        else:
+            raise ValueError("unrecognized delivery")
+
+
 def mixed_audit(phase):
     machine = Executor(phase)
     states = []

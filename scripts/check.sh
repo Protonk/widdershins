@@ -16,7 +16,7 @@ sh scripts/build_view.sh
     lean --version | python3 -c 'import sys; s=sys.stdin.read(); print(s.strip()); sys.exit("version 4.33.1," not in s)'
     lake exe cache get Mathlib.Analysis.SpecialFunctions.Log.Base Mathlib.Analysis.SpecialFunctions.Pow.Real \
         Mathlib.Data.Complex.Basic Mathlib.Data.List.Induction Mathlib.Data.Fintype.Card Mathlib.Data.Fintype.Prod Mathlib.Data.Rat.Defs Mathlib.Data.Rat.Floor Mathlib.Data.Real.Basic \
-        Mathlib.NumberTheory.Real.Irrational Mathlib.Order.Fin.Basic Mathlib.Tactic.FieldSimp \
+        Mathlib.NumberTheory.Harmonic.Defs Mathlib.NumberTheory.Real.Irrational Mathlib.Order.Fin.Basic Mathlib.Tactic.FieldSimp \
         Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity \
         Mathlib.Tactic.Ring Mathlib.Topology.Algebra.Group.SubmonoidClosure Mathlib.Topology.Instances.AddCircle.DenseSubgroup
     python3 ../../scripts/check_pins.py --resolved
@@ -26,7 +26,7 @@ sh scripts/build_view.sh
         Widdershins.Observation Widdershins.Returns Widdershins.Landfall \
         Widdershins.Wheel Widdershins.Completion Widdershins.Grid Widdershins.Home Widdershins.CarriedMark \
         Clients.Observation Clients.Carry Clients.Wheel Clients.Grid Clients.Home Clients.CarriedMark \
-        Widdershins.CreditSession Clients.Predetermined \
+        Widdershins.CreditSession Widdershins.HarmonicSession Clients.Predetermined \
         Arithmetic.CarryClock Arithmetic.CarryCells
 )
 python3 scripts/check_links.py
