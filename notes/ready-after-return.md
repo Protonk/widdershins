@@ -58,7 +58,7 @@ Starting at phase $s$, the delivery word consists of $q$ ticks followed by compl
 
 Build a separately named faulty control with the same tick and completion ports. It follows the wheel's motion up to exhaustion or a return. At a return it charges the unused part of the current credit to a private loss counter, clears that credit and declares the request exhausted. It delivers the earned tick before acknowledging completion. A positive loss makes its acknowledgement a violation of the accepted-credit contract. Keep its executions outside the retaining machine's legal histories.
 
-Feed each machine the harmonic credits from the root through successive acknowledgements. Regenerate the expected indices by exact arithmetic at a private audit port that counts input terms.
+The executable feeds each machine harmonic credits from home. Its private audit counts the input terms. The table gives the exact results. The faulty control moves the remainder from pending credit to loss, preserving $j+s+c+\mathrm{loss}$ at every act. At term 4 its acknowledgement leaves $1/12$ of accepted work charged to loss. [Fault control](../experiments/discarded_credit.py) · [Accounting and public challenge](../tests/test_discarded_credit.py)
 
 | Implementation | First four return indices | Phase after completing term 4 |
 | --- | --- | ---: |
