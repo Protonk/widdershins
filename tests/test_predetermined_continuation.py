@@ -86,6 +86,50 @@ class PredeterminedTests(unittest.TestCase):
                     watcher.receive(event)
                 self.assertEqual(watcher.last_refinement == n+1, cells.encode(s) == i)
 
+    def test_enhanced_partitions_and_certificates_through_64(self):
+        self.assertEqual(tuple(pc.emulate_home(0, 0)), ())
+        self.assertEqual(pc.identify([]).compatible(), (0, 1, True))
+        for n in range(1, 65):
+            cells = pc.Partition(n)
+            seen = set()
+            for i, (left, right) in enumerate(zip(cells.edges, cells.edges[1:])):
+                for message, phase in ((2*i, left), (2*i+1, (left+right)/2)):
+                    oracle = tuple(pc.floor_oracle(phase, pc.harmonic_credits(n), enhanced=True))
+                    events = tuple(pc.emulate_home(n, message))
+                    self.assertEqual(events, oracle)
+                    self.assertEqual(cells.encode_home(phase), message)
+                    seen.add(events)
+                    watcher = pc.identify(iter(events))
+                    flags = [e.home for e in events if isinstance(e, HomeCompletion)]
+                    if phase == left:
+                        due = cells.cuts.index(left) + 1
+                        self.assertEqual([j+1 for j, val in enumerate(flags) if val], [due])
+                        self.assertEqual(watcher.tally.acknowledgements, due)
+                        self.assertEqual(watcher.identified, left)
+                    else:
+                        self.assertFalse(any(flags))
+                        self.assertEqual(watcher.compatible(), (left, right, False))
+                        self.assertEqual(watcher.tally.acknowledgements, n)
+            self.assertEqual(len(seen), 2*n)
+        self.assertEqual(tuple(pc.emulate_home(1, 0)), ("tick", HomeCompletion(True)))
+        self.assertEqual(tuple(pc.emulate_home(1, 1)), ("tick", HomeCompletion(False)))
+
+    def test_never_home_third_and_nearby_wheel_phases(self):
+        n = 16
+        edges = pc.Partition(n).edges
+        for left, right in zip(edges, edges[1:]):
+            for weight in (0, Q(1, 100), Q(1, 2), Q(99, 100)):
+                s = left + weight*(right-left)
+                for port, enriched in ((request, False), (home_request, True)):
+                    machine = Executor(s)
+                    events = pc.deliveries(pc.harmonic_credits(n), lambda u: port(machine, u))
+                    self.assertEqual(tuple(events), tuple(pc.floor_oracle(s, pc.harmonic_credits(n), enriched)))
+        machine = Executor(Q(1, 3))
+        watcher = pc.identify(pc.deliveries(pc.harmonic_credits(256), lambda u: home_request(machine, u)))
+        self.assertIsNone(watcher.identified)
+        self.assertEqual(watcher.tally.acknowledgements, 256)
+        self.assertTrue(all(h.denominator % 2 == 0 for h in list(pc.harmonic_sums(256))[1:]))
+
     def test_generator_and_acknowledgements(self):
         for phase in (Q(0), Q(1, 3), Q(11, 12)):
             for port in (request, home_request):

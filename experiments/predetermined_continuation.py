@@ -89,6 +89,27 @@ class Partition:
             raise ValueError("message outside the announced partition")
         return self.edges[message]
 
+    def encode_home(self, phase):
+        cell = self.encode(phase)
+        if not self.cuts:
+            return 0
+        return 2 * cell + int(phase != self.edges[cell])
+
+    def home_representative(self, message):
+        if not self.cuts:
+            return self.representative(message)
+        if not isinstance(message, int):
+            raise ValueError("expected an integer message")
+        cell, interior = divmod(message, 2)
+        left = self.representative(cell)
+        return (left + self.edges[cell+1])/2 if interior else left
+
+
+def emulate_home(horizon, message):
+    phase = Partition(horizon).home_representative(message)
+    machine = Executor(phase)
+    return deliveries(harmonic_credits(horizon), lambda u: home_request(machine, u))
+
 
 def emulate(horizon, message):
     """The public receiver has only the horizon and the single encoded message."""
@@ -122,7 +143,56 @@ class IdentifyingObserver:
         self.lower, self.upper = bounds
 
 
-def demonstrate(phase, horizon, audit=False):
+class HomeObserver:
+    """Stop identifying at the first positive home acknowledgement."""
+    def __init__(self):
+        self.tally = IdentifyingObserver()
+        self.identified = None
+
+    def receive(self, event):
+        if self.identified is not None:
+            raise RuntimeError("identification has already finished")
+        if event == "tick":
+            self.tally.receive(event)
+            return
+        if not isinstance(event, HomeCompletion):
+            raise ValueError("expected home-at-completion delivery")
+        self.tally.receive("complete")
+        if event.home:
+            certificate = self.tally.ticks - self.tally.harmonic_sum
+            if not self.tally.lower <= certificate < self.tally.upper:
+                raise ValueError("inconsistent home acknowledgement")
+            self.identified = certificate
+
+    def compatible(self):
+        """Return exact endpoints and whether the lower endpoint is included."""
+        if self.identified is not None:
+            return self.identified, self.identified, True
+        return self.tally.lower, self.tally.upper, self.tally.acknowledgements == 0
+
+
+def identify(delivered):
+    observer = HomeObserver()
+    for event in delivered:
+        observer.receive(event)
+        if observer.identified is not None:
+            break
+    return observer
+
+
+def demonstrate(phase, horizon, audit=False, enhanced=False):
+    if enhanced:
+        machine = Executor(phase)
+        observer = identify(deliveries(harmonic_credits(horizon), lambda u: home_request(machine, u)))
+        n = observer.tally.acknowledgements
+        if observer.identified is not None:
+            print(f"ack {n}: initial phase certified as {observer.identified}")
+        else:
+            lo, hi, closed = observer.compatible()
+            print(f"ack {n}: compatible {'[' if closed else '('}{lo}, {hi}), identification open")
+        if audit:
+            print(f"  private audit: initial {phase}, current {machine.inspect().phase}")
+        return
     machine, observer = Executor(phase), IdentifyingObserver()
     for event in deliveries(harmonic_credits(horizon), lambda u: request(machine, u)):
         observer.receive(event)
@@ -139,5 +209,6 @@ if __name__ == "__main__":
     parser.add_argument("--initial", type=Q, default=Q(1, 3), help="private simulator input")
     parser.add_argument("--horizon", type=int, default=8)
     parser.add_argument("--audit", action="store_true", help="also display private wheel values")
+    parser.add_argument("--home", action="store_true", help="measure home at every acknowledgement")
     args = parser.parse_args()
-    demonstrate(args.initial, args.horizon, args.audit)
+    demonstrate(args.initial, args.horizon, args.audit, args.home)

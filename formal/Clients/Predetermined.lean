@@ -1,4 +1,4 @@
-import Widdershins.HarmonicCells
+import Widdershins.HarmonicHome
 
 namespace Widdershins.Clients
 open Wheel Continuation
@@ -34,5 +34,20 @@ example : ¬ Messages (fun p => record p.val 3) 2 := by rw [ordinary_cost (by de
 #print axioms ordinary_phase_bits
 #print axioms next_split
 #print axioms split_cell
+
+example : Messages (fun p => homeRecord p.val 1) 2 := (home_cost (by decide) _).mpr le_rfl
+example : current (1/6) 3 = 0 := by decide +kernel
+example : current (1/3) 64 ≠ 0 := third_never_home _ (by decide)
+
+#print axioms home_iff_integer
+#print axioms home_iff_cut
+#print axioms certificate
+#print axioms home_record_data
+#print axioms home_cell
+#print axioms home_phase_bits
+#print axioms exact_iff_cut_all
+#print axioms ordinary_never_identifies
+#print axioms harmonic_den_even
+#print axioms third_never_home
 
 end Widdershins.Clients
