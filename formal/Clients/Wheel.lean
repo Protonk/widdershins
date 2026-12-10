@@ -17,6 +17,7 @@ example : Runs (.moving 7 (1/4) (7/4)) [.tick, .tick, .complete] (.idle 9 0) := 
 #print axioms conservation
 #print axioms completion
 #print axioms completed_request
+#print axioms handoff_completion
 #print axioms unpack_pack
 #print axioms handoff
 

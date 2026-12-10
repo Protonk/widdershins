@@ -2,7 +2,8 @@ import unittest
 from fractions import Fraction as Q
 
 from experiments.harmonic_reports import Wheel
-from experiments.request_wheel import Executor, Stage, request
+from experiments.request_wheel import (Executor, HomeCompletion, Stage, remaining_deliveries,
+                                       remaining_home_deliveries, request)
 
 
 def suffix(machine, transfer_every_time=False):
@@ -55,6 +56,46 @@ class RequestTests(unittest.TestCase):
             for act in (w.deliver, w.resume, w.move, w.step):
                 with self.assertRaises(RuntimeError):
                     act()
+
+    def test_public_suffix_moves_to_the_new_owner(self):
+        for delivered in (False, True):
+            owner = Executor()
+            owner.accept(1)
+            owner.move()
+            owner.move()
+            if delivered:
+                self.assertEqual(owner.deliver(), "tick")
+            stale = remaining_deliveries(owner)
+            new_owner = Executor.restore(owner.export())
+            with self.assertRaises(RuntimeError):
+                next(stale)
+            expected = ["complete"] if delivered else ["tick", "complete"]
+            self.assertEqual(list(remaining_deliveries(new_owner)), expected)
+            self.assertEqual(list(remaining_deliveries(new_owner)), [])
+
+    def test_home_port_reconnects_before_and_after_delivery(self):
+        for credit, home in [(1, True), (Q(7, 6), False)]:
+            for delivered in (False, True):
+                owner = Executor()
+                owner.accept(credit)
+                owner.move()
+                owner.move()
+                if delivered:
+                    owner.deliver()
+                new_owner = Executor.restore(owner.export())
+                expected = ([] if delivered else ["tick"]) + [HomeCompletion(home)]
+                self.assertEqual(list(remaining_home_deliveries(new_owner)), expected)
+
+    def test_exact_transfers_beyond_decimal_conversion_limit(self):
+        denominator = 10**5000
+        credit = Q(1, denominator)
+        owner = Executor(cycles=denominator)
+        owner.accept(credit)
+        imported = Executor.restore(owner.export())
+        self.assertEqual(imported.inspect().request, credit)
+        self.assertEqual(list(remaining_deliveries(imported)), ["complete"])
+        imported = Executor.restore(imported.export())
+        self.assertEqual((imported.inspect().cycles, imported.inspect().phase), (denominator, credit))
 
     def test_batch_correspondence_and_conservation(self):
         for d in range(1, 7):

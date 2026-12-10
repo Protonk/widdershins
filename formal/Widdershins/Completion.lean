@@ -123,4 +123,25 @@ theorem completed_request (hs : Phase s) (hu : 0 ≤ u)
     (fun _ _ => idle_inert) (fun _ _ => idle_inert)
   exact ⟨words, State.idle.inj states⟩
 
+private theorem extend_prefix (cut : Runs a seen b) (full : Runs a all f)
+    (inert : ∀ e c, ¬ Step f e c) :
+    ∃ rest, Runs b rest f ∧ all = seen ++ rest := by
+  induction cut generalizing all with
+  | stop => exact ⟨_, full, rfl⟩
+  | cons step _ ih =>
+    cases full with
+    | stop => exact (inert _ _ step).elim
+    | cons other tail =>
+      obtain ⟨rfl,rfl⟩ := step_unique step other
+      obtain ⟨rest,run,eq⟩ := ih tail
+      exact ⟨rest,run,by rw [eq,List.append_assoc]⟩
+
+/-- Every finite cut of an admitted request has its promised suffix after a private transfer. -/
+theorem handoff_completion (hs : Phase s) (hu : 0 ≤ u) (cut : Runs (.moving j s u) seen b) :
+    let order := match b with | .idle _ _ => none | _ => some u
+    ∃ rest, Runs (unpack (pack order b)).2 rest (.idle (j+returns s u) (remainder s u)) ∧
+      word (returns s u) = seen ++ rest := by
+  simp only [unpack_pack]
+  exact extend_prefix cut (completion j hs hu).2 (fun _ _ => idle_inert)
+
 end Widdershins.Wheel

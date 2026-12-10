@@ -43,6 +43,18 @@ def rational(value):
     return Q(value)
 
 
+def pack_rational(value):
+    # Power-of-two bases have no decimal conversion ceiling for large exact integers.
+    return [hex(value.numerator), hex(value.denominator)]
+
+
+def unpack_rational(parts):
+    if isinstance(parts, str):
+        return Q(parts)  # Decimal packets from the initial branch implementation.
+    numerator, denominator = parts
+    return Q(int(numerator, 16), int(denominator, 16))
+
+
 class Executor:
     """Private executor and driver controls. Transfer consumes this owner's authority."""
 
@@ -110,8 +122,9 @@ class Executor:
     def export(self):
         """Export a trusted private packet and suspend this owner, even when idle."""
         s = self.inspect()
-        packet = json.dumps([s.cycles, str(s.position), s.inward, str(s.pending),
-                             None if s.request is None else str(s.request), s.stage.value])
+        instruction = None if s.request is None else pack_rational(s.request)
+        packet = json.dumps([hex(s.cycles), pack_rational(s.position), s.inward,
+                             pack_rational(s.pending), instruction, s.stage.value])
         self._state = None
         return packet.encode("ascii")
 
@@ -119,26 +132,31 @@ class Executor:
     def restore(cls, packet):
         """The recipient consumes the packet once under the single-owner protocol."""
         cycles, position, inward, pending, request, stage = json.loads(packet)
-        phase = 1 - Q(position) if inward else Q(position)
+        cycles = int(cycles, 16) if isinstance(cycles, str) else cycles
+        position = unpack_rational(position)
+        phase = 1 - position if inward else position
         owner = cls(phase, cycles)
-        owner._state = Snapshot(cycles, phase, Q(pending),
-                                None if request is None else Q(request), Stage(stage))
+        owner._state = Snapshot(cycles, phase, unpack_rational(pending),
+                                None if request is None else unpack_rational(request), Stage(stage))
         return owner
+
+
+def remaining_deliveries(executor):
+    """Run the current owner to acknowledgement, including after authorized transfer."""
+    if executor.inspect().stage == Stage.IDLE:
+        return
+    while True:
+        event = executor.step()
+        if event is not None:
+            yield event
+            if event == "complete":
+                return
 
 
 def request(executor, credit):
     """Public port. Accept now, then yield each delivery when the driver reaches it."""
     executor.accept(credit)
-
-    def deliveries():
-        while True:
-            event = executor.step()
-            if event is not None:
-                yield event
-                if event == "complete":
-                    return
-
-    return deliveries()
+    return remaining_deliveries(executor)
 
 
 @dataclass(frozen=True)
@@ -146,18 +164,18 @@ class HomeCompletion:
     home: bool
 
 
+def remaining_home_deliveries(executor):
+    """Sample exact home at acknowledgement, with no intervening scheduler act."""
+    for event in remaining_deliveries(executor):
+        if event == "complete":
+            yield HomeCompletion(executor.inspect().phase == 0)
+        else:
+            yield event
+
+
 def home_request(executor, credit):
-    """Completion controller with one extra measurement, sampled on acknowledgement."""
-    ordinary = request(executor, credit)
-
-    def deliveries():
-        for event in ordinary:
-            if event == "complete":
-                yield HomeCompletion(executor.inspect().phase == 0)
-            else:
-                yield event
-
-    return deliveries()
+    executor.accept(credit)
+    return remaining_home_deliveries(executor)
 
 
 if __name__ == "__main__":

@@ -19,6 +19,12 @@ class LossTests(unittest.TestCase):
                 bare.extend(e for e in request(machine, Q(1, term)) if e == "tick")
             self.assertEqual(bare[:4], ["tick"] * 4)
 
+    def test_private_loss_survives_exact_transfer(self):
+        small = Q(1, 10**5000)
+        owner = DiscardingControl()
+        self.assertEqual(tuple(request(owner, 1 + small)), ("tick", "complete"))
+        self.assertEqual(DiscardingControl.restore(owner.export()).loss, small)
+
     def test_positive_loss_explains_false_acknowledgement(self):
         machine = DiscardingControl()
         total = Q(0)

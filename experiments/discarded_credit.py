@@ -4,9 +4,9 @@ from dataclasses import replace
 from fractions import Fraction as Q
 
 if __package__:
-    from .request_wheel import Executor, Stage, request
+    from .request_wheel import Executor, Stage, pack_rational, request, unpack_rational
 else:
-    from request_wheel import Executor, Stage, request
+    from request_wheel import Executor, Stage, pack_rational, request, unpack_rational
 
 
 class DiscardingControl(Executor):
@@ -23,13 +23,13 @@ class DiscardingControl(Executor):
 
     def export(self):
         motion = super().export()
-        return json.dumps([motion.decode("ascii"), str(self.loss)]).encode("ascii")
+        return json.dumps([motion.decode("ascii"), pack_rational(self.loss)]).encode("ascii")
 
     @classmethod
     def restore(cls, packet):
         motion, loss = json.loads(packet)
         new_owner = super().restore(motion)
-        new_owner.loss = Q(loss)
+        new_owner.loss = unpack_rational(loss)
         return new_owner
 
 
