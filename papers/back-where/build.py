@@ -51,8 +51,8 @@ class Paper:
         self.text(MARGIN, 34, "WIDDERSHINS" if cover else "BACK WHERE?", "Helvetica-Bold", 9, GREEN)
         self.text(WIDTH - MARGIN, 34, section, "Helvetica", 10, GRAY, "right")
         self.line(MARGIN, 43, WIDTH - MARGIN, 43)
-        self.text(MARGIN, 102 if cover else 96, title, "Times-Roman", 50 if cover else 34, INK)
-        self.y = 120 if cover else 112
+        self.text(MARGIN, 92 if cover else 96, title, "Times-Roman", 50 if cover else 34, INK)
+        self.y = 103 if cover else 112
 
     def para(self, content, *, size=14, leading=18.4, space=10, font="Times-Roman", ink=INK):
         style = ParagraphStyle(
@@ -126,30 +126,63 @@ class Paper:
 def beginning(p):
     p.begin("Back Where?", "A game for two people", cover=True)
     p.para(
-        "A walker leaves home, turns around at one of two stations, and comes back. "
-        "You hear one tick. Did the walker visit station 2?",
-        size=20,
-        leading=24,
-        space=11,
+        '<para leftIndent="12"><i>“So what I told you was true… from a certain point of view.”</i><br/>'
+        '<font size="10.5">— Obi-Wan Kenobi, <i>Return of the Jedi</i> &nbsp;'
+        '<link href="https://clip.cafe/star-wars-episode-vi-return-of-the-jedi-1983/your-father/t/22?utm_source=chatgpt.com">'
+        "<u>Clip Cafe</u></link></font></para>",
+        size=12.5,
+        leading=15,
+        space=10,
+        ink=GRAY,
     )
-    p.para("Try answering before you uncover the walker's two possible routes.", space=12)
-    p.figure("excursions")
+    p.para(
+        "There are two ways round the torus in this game. Follow one circle and you make a circuit "
+        "of a triangle, telling Alice how far to turn the hand of a covered dial. Hold your finger "
+        "at one corner and trace the other circle. You’re passing through the journeys you might be "
+        "making, for all you know. In one round of the game, three of those journeys sound exactly "
+        "alike, down to Alice’s last reply. You know you’re back where you started. You gave every "
+        "instruction and heard every answer. Which of the three journeys did you make?",
+        size=13.5,
+        leading=16.7,
+        space=16,
+    )
+    p.para(
+        "A walker leaves home, turns around at one of two stations, and comes back.<br/>"
+        "You hear one tick. Did the walker visit station 2?",
+        size=16.8,
+        leading=21.5,
+        space=6,
+    )
+    p.para(
+        "Try answering before you uncover the walker's two possible routes.",
+        size=13,
+        leading=16.5,
+        space=8,
+    )
+    p.figure("excursions", 0.88, space=6)
     p.para(
         "On either route the walker makes two moves and ends at station 0. The clock arms on departure, "
         "waits for a turn, and ticks once on return. Cover the walker's side of the picture. "
-        "What could you say that would be right for both walks?"
+        "What could you say that would be right for both walks?",
+        size=13.5,
+        leading=16.7,
+        space=4,
     )
     p.heading("Give the walker something to carry home")
     p.para(
         "Start a latch at 0. Visiting station 2 sets it to 1, and the return trip preserves it. "
-        "Have the walker send its value with the tick. Now the two replies differ."
+        "Have the walker send its value with the tick. Now the two replies differ.",
+        size=13.5,
+        leading=16.7,
+        space=4,
     )
-    p.figure("latch", space=8)
+    p.figure("latch", 0.94, space=4)
     p.para(
         "That little latch remembers a place the walker has left. What could a traveller learn about "
         "the place she comes <i>back to</i>?",
-        size=15,
-        leading=19,
+        size=14,
+        leading=17,
+        space=0,
     )
     p.end()
 
