@@ -88,6 +88,12 @@ For the checked derivation write $Ms=r+\delta$, $0\le\delta<1$, and divide $r+k=
 
 Exact rationals admit finite variable-length descriptions. The proposed lower bound concerns uniform finite state and fixed-width handoffs. Extra measurements, intervention during a request, or a query about whether the final phase is exactly zero can change the classes.
 
+### Exact home at completion
+
+The second controller measures final phase zero as it delivers completion. It exposes `tick … complete(home)`. Phase within the cell has the scaled fraction $\delta$ above. Its vanishing says that $Ms$ is integral and survives every grid input. Store $e=[\delta=0]$ beside $r$. After updating to $a=(r+k)\bmod M$, the new home bit is $[a=0]\land e$. For $M>1$, phase $1/M$ starts aligned and away from home.
+
+Return counts still distinguish different cells. Within cell $r$, supply $(M-r)/M$. Every phase gives one tick, and only $r/M$ finishes home. The boundary and interior representatives $r/M$ and $(r+1/2)/M$ realize all $2M$ classes. The exact message condition becomes $2M\le2^b$, one additional bit. At $M=1$ the ordinary decoder sends zero bits. The enriched decoder needs one bit even for a request of zero. [Enriched proof and bit bound](../formal/Widdershins/Home.lean) · [Completion port](../experiments/request_wheel.py) · [Exact receiver tests](../tests/test_phase_summaries.py)
+
 ### 4. Test reuse of a carried mark
 
 Keep the original direct-similarity circuit as the positive control. In the same oriented plane with distinct, noncollinear labelled $A,B,C$, its three maps carry the ordered pairs $(A,B)\to(B,C)\to(C,A)\to(A,B)$. Keep $F_A,F_B$ and change the last comparison to $F'_C=R_A\circ F_C$ with nonidentity rotation $R_A$ about $A$. Use the exact half-turn $R_A(z)=2A-z$ first.

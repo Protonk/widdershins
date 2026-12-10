@@ -141,6 +141,25 @@ def request(executor, credit):
     return deliveries()
 
 
+@dataclass(frozen=True)
+class HomeCompletion:
+    home: bool
+
+
+def home_request(executor, credit):
+    """Completion controller with one extra measurement, sampled on acknowledgement."""
+    ordinary = request(executor, credit)
+
+    def deliveries():
+        for event in ordinary:
+            if event == "complete":
+                yield HomeCompletion(executor.inspect().phase == 0)
+            else:
+                yield event
+
+    return deliveries()
+
+
 if __name__ == "__main__":
     wheel = Executor()
     for n in range(1, 4):

@@ -2,8 +2,8 @@ import unittest
 from fractions import Fraction as Q
 from itertools import combinations
 
-from experiments.phase_summaries import GridReceiver, grid_class
-from experiments.request_wheel import Executor, request
+from experiments.phase_summaries import GridReceiver, grid_class, home_message
+from experiments.request_wheel import Executor, HomeCompletion, home_request, request
 
 
 class GridTests(unittest.TestCase):
@@ -32,6 +32,36 @@ class GridTests(unittest.TestCase):
             u = 1-t
             self.assertEqual(tuple(request(Executor(s), u)), ("complete",))
             self.assertEqual(tuple(request(Executor(t), u)), ("tick", "complete"))
+
+    def test_home_grid_reuse_and_adjacent_phases(self):
+        for m in range(1, 10):
+            for r in range(m):
+                for offset in (Q(0), Q(1, 17), Q(1, 2), Q(16, 17)):
+                    s = (r + offset)/m
+                    wheel, receiver = Executor(s), home_message(m, s)
+                    for k in (0, m-r, 1, m-1, 2*m, 0):
+                        actual = tuple(home_request(wheel, Q(k, m)))
+                        self.assertEqual(receiver.accept(k), actual)
+                        self.assertEqual(actual[-1], HomeCompletion(wheel.inspect().phase == 0))
+                        self.assertEqual(receiver.aligned, offset == 0)
+
+    def test_alignment_challenge_uses_full_phase(self):
+        for m in range(1, 11):
+            for r in range(m):
+                for offset in (Q(0), Q(1, 2)):
+                    phase = (r+offset)/m
+                    credit = Q(m-r, m)
+                    self.assertEqual(tuple(request(Executor(phase), credit)), ("tick", "complete"))
+                    self.assertEqual(tuple(home_request(Executor(phase), credit)),
+                                     ("tick", HomeCompletion(offset == 0)))
+
+    def test_integer_home_observation(self):
+        for k in (0, 1, 5):
+            for phase in (Q(0), Q(1, 13)):
+                self.assertEqual(tuple(home_request(Executor(phase), k)),
+                                 ("tick",)*k + (HomeCompletion(phase == 0),))
+        # Grid-aligned 1/3 is away from home on a zero request.
+        self.assertEqual(home_message(3, Q(1, 3)).accept(0), (HomeCompletion(False),))
 
     def test_integer_grid_needs_one_state(self):
         for i in range(9):
