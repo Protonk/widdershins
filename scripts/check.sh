@@ -24,6 +24,6 @@ sh scripts/build_view.sh
     # Each replay gets its own process so large imported environments are released.
     lake env sh -ec 'for module do leanchecker -v "$module"; done' sh \
         Widdershins.Observation Widdershins.Returns Widdershins.Landfall \
-        Widdershins.Wheel Clients.Wheel Clients.Observation Clients.Carry Arithmetic.CarryClock Arithmetic.CarryCells
+        Widdershins.Wheel Widdershins.Completion Clients.Wheel Clients.Observation Clients.Carry Arithmetic.CarryClock Arithmetic.CarryCells
 )
 python3 scripts/check_links.py

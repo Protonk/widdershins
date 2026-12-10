@@ -1,6 +1,7 @@
 import unittest
 from fractions import Fraction as Q
 
+from experiments.harmonic_reports import Wheel
 from experiments.request_wheel import Executor, Stage, request
 
 
@@ -54,6 +55,33 @@ class RequestTests(unittest.TestCase):
             for act in (w.deliver, w.resume, w.move, w.step):
                 with self.assertRaises(RuntimeError):
                     act()
+
+    def test_batch_correspondence_and_conservation(self):
+        for d in range(1, 7):
+            for i in range(d):
+                phase = Q(i, d)
+                for k in range(29):
+                    credit = Q(k, 7)
+                    w = Executor(phase, 3)
+                    start = w.inspect()
+                    batch = Wheel(start.position, start.inward, start.cycles)
+                    receipts = batch.spend(credit)
+                    w.accept(credit)
+                    audit, events = [], []
+                    while w.inspect().stage != Stage.IDLE:
+                        s = w.inspect()
+                        self.assertEqual(s.accounted, 3 + phase + credit)
+                        if s.stage == Stage.TICK_DUE:
+                            audit.append(s.pending)
+                        event = w.step()
+                        if event is not None:
+                            events.append(event)
+                    final = w.inspect()
+                    self.assertEqual(final.accounted, 3 + phase + credit)
+                    self.assertEqual((final.cycles, final.position, final.inward),
+                                     (batch.cycles, batch.position, batch.returning))
+                    self.assertEqual(tuple(audit), receipts)
+                    self.assertEqual(events, ["tick"] * len(receipts) + ["complete"])
 
     def test_handoff_at_every_cut(self):
         # Every prefix, including issued/undelivered and delivered/unresumed.
