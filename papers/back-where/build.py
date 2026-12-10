@@ -137,21 +137,19 @@ def beginning(p):
     p.begin("Back Where?", cover=True)
     p.para(
         '<para leftIndent="12"><i>“So what I told you was true… from a certain point of view.”</i><br/>'
-        '<font size="10.5">— Obi-Wan Kenobi, <i>Return of the Jedi</i> &nbsp;'
-        '<link href="https://clip.cafe/star-wars-episode-vi-return-of-the-jedi-1983/your-father/t/22?utm_source=chatgpt.com">'
-        "<u>Clip Cafe</u></link></font></para>",
+        '<font size="10.5">— Obi-Wan Kenobi, <i>Return of the Jedi</i></font></para>',
         size=10,
         leading=13,
         space=10,
         ink=GRAY,
     )
     p.para(
-        "There are two ways round the torus in this game. Follow one circle and you make a circuit "
-        "of a triangle, telling Alice how far to turn the hand of a covered dial. Hold your finger "
-        "at one corner and trace the other circle. You’re passing through the journeys you might be "
+        "There are two ways round the torus in this game. Follow the rim of a triangle, telling "
+        "Alice how far to turn the hand of a covered dial. Hold your finger at one corner and trace "
+        "the other circuit. You’re passing through the journeys you might be "
         "making, for all you know. In one round of the game, three of those journeys sound exactly "
         "alike, down to Alice’s last reply. You know you’re back where you started. You gave every "
-        "instruction and heard every answer. Which of the three journeys did you make?",
+        "instruction and heard every answer.<br/>Which of the three journeys did you make?",
         space=16,
     )
     p.para(
@@ -463,7 +461,7 @@ def around_the_seam(p):
         space=8,
     )
     p.para(
-        "Dido travels around one circle of this torus. The other runs through the journeys she "
+        "Dido’s circuit follows one row of the torus. The other runs through the journeys she "
         "might be making, for all she knows.",
         size=13.5,
         leading=17,
@@ -471,9 +469,10 @@ def around_the_seam(p):
         ink=GREEN,
     )
     p.para(
-        "The dial gives twelve marked rows. Fill the surface by letting both readings vary through "
-        "whole circles. In turns, (<i>p</i>, <i>h</i>) ∈ (<b>R</b>/<b>Z</b>)<super>2</super>, "
-        "<i>a = p&nbsp;−&nbsp;h</i> modulo one.",
+        "The dial gives twelve marked rows. Fill the surface by letting the rim position and the "
+        "centre reading vary continuously, each modulo one turn. Then "
+        "(<i>p</i>, <i>h</i>) ∈ (<b>R</b>/<b>Z</b>)<super>2</super> and "
+        "<i>a&nbsp;=&nbsp;p&nbsp;−&nbsp;h</i> modulo one.",
         space=7,
     )
     p.para(
@@ -717,8 +716,8 @@ def coin(p):
     p.para(
         "Start heads up. Go straight up twelve rows. The rim stays put. The hand goes backwards "
         "once around the dial, and you finish on your starting row. <b>Heads means Rim. Tails "
-        "means Hand.</b> To find out what flipped the coin, you walked around the circle that once "
-        "held the journeys you might have made.<super>1</super>",
+        "means Hand.</b> To find out what flipped the coin, you made a circuit through the rows "
+        "that once stood for the journeys you might have made.<super>1</super>",
         space=8,
     )
     p.line(MARGIN, p.y, MARGIN + 68, p.y, GRAY, 0.6)
@@ -726,7 +725,7 @@ def coin(p):
     p.para(
         "<super>1</super> Give each edge +1 for leaving the coin alone or −1 for a flip. Their product around "
         "a closed walk is the <i>Wilson loop</i> of a <b>Z</b><sub>2</sub> lattice gauge field. Both rules give "
-        "+1 on every square. Their products differ around the circle through the rows. Adapted from "
+        "+1 on every square. Their products differ on the twelve-step climb at a fixed rim mark. Adapted from "
         '<link href="https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1">'
         "<u>University of Cologne, <i>Quantum Field Theory III</i>, sheet 10, exercise 11(d–e)</u></link>.",
         size=9,
