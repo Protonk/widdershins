@@ -9,7 +9,7 @@ from xml.etree import ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
-from experiments.closed_diagrams import AT_EIGHT, AT_TWO, FIRST, closing
+from experiments.closed_diagrams import AT_EIGHT, AT_TWO, FIRST, closing, decoder_rows
 from experiments.reciprocal_returns import excursion, listen
 from experiments.request_wheel import Executor, HomeCompletion, Stage, home_request, request
 
@@ -402,6 +402,64 @@ def cards():
     return f
 
 
+def three_starts():
+    f = Figure("One first-card report branches into three audible second-card reports", 116)
+    first_report = (2, False)
+    branches = [(two, mark) for one, two, mark in decoder_rows() if one == first_report]
+
+    def report(pair):
+        leg, home = pair
+        return f"Leg {leg}, {'home' if home else 'away'}"
+
+    for x, card in ((16, FIRST), (243, AT_EIGHT)):
+        title = "First" if card == FIRST else "Second"
+        f.text(x, 17, f"{title} card   /   {', '.join(map(str, card))}", 12, GREEN, "start", True)
+    f.rect(423, 0, 93, 116, PEACH)
+    f.text(469.5, 17, "Alice’s mark", 12, INK, bold=True)
+    f.line((16, 26), (408, 26), LIGHT, 0.7)
+    f.rect(16, 56, 125, 28, PALE)
+    f.text(78.5, 75, report(first_report), 14, INK, bold=True)
+    f.line((141, 70), (167, 70), GREEN)
+    for i, (second, mark) in enumerate(branches):
+        y = 70 + (i - 1) * 30
+        f.path(f"M 167 70 C 196 70 194 {y} 226 {y}", GREEN, 1.4)
+        f.dot((226, y), 2.7)
+        f.text(243, y + 4, report(second), 13, INK, "start")
+        f.line((337, y), (432, y), LIGHT, 0.8)
+        f.text(469.5, y + 5, mark, 15, INK, bold=True)
+    return f
+
+
+def loop_momentum():
+    f = Figure("The scalar triangle with its free momentum named on CA and then on AB", 200)
+    for cx, free_edge, labels, trial in (
+        (127, "CA", ("q", "q + 6", "q + 10"), "q = 3"),
+        (389, "AB", ("r − 6", "r", "r + 4"), "r = 9"),
+    ):
+        f.rect(cx - 127, 0, 254, 200, PALE)
+        f.text(cx, 19, f"Name the momentum on {free_edge}", 12, GREEN, bold=True)
+        a, b, c = (cx - 62, 128), (cx + 62, 128), (cx, 65)
+        # All arrows orient momentum. At each vertex inflow equals outflow.
+        for start, end in ((c, a), (a, b), (b, c)):
+            rim_arrow(f, start, end, GREEN, width=1.8, head=7)
+        for start, end in (((cx - 100, 158), a), ((cx + 100, 158), b), (c, (cx, 30))):
+            rim_arrow(f, start, end, RUST, width=1.4, head=6)
+        for (x, y), letter, dx in ((a, "A", -12), (b, "B", 12), (c, "C", -13)):
+            f.dot((x, y), 3.5, INK)
+            f.text(x + dx, y - 2, letter, 11, INK, bold=True)
+        f.text(cx - 102, 151, "6 in", 11, RUST, "end")
+        f.text(cx + 102, 151, "4 in", 11, RUST, "start")
+        f.text(cx + 9, 38, "10 out", 11, RUST, "start")
+        f.text(cx - 41, 96, labels[0], 13, INK, "end")
+        f.text(cx, 149, labels[1], 13, INK)
+        f.text(cx + 41, 96, labels[2], 13, INK, "start")
+        f.line((cx - 113, 166), (cx + 113, 166), LIGHT, 0.7)
+        f.text(cx - 109, 187, trial, 12, GREEN, "start", True)
+        for x, edge, value in zip((cx - 33, cx + 31, cx + 93), ("CA", "AB", "BC"), (3, 9, 13)):
+            f.text(x, 187, f"{edge}  {value}", 11.5, INK)
+    return f
+
+
 def coin_square():
     f = Figure("One square from rim 11, row 11, with the rim and hand readings at its corners", 93)
     f.text(0, 23, "One practice square", 12, GREEN, "start", True)
@@ -436,6 +494,8 @@ MASTERS = {
     "departures": departure_paths,
     "cuts": cuts,
     "cards": cards,
+    "three-starts": three_starts,
+    "loop-momentum": loop_momentum,
     "coin-square": coin_square,
 }
 

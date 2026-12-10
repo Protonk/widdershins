@@ -34,7 +34,7 @@ endobj
 endobj
 7 0 obj
 <<
-/Annots [ 6 0 R ] /Contents 24 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Annots [ 6 0 R ] /Contents 26 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -49,7 +49,7 @@ endobj
 endobj
 9 0 obj
 <<
-/Contents 25 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 27 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -59,7 +59,7 @@ endobj
 endobj
 10 0 obj
 <<
-/Contents 26 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 28 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -69,7 +69,7 @@ endobj
 endobj
 11 0 obj
 <<
-/Contents 27 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 29 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -79,7 +79,7 @@ endobj
 endobj
 12 0 obj
 <<
-/Contents 28 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 30 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -89,7 +89,7 @@ endobj
 endobj
 13 0 obj
 <<
-/Contents 29 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 31 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -104,7 +104,7 @@ endobj
 endobj
 15 0 obj
 <<
-/Contents 30 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 32 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -114,7 +114,7 @@ endobj
 endobj
 16 0 obj
 <<
-/Contents 31 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 33 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -124,7 +124,7 @@ endobj
 endobj
 17 0 obj
 <<
-/Contents 32 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 34 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -134,7 +134,7 @@ endobj
 endobj
 18 0 obj
 <<
-/Contents 33 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Contents 35 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -145,13 +145,13 @@ endobj
 19 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1)
->> /Border [ 0 0 0 ] /Rect [ 110.9856 83.44 443.6256 96.4 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://arxiv.org/pdf/0712.1851#page=4)
+>> /Border [ 0 0 0 ] /Rect [ 282.32 52.6 564 64.6 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
 <<
-/Annots [ 19 0 R ] /Contents 34 0 R /MediaBox [ 0 0 612 792 ] /Parent 23 0 R /Resources <<
+/Annots [ 19 0 R ] /Contents 36 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -161,22 +161,39 @@ endobj
 endobj
 21 0 obj
 <<
-/PageMode /UseNone /Pages 23 0 R /Type /Catalog
+/A <<
+/S /URI /Type /Action /URI (https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1)
+>> /Border [ 0 0 0 ] /Rect [ 110.9856 83.44 443.6256 96.4 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
+<<
+/Annots [ 21 0 R ] /Contents 37 0 R /MediaBox [ 0 0 612 792 ] /Parent 25 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+23 0 obj
+<<
+/PageMode /UseNone /Pages 25 0 R /Type /Catalog
+>>
+endobj
+24 0 obj
 <<
 /Author (Widdershins) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (Closing a walk and reading a covered dial in two laps) /Title (Back Where?) /Trapped /False
 >>
 endobj
-23 0 obj
+25 0 obj
 <<
-/Count 11 /Kids [ 7 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 15 0 R 16 0 R 17 0 R 18 0 R 
-  20 0 R ] /Type /Pages
+/Count 12 /Kids [ 7 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 15 0 R 16 0 R 17 0 R 18 0 R 
+  20 0 R 22 0 R ] /Type /Pages
 >>
 endobj
-24 0 obj
+26 0 obj
 <<
 /Length 10759
 >>
@@ -893,7 +910,7 @@ BT 1 0 0 1 558.44 21 Tm (1) Tj T* ET
  
 endstream
 endobj
-25 0 obj
+27 0 obj
 <<
 /Length 10155
 >>
@@ -1569,7 +1586,7 @@ BT 1 0 0 1 558.44 21 Tm (2) Tj T* ET
  
 endstream
 endobj
-26 0 obj
+28 0 obj
 <<
 /Length 7276
 >>
@@ -1939,7 +1956,7 @@ BT 1 0 0 1 558.44 21 Tm (3) Tj T* ET
  
 endstream
 endobj
-27 0 obj
+29 0 obj
 <<
 /Length 13052
 >>
@@ -2833,7 +2850,7 @@ BT 1 0 0 1 558.44 21 Tm (4) Tj T* ET
  
 endstream
 endobj
-28 0 obj
+30 0 obj
 <<
 /Length 11562
 >>
@@ -3482,7 +3499,7 @@ BT 1 0 0 1 558.44 21 Tm (5) Tj T* ET
  
 endstream
 endobj
-29 0 obj
+31 0 obj
 <<
 /Length 14130
 >>
@@ -4122,7 +4139,7 @@ BT 1 0 0 1 558.44 21 Tm (6) Tj T* ET
  
 endstream
 endobj
-30 0 obj
+32 0 obj
 <<
 /Length 37562
 >>
@@ -6678,7 +6695,7 @@ BT 1 0 0 1 552.88 21 Tm (6a) Tj T* ET
  
 endstream
 endobj
-31 0 obj
+33 0 obj
 <<
 /Length 62068
 >>
@@ -8265,7 +8282,7 @@ BT 1 0 0 1 552.88 21 Tm (6b) Tj T* ET
  
 endstream
 endobj
-32 0 obj
+34 0 obj
 <<
 /Length 15089
 >>
@@ -9185,7 +9202,7 @@ BT 1 0 0 1 558.44 21 Tm (7) Tj T* ET
  
 endstream
 endobj
-33 0 obj
+35 0 obj
 <<
 /Length 19009
 >>
@@ -10185,7 +10202,982 @@ BT 1 0 0 1 558.44 21 Tm (8) Tj T* ET
  
 endstream
 endobj
-34 0 obj
+36 0 obj
+<<
+/Length 14557
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 9 Tf 10.8 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 48 758 Tm (BACK WHERE?) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 445.61 758 Tm (What counts as the same?) Tj T* ET
+.678431 .74902 .729412 RG
+.65 w
+n 48 749 m 564 749 l S
+q
+1 0 0 1 48 615.6 cm
+q
+.098039 .184314 .168627 rg
+BT 1 0 0 1 0 96.4 Tm /F3 14 Tf 18.4 TL (Inverse problems are hard and the constellations of ways back through them is sometimes) Tj T* (impossibly large. We built a dial small enough to lay every journey on the table. Did the) Tj T* (hand come back on page 6b? You spent twelve, a whole turn. That answers for all three) Tj T* (surviving journeys at once. The arithmetic works even for starts between marks. Did Alice) Tj T* (start at four? Only one of the three says yes. To anyone listening to the first card, those) Tj T* (journeys are equivalent. To hear which mark Alice chose, start the second card at eight.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 486.6 cm
+q
+1 0 0 1 0 0 cm
+0 0 0 RG
+1 w
+0 J
+0 j
+[] 0 d
+0 0 0 rg
+BT /F3 10 Tf 12 TL ET
+BT /F3 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+1 0 0 -1 0 116 cm
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 16 -17 Tm (First card / 6, 4, 2) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 243 -17 Tm (Second card / 8, 2, 2) Tj T* ET
+Q
+Q
+q
+.968627 .901961 .847059 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 423 0 93 116 re f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 434.148 -17 Tm (Alice\222s mark) Tj T* ET
+Q
+Q
+q
+.678431 .74902 .729412 RG
+.7 w
+0 J
+0 j
+[] 0 d
+n 16 26 m 408 26 l S
+Q
+q
+.894118 .937255 .917647 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 16 56 125 28 re f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 14 Tf 16.8 TL ET
+BT /F2 14 Tf 16.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 39.202 -75 Tm (Leg 2, away) Tj T* ET
+Q
+Q
+q
+.129412 .392157 .341176 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 141 70 m 167 70 l S
+Q
+q
+1 0 0 1 0 0 cm
+q
+.129412 .392157 .341176 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 167 70 m 196 70 194 40 226 40 c
+S
+Q
+Q
+q
+.129412 .392157 .341176 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+228.7 40 m
+228.7 41.49117 227.4912 42.7 226 42.7 c
+224.5088 42.7 223.3 41.49117 223.3 40 c
+223.3 38.50883 224.5088 37.3 226 37.3 c
+227.4912 37.3 228.7 38.50883 228.7 40 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 243 -44 Tm (Leg 2, away) Tj T* ET
+Q
+Q
+q
+.678431 .74902 .729412 RG
+.8 w
+0 J
+0 j
+[] 0 d
+n 337 40 m 432 40 l S
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 15 Tf 18 TL ET
+BT /F2 15 Tf 18 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 465.33 -45 Tm (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.129412 .392157 .341176 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 167 70 m 196 70 194 70 226 70 c
+S
+Q
+Q
+q
+.129412 .392157 .341176 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+228.7 70 m
+228.7 71.49117 227.4912 72.7 226 72.7 c
+224.5088 72.7 223.3 71.49117 223.3 70 c
+223.3 68.50883 224.5088 67.3 226 67.3 c
+227.4912 67.3 228.7 68.50883 228.7 70 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 243 -74 Tm (Leg 1, home) Tj T* ET
+Q
+Q
+q
+.678431 .74902 .729412 RG
+.8 w
+0 J
+0 j
+[] 0 d
+n 337 70 m 432 70 l S
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 15 Tf 18 TL ET
+BT /F2 15 Tf 18 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 465.33 -75 Tm (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.129412 .392157 .341176 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 167 70 m 196 70 194 100 226 100 c
+S
+Q
+Q
+q
+.129412 .392157 .341176 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+228.7 100 m
+228.7 101.4912 227.4912 102.7 226 102.7 c
+224.5088 102.7 223.3 101.4912 223.3 100 c
+223.3 98.50883 224.5088 97.3 226 97.3 c
+227.4912 97.3 228.7 98.50883 228.7 100 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 243 -104 Tm (Leg 1, away) Tj T* ET
+Q
+Q
+q
+.678431 .74902 .729412 RG
+.8 w
+0 J
+0 j
+[] 0 d
+n 337 100 m 432 100 l S
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 15 Tf 18 TL ET
+BT /F2 15 Tf 18 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 465.33 -105 Tm (5) Tj T* ET
+Q
+Q
+Q
+Q
+Q
+Q
+q
+1 0 0 1 48 282.6 cm
+q
+BT 1 0 0 1 0 170 Tm 18.4 TL /F3 14 Tf .098039 .184314 .168627 rg (A physicist can build the same pattern by balancing momentum at the corners of a Feynman) Tj T* (diagram. Follow one component around the triangle below. Six units enter at A, four at B) Tj T* (and ten leave at C. On our dial, ten back lands where two forward would. Choose the) Tj T* (momentum on CA and the balance fixes the other two lines, just as one spoke reading fixed) Tj T* (a whole row. Each internal line gets a weight from its momentum. Multiply the three) Tj T* (weights for each choice and add up the products to get the diagram\222s share of a prediction.) Tj T* (The free momentum varies continuously, so this sum is an integral. Try 3 on CA in the left) Tj T* (drawing and 9 on AB in the right. You have filled in the very same triangle twice. Every ) Tj /F4 14 Tf (q) Tj /F3 14 Tf  T* (pairs with exactly one ) Tj /F4 14 Tf (r) Tj /F3 14 Tf ( = ) Tj /F4 14 Tf (q) Tj /F3 14 Tf ( + 6, with the same weight on each line. Sliding the labels by six) Tj T* (preserves their spacing, so both drawings give the same integral.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 69.6 cm
+q
+1 0 0 1 0 0 cm
+0 0 0 RG
+1 w
+0 J
+0 j
+[] 0 d
+0 0 0 rg
+BT /F3 10 Tf 12 TL ET
+BT /F3 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+1 0 0 -1 0 200 cm
+q
+.894118 .937255 .917647 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 0 0 254 200 re f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 46.66 -19 Tm (Name the momentum on CA) Tj T* ET
+Q
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 127 65 m 65 128 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 92.9 99.65 m 87.32 105.32 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 87.32 105.32 m 89.935 98.072 l 94.525 102.589 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 65 128 m 189 128 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 133.2 128 m 144.36 128 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 144.36 128 m 137.36 131.22 l 137.36 124.78 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 189 128 m 127 65 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 154.9 93.35 m 149.32 87.68 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 149.32 87.68 m 156.525 90.411 l 151.935 94.928 l h
+f
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 27 158 m 65 128 l S
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 47.9 141.5 m 51.32 138.8 l S
+Q
+q
+.670588 .27451 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 51.32 138.8 m 48.321 144.684 l 44.9 140.352 l h
+f
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 227 158 m 189 128 l S
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 206.1 141.5 m 202.68 138.8 l S
+Q
+q
+.670588 .27451 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 202.68 138.8 m 209.1 140.352 l 205.679 144.684 l h
+f
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 127 65 m 127 30 l S
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 127 45.75 m 127 42.6 l S
+Q
+q
+.670588 .27451 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 127 42.6 m 129.76 48.6 l 124.24 48.6 l h
+f
+Q
+q
+.098039 .184314 .168627 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+68.5 128 m
+68.5 129.933 66.933 131.5 65 131.5 c
+63.067 131.5 61.5 129.933 61.5 128 c
+61.5 126.067 63.067 124.5 65 124.5 c
+66.933 124.5 68.5 126.067 68.5 128 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 11 Tf 13.2 TL ET
+BT /F2 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 49.029 -126 Tm (A) Tj T* ET
+Q
+Q
+q
+.098039 .184314 .168627 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+192.5 128 m
+192.5 129.933 190.933 131.5 189 131.5 c
+187.067 131.5 185.5 129.933 185.5 128 c
+185.5 126.067 187.067 124.5 189 124.5 c
+190.933 124.5 192.5 126.067 192.5 128 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 11 Tf 13.2 TL ET
+BT /F2 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 197.029 -126 Tm (B) Tj T* ET
+Q
+Q
+q
+.098039 .184314 .168627 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+130.5 65 m
+130.5 66.933 128.933 68.5 127 68.5 c
+125.067 68.5 123.5 66.933 123.5 65 c
+123.5 63.067 125.067 61.5 127 61.5 c
+128.933 61.5 130.5 63.067 130.5 65 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 11 Tf 13.2 TL ET
+BT /F2 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 110.029 -63 Tm (C) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.670588 .27451 .152941 rg
+BT 1 0 0 1 7.268 -151 Tm (6 in) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.670588 .27451 .152941 rg
+BT 1 0 0 1 229 -151 Tm (4 in) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.670588 .27451 .152941 rg
+BT 1 0 0 1 136 -38 Tm (10 out) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 78.772 -96 Tm (q) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 112.362 -149 Tm (q + 6) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 168 -96 Tm (q + 10) Tj T* ET
+Q
+Q
+q
+.678431 .74902 .729412 RG
+.7 w
+0 J
+0 j
+[] 0 d
+n 14 166 m 240 166 l S
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 18 -187 Tm (q = 3) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11.5 Tf 13.8 TL ET
+BT /F1 11.5 Tf 13.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 81.21775 -187 Tm (CA 3) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11.5 Tf 13.8 TL ET
+BT /F1 11.5 Tf 13.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 145.534 -187 Tm (AB 9) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11.5 Tf 13.8 TL ET
+BT /F1 11.5 Tf 13.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 204.0207 -187 Tm (BC 13) Tj T* ET
+Q
+Q
+q
+.894118 .937255 .917647 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 262 0 254 200 re f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 308.66 -19 Tm (Name the momentum on AB) Tj T* ET
+Q
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 389 65 m 327 128 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 354.9 99.65 m 349.32 105.32 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 349.32 105.32 m 351.935 98.072 l 356.525 102.589 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 327 128 m 451 128 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 395.2 128 m 406.36 128 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 406.36 128 m 399.36 131.22 l 399.36 124.78 l h
+f
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 451 128 m 389 65 l S
+Q
+q
+.129412 .392157 .341176 RG
+1.8 w
+0 J
+0 j
+[] 0 d
+n 416.9 93.35 m 411.32 87.68 l S
+Q
+q
+.129412 .392157 .341176 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 411.32 87.68 m 418.525 90.411 l 413.935 94.928 l h
+f
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 289 158 m 327 128 l S
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 309.9 141.5 m 313.32 138.8 l S
+Q
+q
+.670588 .27451 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 313.32 138.8 m 310.321 144.684 l 306.9 140.352 l h
+f
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 489 158 m 451 128 l S
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 468.1 141.5 m 464.68 138.8 l S
+Q
+q
+.670588 .27451 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 464.68 138.8 m 471.1 140.352 l 467.679 144.684 l h
+f
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 389 65 m 389 30 l S
+Q
+q
+.670588 .27451 .152941 RG
+1.4 w
+0 J
+0 j
+[] 0 d
+n 389 45.75 m 389 42.6 l S
+Q
+q
+.670588 .27451 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 389 42.6 m 391.76 48.6 l 386.24 48.6 l h
+f
+Q
+q
+.098039 .184314 .168627 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+330.5 128 m
+330.5 129.933 328.933 131.5 327 131.5 c
+325.067 131.5 323.5 129.933 323.5 128 c
+323.5 126.067 325.067 124.5 327 124.5 c
+328.933 124.5 330.5 126.067 330.5 128 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 11 Tf 13.2 TL ET
+BT /F2 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 311.029 -126 Tm (A) Tj T* ET
+Q
+Q
+q
+.098039 .184314 .168627 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+454.5 128 m
+454.5 129.933 452.933 131.5 451 131.5 c
+449.067 131.5 447.5 129.933 447.5 128 c
+447.5 126.067 449.067 124.5 451 124.5 c
+452.933 124.5 454.5 126.067 454.5 128 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 11 Tf 13.2 TL ET
+BT /F2 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 459.029 -126 Tm (B) Tj T* ET
+Q
+Q
+q
+.098039 .184314 .168627 rg
+1.6 w
+0 J
+0 j
+[] 0 d
+n
+392.5 65 m
+392.5 66.933 390.933 68.5 389 68.5 c
+387.067 68.5 385.5 66.933 385.5 65 c
+385.5 63.067 387.067 61.5 389 61.5 c
+390.933 61.5 392.5 63.067 392.5 65 c
+f*
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 11 Tf 13.2 TL ET
+BT /F2 11 Tf 13.2 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 372.029 -63 Tm (C) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.670588 .27451 .152941 rg
+BT 1 0 0 1 269.268 -151 Tm (6 in) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.670588 .27451 .152941 rg
+BT 1 0 0 1 491 -151 Tm (4 in) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11 Tf 13.2 TL ET
+BT /F1 11 Tf 13.2 TL ET
+.670588 .27451 .152941 rg
+BT 1 0 0 1 398 -38 Tm (10 out) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 322.078 -96 Tm (r ) Tj /F6 13 Tf 15.6 TL (-) Tj /F1 13 Tf 15.6 TL ( 6) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 386.8355 -149 Tm (r) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 13 Tf 15.6 TL ET
+BT /F1 13 Tf 15.6 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 430 -96 Tm (r + 4) Tj T* ET
+Q
+Q
+q
+.678431 .74902 .729412 RG
+.7 w
+0 J
+0 j
+[] 0 d
+n 276 166 m 502 166 l S
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F2 12 Tf 14.4 TL ET
+BT /F2 12 Tf 14.4 TL ET
+.129412 .392157 .341176 rg
+BT 1 0 0 1 280 -187 Tm (r = 9) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11.5 Tf 13.8 TL ET
+BT /F1 11.5 Tf 13.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 343.2178 -187 Tm (CA 3) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11.5 Tf 13.8 TL ET
+BT /F1 11.5 Tf 13.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 407.534 -187 Tm (AB 9) Tj T* ET
+Q
+Q
+q
+1 0 0 -1 0 0 cm
+q
+BT /F1 11.5 Tf 13.8 TL ET
+BT /F1 11.5 Tf 13.8 TL ET
+.098039 .184314 .168627 rg
+BT 1 0 0 1 466.0208 -187 Tm (BC 13) Tj T* ET
+Q
+Q
+Q
+Q
+Q
+Q
+BT /F4 10 Tf 12 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 282.32 55.6 Tm (Ellis and Zanderighi, Scalar one-loop integrals for QCD, \2472.1, Fig. 1.) Tj T* ET
+.678431 .74902 .729412 RG
+.65 w
+n 48 40 m 564 40 l S
+BT /F4 10 Tf 12 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 48 21 Tm (Widdershins) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.294118 .376471 .352941 rg
+BT 1 0 0 1 552.88 21 Tm (8a) Tj T* ET
+ 
+endstream
+endobj
+37 0 obj
 <<
 /Length 10688
 >>
@@ -10771,7 +11763,7 @@ BT 1 0 0 1 558.44 21 Tm (9) Tj T* ET
 endstream
 endobj
 xref
-0 35
+0 38
 0000000000 65535 f 
 0000000061 00000 n 
 0000000143 00000 n 
@@ -10792,31 +11784,34 @@ xref
 0000002596 00000 n 
 0000002792 00000 n 
 0000002988 00000 n 
-0000003207 00000 n 
-0000003422 00000 n 
-0000003492 00000 n 
-0000003801 00000 n 
-0000003934 00000 n 
-0000014746 00000 n 
-0000024954 00000 n 
-0000032282 00000 n 
-0000045387 00000 n 
-0000057002 00000 n 
-0000071185 00000 n 
-0000108800 00000 n 
-0000170921 00000 n 
-0000186063 00000 n 
-0000205125 00000 n 
+0000003164 00000 n 
+0000003379 00000 n 
+0000003598 00000 n 
+0000003813 00000 n 
+0000003883 00000 n 
+0000004192 00000 n 
+0000004332 00000 n 
+0000015144 00000 n 
+0000025352 00000 n 
+0000032680 00000 n 
+0000045785 00000 n 
+0000057400 00000 n 
+0000071583 00000 n 
+0000109198 00000 n 
+0000171319 00000 n 
+0000186461 00000 n 
+0000205523 00000 n 
+0000220133 00000 n 
 trailer
 <<
 /ID 
 [<66fa2440dbc6fc1bd3353558ae301c29><66fa2440dbc6fc1bd3353558ae301c29>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 22 0 R
-/Root 21 0 R
-/Size 35
+/Info 24 0 R
+/Root 23 0 R
+/Size 38
 >>
 startxref
-215866
+230874
 %%EOF

@@ -50,6 +50,10 @@ For the figure review, Adam Hyland's *Note on the Frequency of Leading Digits* (
 
 R. Telgársky's *Topological games: on the 50th anniversary of the Banach–Mazur game* (1987), p. 251, describes Blackwell's designated stopping prefixes. We used that question to distinguish the unique delivered tick of each lap from its subsequent acknowledgement, including the zero-balance case. The exact prefix table is from the local executor. [Pausing the lap](notes/closed-diagrams.md#pausing-the-covered-lap-at-a-delivery)
 
+## The scalar triangle
+
+R. Keith Ellis and Giulia Zanderighi give the scalar one-loop triangle integral and draw its three external legs in *Scalar one-loop integrals for QCD*, §2.1, equation (2.1) and Figure 1. The two drawings on sheet 8a use external momentum components $6,4,-10$. Choosing the free momentum on a different internal line gives the translation shown there. [Definition and diagrams, pp. 3–4](https://arxiv.org/pdf/0712.1851#page=4) · [Worked change of variables](papers/back-where/theorem-to-paper.md#the-two-momentum-labels-on-sheet-8a)
+
 ## The coin exercise
 
 The University of Cologne's *Quantum Field Theory III*, exercise sheet 10 (21 July 2016), problem 11, defines a loop product of edge signs. Parts (d) and (e) ask about configurations with equal products on every elementary square and a distinction detectable around the torus. The covered coin realizes one pair of such configurations on the paper's twelve-by-twelve grid. [Exercise sheet, pp. 1–2](https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1) · [Local construction](notes/closed-diagrams.md#a-coin-on-the-two-circles)

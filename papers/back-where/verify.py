@@ -17,7 +17,7 @@ from experiments.request_wheel import Executor, HomeCompletion, home_request
 
 
 def printed_rows(page, heading, n):
-    lines = [" ".join(line.split()) for line in page.splitlines()]
+    lines = [" ".join(line.split()) for line in page.splitlines() if line.strip()]
     start = lines.index(heading) + 1
     return lines[start : start + n]
 
@@ -122,12 +122,44 @@ def check_coin_page(page):
     )
 
 
+def check_ways_back(page, decoded):
+    # The printed tree puts its single first-card node on the middle branch.
+    def report(label):
+        return f"Leg {label[0]}, {'home' if label[1] == 'H' else 'away'}"
+
+    survivors = sorted((int(mark), two) for (one, two), mark in decoded.items() if one == "2A")
+    assert [mark for mark, _ in survivors] == [3, 4, 5]
+    branches = [f"{report(two)} {mark}" for mark, two in survivors]
+    branches[1] = f"{report('2A')} {branches[1]}"
+    assert printed_rows(page, "First card / 6, 4, 2 Second card / 8, 2, 2 Alice’s mark", 3) == branches
+
+    # Read across the two panels at each height. Internal lines are ordered CA, AB, BC.
+    panels = page.split("Name the momentum on CA", 1)[1]
+    lines = {"".join(line.split()) for line in panels.splitlines()}
+    offsets = (0, 6, 6 + 4)
+
+    def labels(name, origin):
+        return [
+            name if d == origin else f"{name}{'+' if d > origin else '−'}{abs(d - origin)}"
+            for d in offsets
+        ]
+
+    q = labels("q", offsets[0])
+    r = labels("r", offsets[1])
+    assert "10out10out" in lines
+    assert q[0] + q[2] + r[0] + r[2] in lines
+    assert f"6in{q[1]}4in6in{r[1]}4in" in lines
+    trial = 3
+    values = "".join(f"{edge}{trial + d}" for edge, d in zip(("CA", "AB", "BC"), offsets))
+    assert f"q={trial}{values}r={trial + offsets[1]}{values}" in lines
+
+
 def verify(path):
     pages = subprocess.check_output(["pdftotext", "-layout", str(path), "-"], text=True).split("\f")
-    if len(pages) != 12 or pages[-1].strip():
-        raise ValueError("expected eleven printed pages")
+    if len(pages) != 13 or pages[-1].strip():
+        raise ValueError("expected twelve printed pages")
     check_pause_diagrams(pages[6], pages[7])
-    check_coin_page(pages[10])
+    check_coin_page(pages[11])
     if not re.search(r"phase 5/6\s+phase 0\s+phase 1/12", pages[1]):
         raise ValueError("wheel phase labels differ")
     if not re.search(r"credit owed 1/4\s+credit owed 1/12\s+credit owed 0", pages[1]):
@@ -163,9 +195,11 @@ def verify(path):
     assert printed_rows(pages[9], "First / second " + " ".join(labels), 6) == [
         " ".join([r] + [decoded.get((r, t), "·") for t in labels]) for r in labels
     ]
+    check_ways_back(pages[10], decoded)
     print(
-        "Eleven printed pages checked, including the two wheel balances, twelve trace rows, "
-        "the delivered-prefix diagrams, six departures, all 36 decoder cells and the coin square."
+        "Twelve printed pages checked, including the two wheel balances, twelve trace rows, "
+        "the delivered-prefix diagrams, six departures, all 36 decoder cells, the report branches, "
+        "both momentum labellings and the coin square."
     )
 
 

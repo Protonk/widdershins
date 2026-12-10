@@ -51,6 +51,9 @@ class Paper:
         self.text(MARGIN, 34, "WIDDERSHINS" if cover else "BACK WHERE?", "Helvetica-Bold", 9, GREEN)
         self.text(WIDTH - MARGIN, 34, section, "Helvetica", 10, GRAY, "right")
         self.line(MARGIN, 43, WIDTH - MARGIN, 43)
+        if title is None:
+            self.y = 66
+            return
         self.text(MARGIN, 92 if cover else 96, title, "Times-Roman", 50 if cover else 34, INK)
         self.y = 103 if cover else 112
 
@@ -598,6 +601,43 @@ def game(p):
     p.end()
 
 
+def ways_back(p):
+    p.begin(None, "What counts as the same?", folio="8a")
+    p.para(
+        "Inverse problems are hard and the constellations of ways back through them is sometimes "
+        "impossibly large. We built a dial small enough to lay every journey on the table. Did the "
+        "hand come back on page 6b? You spent twelve, a whole turn. That answers for all three "
+        "surviving journeys at once. The arithmetic works even for starts between marks. Did Alice "
+        "start at four? Only one of the three says yes. To anyone listening to the first card, "
+        "those journeys are equivalent. To hear which mark Alice chose, start the second card at eight.",
+        space=13,
+    )
+    p.figure("three-starts", space=20)
+    p.para(
+        "A physicist can build the same pattern by balancing momentum at the corners of a Feynman "
+        "diagram. Follow one component around the triangle below. Six units enter at A, four at B "
+        "and ten leave at C. On our dial, ten back lands where two forward would. Choose the "
+        "momentum on CA and the balance fixes the other two lines, just as one spoke reading fixed "
+        "a whole row. Each internal line gets a weight from its momentum. Multiply the three weights "
+        "for each choice and add up the products to get the diagram’s share of a prediction. The "
+        "free momentum varies continuously, so this sum is an integral. Try 3 on CA in the left "
+        "drawing and 9 on AB in the right. You have filled in the very same triangle twice. Every "
+        "<i>q</i> pairs with exactly one <i>r</i> = <i>q</i> + 6, with the same weight on each "
+        "line. Sliding the labels by six preserves their spacing, so both drawings give the same integral.",
+        space=13,
+    )
+    p.figure("loop-momentum", space=5)
+    source = "Ellis and Zanderighi, Scalar one-loop integrals for QCD, §2.1, Fig. 1."
+    p.text(WIDTH - MARGIN, p.y + 9, source, "Times-Italic", 10, GRAY, "right")
+    source_width = p.c.stringWidth(source, "Times-Italic", 10)
+    p.c.linkURL(
+        "https://arxiv.org/pdf/0712.1851#page=4",
+        (WIDTH - MARGIN - source_width, HEIGHT - p.y - 12, WIDTH - MARGIN, HEIGHT - p.y),
+    )
+    p.y += 12
+    p.end()
+
+
 def coin(p):
     p.begin("What flipped the coin?", "Optional game", folio=9)
     p.para(
@@ -701,6 +741,7 @@ def main():
         around_the_seam,
         discovery,
         game,
+        ways_back,
         coin,
     ):
         write(p)
