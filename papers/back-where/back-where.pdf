@@ -9169,7 +9169,7 @@ endstream
 endobj
 31 0 obj
 <<
-/Length 18666
+/Length 19013
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -9186,13 +9186,13 @@ BT /F3 34 Tf 40.8 TL ET
 .098039 .184314 .168627 rg
 BT 1 0 0 1 48 696 Tm (Read a covered dial) Tj T* ET
 q
-1 0 0 1 48 628.4 cm
+1 0 0 1 48 645.6 cm
 q
-BT 1 0 0 1 0 38.2 Tm 17.2 TL /F5 13.4 Tf .098039 .184314 .168627 rg (Alice) Tj /F3 13.4 Tf (, secretly pick a mark from 0 through 11. Put a pencil tip on that mark on the little dial) Tj T* (behind a screen, or use a clock face with twelve as zero. ) Tj /F5 13.4 Tf (Dido) Tj /F3 13.4 Tf (, keep the decoder covered. Take) Tj T* (the two cards below.) Tj T* ET
+BT 1 0 0 1 0 21 Tm 17.2 TL /F5 13.4 Tf .098039 .184314 .168627 rg (Alice) Tj /F3 13.4 Tf (, set a pencil tip on one of the twelve marks behind a screen. You may use a clock with) Tj T* (twelve as zero. ) Tj /F5 13.4 Tf (Dido) Tj /F3 13.4 Tf (, cover the decoder and take both cards.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 48 419.4 cm
+1 0 0 1 48 438.6 cm
 q
 1 0 0 1 0 0 cm
 0 0 0 RG
@@ -9970,190 +9970,189 @@ Q
 Q
 Q
 q
-1 0 0 1 48 362.3 cm
+1 0 0 1 48 383.5 cm
 q
 BT 1 0 0 1 0 37.1 Tm 16.7 TL /F5 13 Tf .098039 .184314 .168627 rg (Play one edge at a time.) Tj /F3 13 Tf ( Dido reads its number. Alice advances that many marks clockwise. Say) Tj T* /F5 13 Tf (tick) Tj /F3 13 Tf ( each time you move from 11 to 0. At the end of every edge say ) Tj /F5 13 Tf (done, home) Tj /F3 13 Tf ( if you are at zero,) Tj T* (or ) Tj /F5 13 Tf (done, away) Tj /F3 13 Tf ( otherwise. Dido waits for done before reading the next edge.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 48 289.5 cm
+1 0 0 1 48 310.7 cm
 q
 BT 1 0 0 1 0 53.8 Tm 16.7 TL /F3 13 Tf .098039 .184314 .168627 rg (Finish all three edges of the first card. Write the leg number of its only tick and the home or away) Tj T* (answer ) Tj /F4 13 Tf (on that leg) Tj /F3 13 Tf (. Leave Alice's dial in place. If that tick was on leg two, start card two at the) Tj T* (square marked EIGHT. Otherwise start at the dot marked TWO. Number the legs afresh from the) Tj T* (chosen corner. Finish the second lap and write its pair.) Tj T* ET
 Q
 Q
 .670588 .27451 .152941 RG
 1.1 w
-n 48 280.5 m 564 280.5 l S
+n 48 301.7 m 564 301.7 l S
 BT /F2 12 Tf 14.4 TL ET
 .129412 .392157 .341176 rg
-BT 1 0 0 1 48 263.5 Tm (Uncover the decoder after the second lap) Tj T* ET
+BT 1 0 0 1 48 288.7 Tm (Uncover the decoder after the second lap) Tj T* ET
 q
-1 0 0 1 48 225.5 cm
+1 0 0 1 48 265.7 cm
 q
 .294118 .376471 .352941 rg
-BT 1 0 0 1 0 18.5 Tm /F1 11.5 Tf 15 TL (H means the ticked leg ended home. A means it ended away. Find the first report down the left and) Tj T* (the second across the top. Their intersection names Alice's starting mark.) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F1 11.5 Tf 15 TL (H = home, A = away on the ticked leg. Read the mark where lap one \(left\) meets lap two \(top\).) Tj T* ET
 Q
 Q
 .129412 .392157 .341176 rg
-n 48 203.5 516 17 re f*
+n 48 243.7 516 17 re f*
 BT /F2 10 Tf 12 TL ET
 1 1 1 rg
-BT 1 0 0 1 63.49 208.77 Tm (First / second) Tj T* ET
+BT 1 0 0 1 63.49 248.97 Tm (First / second) Tj T* ET
 BT /F2 10 Tf 12 TL ET
 1 1 1 rg
-BT 1 0 0 1 172.61 208.77 Tm (1H) Tj T* ET
+BT 1 0 0 1 172.61 248.97 Tm (1H) Tj T* ET
 BT /F2 10 Tf 12 TL ET
 1 1 1 rg
-BT 1 0 0 1 242.61 208.77 Tm (1A) Tj T* ET
+BT 1 0 0 1 242.61 248.97 Tm (1A) Tj T* ET
 BT /F2 10 Tf 12 TL ET
 1 1 1 rg
-BT 1 0 0 1 312.61 208.77 Tm (2H) Tj T* ET
+BT 1 0 0 1 312.61 248.97 Tm (2H) Tj T* ET
 BT /F2 10 Tf 12 TL ET
 1 1 1 rg
-BT 1 0 0 1 382.61 208.77 Tm (2A) Tj T* ET
+BT 1 0 0 1 382.61 248.97 Tm (2A) Tj T* ET
 BT /F2 10 Tf 12 TL ET
 1 1 1 rg
-BT 1 0 0 1 452.61 208.77 Tm (3H) Tj T* ET
+BT 1 0 0 1 452.61 248.97 Tm (3H) Tj T* ET
 BT /F2 10 Tf 12 TL ET
 1 1 1 rg
-BT 1 0 0 1 522.61 208.77 Tm (3A) Tj T* ET
+BT 1 0 0 1 522.61 248.97 Tm (3A) Tj T* ET
 .945098 .960784 .94902 rg
-n 48 186.5 516 17 re f*
+n 48 226.7 516 17 re f*
 BT /F2 10.5 Tf 12.6 TL ET
 .129412 .392157 .341176 rg
-BT 1 0 0 1 89.2905 191.6 Tm (1H) Tj T* ET
+BT 1 0 0 1 89.2905 231.8 Tm (1H) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 177.5405 191.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 177.5405 231.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 247.5405 191.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 247.5405 231.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 317.5405 191.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 317.5405 231.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 387.5405 191.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 387.5405 231.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 457.5405 191.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 457.5405 231.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 526.081 191.6 Tm (6) Tj T* ET
+BT 1 0 0 1 526.081 231.8 Tm (6) Tj T* ET
 BT /F2 10.5 Tf 12.6 TL ET
 .129412 .392157 .341176 rg
-BT 1 0 0 1 89.2905 174.6 Tm (1A) Tj T* ET
+BT 1 0 0 1 89.2905 214.8 Tm (1A) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 173.162 174.6 Tm (10) Tj T* ET
+BT 1 0 0 1 173.162 214.8 Tm (10) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 243.162 174.6 Tm (11) Tj T* ET
+BT 1 0 0 1 243.162 214.8 Tm (11) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 316.081 174.6 Tm (8) Tj T* ET
+BT 1 0 0 1 316.081 214.8 Tm (8) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 386.081 174.6 Tm (9) Tj T* ET
+BT 1 0 0 1 386.081 214.8 Tm (9) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 457.5405 174.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 457.5405 214.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 526.081 174.6 Tm (7) Tj T* ET
+BT 1 0 0 1 526.081 214.8 Tm (7) Tj T* ET
 .945098 .960784 .94902 rg
-n 48 152.5 516 17 re f*
+n 48 192.7 516 17 re f*
 BT /F2 10.5 Tf 12.6 TL ET
 .129412 .392157 .341176 rg
-BT 1 0 0 1 89.2905 157.6 Tm (2H) Tj T* ET
+BT 1 0 0 1 89.2905 197.8 Tm (2H) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 177.5405 157.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 177.5405 197.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 247.5405 157.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 247.5405 197.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 316.081 157.6 Tm (2) Tj T* ET
+BT 1 0 0 1 316.081 197.8 Tm (2) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 387.5405 157.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 387.5405 197.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 457.5405 157.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 457.5405 197.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 527.5405 157.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 527.5405 197.8 Tm (\267) Tj T* ET
 BT /F2 10.5 Tf 12.6 TL ET
 .129412 .392157 .341176 rg
-BT 1 0 0 1 89.2905 140.6 Tm (2A) Tj T* ET
+BT 1 0 0 1 89.2905 180.8 Tm (2A) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 176.081 140.6 Tm (4) Tj T* ET
+BT 1 0 0 1 176.081 180.8 Tm (4) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 246.081 140.6 Tm (5) Tj T* ET
+BT 1 0 0 1 246.081 180.8 Tm (5) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 317.5405 140.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 317.5405 180.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 386.081 140.6 Tm (3) Tj T* ET
+BT 1 0 0 1 386.081 180.8 Tm (3) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 457.5405 140.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 457.5405 180.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 527.5405 140.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 527.5405 180.8 Tm (\267) Tj T* ET
 .945098 .960784 .94902 rg
-n 48 118.5 516 17 re f*
+n 48 158.7 516 17 re f*
 BT /F2 10.5 Tf 12.6 TL ET
 .129412 .392157 .341176 rg
-BT 1 0 0 1 89.2905 123.6 Tm (3H) Tj T* ET
+BT 1 0 0 1 89.2905 163.8 Tm (3H) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 177.5405 123.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 177.5405 163.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 247.5405 123.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 247.5405 163.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 317.5405 123.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 317.5405 163.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 387.5405 123.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 387.5405 163.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 456.081 123.6 Tm (0) Tj T* ET
+BT 1 0 0 1 456.081 163.8 Tm (0) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 527.5405 123.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 527.5405 163.8 Tm (\267) Tj T* ET
 BT /F2 10.5 Tf 12.6 TL ET
 .129412 .392157 .341176 rg
-BT 1 0 0 1 89.2905 106.6 Tm (3A) Tj T* ET
+BT 1 0 0 1 89.2905 146.8 Tm (3A) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 177.5405 106.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 177.5405 146.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 247.5405 106.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 247.5405 146.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 317.5405 106.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 317.5405 146.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 387.5405 106.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 387.5405 146.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 457.5405 106.6 Tm (\267) Tj T* ET
+BT 1 0 0 1 457.5405 146.8 Tm (\267) Tj T* ET
 BT /F1 10.5 Tf 12.6 TL ET
 .098039 .184314 .168627 rg
-BT 1 0 0 1 526.081 106.6 Tm (1) Tj T* ET
+BT 1 0 0 1 526.081 146.8 Tm (1) Tj T* ET
 q
-1 0 0 1 48 74.5 cm
+1 0 0 1 48 53.7 cm
 q
-.129412 .392157 .341176 rg
-BT 1 0 0 1 0 3 Tm /F3 16 Tf 19 TL (Dido names the mark. Alice lifts the cover.) Tj T* ET
+BT 1 0 0 1 0 66.8 Tm 16 TL /F3 13.2 Tf .098039 .184314 .168627 rg (When you crossed off a row, you gave that journey a zero. Give a one to each journey that fits) Tj T* (every reply and add them up. In the round on page 6b the sum was three. The first lap returned) Tj T* (every hand to its own mark, so you could choose a second question for the very same setting.) Tj T* (Now the sum is one, and you can point to the journey it counts. Working back from Alice\222s) Tj T* (replies to her starting mark is an ) Tj /F4 13.2 Tf (inverse problem) Tj /F3 13.2 Tf (. You name the mark. Alice lifts the cover.) Tj T* ET
 Q
 Q
 .678431 .74902 .729412 RG
@@ -10213,5 +10212,5 @@ trailer
 /Size 32
 >>
 startxref
-204338
+204685
 %%EOF

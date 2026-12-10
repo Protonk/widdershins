@@ -542,14 +542,13 @@ def discovery(p):
 def game(p):
     p.begin("Read a covered dial", "Play this page with a friend", folio=8)
     p.para(
-        "<b>Alice</b>, secretly pick a mark from 0 through 11. Put a pencil tip on that mark on the "
-        "little dial behind a screen, or use a clock face with twelve as zero. "
-        "<b>Dido</b>, keep the decoder covered. Take the two cards below.",
+        "<b>Alice</b>, set a pencil tip on one of the twelve marks behind a screen. You may use a "
+        "clock with twelve as zero. <b>Dido</b>, cover the decoder and take both cards.",
         size=13.4,
         leading=17.2,
-        space=7,
+        space=5,
     )
-    p.figure("cards", space=7)
+    p.figure("cards", space=5)
     p.para(
         "<b>Play one edge at a time.</b> Dido reads its number. Alice advances that many marks clockwise. "
         "Say <b>tick</b> each time you move from 11 to 0. At the end of every edge say <b>done, home</b> "
@@ -568,11 +567,9 @@ def game(p):
         space=9,
     )
     p.line(MARGIN, p.y, WIDTH - MARGIN, p.y, RUST, 1.1)
-    p.y += 4
     p.heading("Uncover the decoder after the second lap")
     p.small(
-        "H means the ticked leg ended home. A means it ended away. Find the first report down the "
-        "left and the second across the top. Their intersection names Alice's starting mark.",
+        "H = home, A = away on the ticked leg. Read the mark where lap one (left) meets lap two (top).",
         5,
     )
     labels = [(i, b) for i in (1, 2, 3) for b in (True, False)]
@@ -587,7 +584,17 @@ def game(p):
         header=10,
         highlight=0,
     )
-    p.para("Dido names the mark. Alice lifts the cover.", size=16, leading=19, ink=GREEN, space=0)
+    p.para(
+        "When you crossed off a row, you gave that journey a zero. Give a one to each journey that "
+        "fits every reply and add them up. In the round on page 6b the sum was three. The first lap "
+        "returned every hand to its own mark, so you could choose a second question for the very same "
+        "setting. Now the sum is one, and you can point to the journey it counts. Working back from "
+        "Alice’s replies to her starting mark is an <i>inverse problem</i>. You name the mark. "
+        "Alice lifts the cover.",
+        size=13.2,
+        leading=16,
+        space=0,
+    )
     p.end()
 
 
