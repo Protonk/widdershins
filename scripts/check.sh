@@ -27,7 +27,7 @@ sh scripts/build_view.sh
         Widdershins.Observation Widdershins.Returns Widdershins.Landfall \
         Widdershins.Wheel Widdershins.Completion Widdershins.Grid Widdershins.Home Widdershins.CarriedMark \
         Clients.Observation Clients.Carry Clients.Wheel Clients.Grid Clients.Home Clients.CarriedMark \
-        Widdershins.CreditSession Widdershins.HarmonicSession Widdershins.ReciprocalBlock Clients.Predetermined \
+        Widdershins.CreditSession Widdershins.HarmonicSession Widdershins.ReciprocalBlock Widdershins.HarmonicCells Clients.Predetermined \
         Arithmetic.CarryClock Arithmetic.CarryCells
 )
 python3 scripts/check_links.py

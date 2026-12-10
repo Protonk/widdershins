@@ -51,6 +51,41 @@ class PredeterminedTests(unittest.TestCase):
                     self.assertEqual(common % 2, 0)
                     self.assertEqual(block, Q(sum(numerators), common))
 
+    def test_ordinary_partitions_through_64(self):
+        for n in range(1, 65):
+            cells = pc.Partition(n)
+            self.assertEqual(len(cells.edges), n+1)
+            seen = set()
+            sums = tuple(pc.harmonic_sums(n))
+            for i, (left, right) in enumerate(zip(cells.edges, cells.edges[1:])):
+                reference = tuple(pc.emulate(n, i))
+                seen.add(reference)
+                for s in (left, (left+right)/2):
+                    self.assertEqual(cells.encode(s), i)
+                    self.assertEqual(tuple(pc.floor_oracle(s, pc.harmonic_credits(n))), reference)
+                    self.assertEqual(list(pc.cumulative_counts(reference)), [(s+h)//1 for h in sums])
+                observer = pc.IdentifyingObserver()
+                for e in reference:
+                    observer.receive(e)
+                self.assertEqual((observer.lower, observer.upper), (left, right))
+                self.assertEqual(observer.acknowledgements, n)
+            self.assertEqual(len(seen), n)
+
+    def test_split_location_and_local_refinement(self):
+        self.assertEqual(tuple(pc.emulate(0, 0)), ())
+        for n in range(1, 33):
+            cells, after = pc.Partition(n), pc.Partition(n+1)
+            cut = after.cuts[-1]
+            i = cells.encode(cut)
+            self.assertLess(cells.edges[i], cut)
+            self.assertLess(cut, cells.edges[i+1])
+            self.assertEqual(after.edges, cells.edges[:i+1] + (cut,) + cells.edges[i+1:])
+            for s in cells.edges[:-1]:
+                watcher = pc.IdentifyingObserver()
+                for event in pc.floor_oracle(s, pc.harmonic_credits(n+1)):
+                    watcher.receive(event)
+                self.assertEqual(watcher.last_refinement == n+1, cells.encode(s) == i)
+
     def test_generator_and_acknowledgements(self):
         for phase in (Q(0), Q(1, 3), Q(11, 12)):
             for port in (request, home_request):

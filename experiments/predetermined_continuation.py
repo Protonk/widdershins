@@ -1,4 +1,5 @@
 """One public credit schedule. Request progress is counted at acknowledgements."""
+from bisect import bisect_right
 from fractions import Fraction as Q
 
 if __package__:
@@ -72,6 +73,71 @@ def mixed_audit(phase):
     return states
 
 
+class Partition:
+    """Initial-phase cells for a public horizon, in increasing order."""
+    def __init__(self, horizon):
+        self.cuts = tuple(initial_cuts(horizon))
+        self.edges = tuple(sorted({Q(0), *self.cuts})) + (Q(1),)
+
+    def encode(self, phase):
+        if not isinstance(phase, (Q, int)) or not 0 <= phase < 1:
+            raise ValueError("expected an exact phase in [0,1)")
+        return bisect_right(self.edges, phase) - 1
+
+    def representative(self, message):
+        if not isinstance(message, int) or not 0 <= message < len(self.edges)-1:
+            raise ValueError("message outside the announced partition")
+        return self.edges[message]
+
+
+def emulate(horizon, message):
+    """The public receiver has only the horizon and the single encoded message."""
+    phase = Partition(horizon).representative(message)
+    machine = Executor(phase)
+    return deliveries(harmonic_credits(horizon), lambda u: request(machine, u))
+
+
+class IdentifyingObserver:
+    """Public ordinary port. Bounds refer to the original phase."""
+    def __init__(self):
+        self.lower, self.upper = Q(0), Q(1)
+        self.acknowledgements = self.ticks = 0
+        self.harmonic_sum = Q(0)
+        self.last_refinement = None
+
+    def receive(self, event):
+        if event == "tick":
+            self.ticks += 1
+            return
+        if event != "complete":
+            raise ValueError("expected an ordinary delivery")
+        self.acknowledgements += 1
+        self.harmonic_sum += Q(1, self.acknowledgements)
+        candidate = self.ticks - self.harmonic_sum
+        bounds = max(self.lower, candidate), min(self.upper, candidate + 1)
+        if bounds[0] >= bounds[1]:
+            raise ValueError("inconsistent delivered tallies")
+        if bounds != (self.lower, self.upper):
+            self.last_refinement = self.acknowledgements
+        self.lower, self.upper = bounds
+
+
+def demonstrate(phase, horizon, audit=False):
+    machine, observer = Executor(phase), IdentifyingObserver()
+    for event in deliveries(harmonic_credits(horizon), lambda u: request(machine, u)):
+        observer.receive(event)
+        if event == "complete":
+            print(f"ack {observer.acknowledgements}: compatible [{observer.lower}, "
+                  f"{observer.upper}), last refinement {observer.last_refinement}")
+            if audit:
+                print(f"  private audit: initial {phase}, current {machine.inspect().phase}")
+
+
 if __name__ == "__main__":
-    for initial in (Q(1, 12), Q(1, 4)):
-        print("private mixed-grid audit", initial, mixed_audit(initial))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--initial", type=Q, default=Q(1, 3), help="private simulator input")
+    parser.add_argument("--horizon", type=int, default=8)
+    parser.add_argument("--audit", action="store_true", help="also display private wheel values")
+    args = parser.parse_args()
+    demonstrate(args.initial, args.horizon, args.audit)
