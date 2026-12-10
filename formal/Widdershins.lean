@@ -8,3 +8,4 @@ import Widdershins.Landfall
 import Widdershins.Closure
 import Widdershins.Spokes
 import Widdershins.ClosedGrid
+import Widdershins.Counting
