@@ -15,7 +15,7 @@ sh scripts/build_view.sh
     fi
     lean --version | python3 -c 'import sys; s=sys.stdin.read(); print(s.strip()); sys.exit("version 4.33.1," not in s)'
     lake exe cache get Mathlib.Analysis.SpecialFunctions.Log.Base Mathlib.Analysis.SpecialFunctions.Pow.Real \
-        Mathlib.Data.Complex.Basic Mathlib.Data.List.Induction Mathlib.Data.Rat.Defs Mathlib.Data.Real.Basic \
+        Mathlib.Data.Complex.Basic Mathlib.Data.List.Induction Mathlib.Data.Fintype.Card Mathlib.Data.Fintype.Prod Mathlib.Data.Rat.Defs Mathlib.Data.Rat.Floor Mathlib.Data.Real.Basic \
         Mathlib.NumberTheory.Real.Irrational Mathlib.Order.Fin.Basic Mathlib.Tactic.FieldSimp \
         Mathlib.Tactic.FinCases Mathlib.Tactic.Linarith Mathlib.Tactic.NormNum Mathlib.Tactic.Positivity \
         Mathlib.Tactic.Ring Mathlib.Topology.Algebra.Group.SubmonoidClosure Mathlib.Topology.Instances.AddCircle.DenseSubgroup
@@ -24,6 +24,8 @@ sh scripts/build_view.sh
     # Each replay gets its own process so large imported environments are released.
     lake env sh -ec 'for module do leanchecker -v "$module"; done' sh \
         Widdershins.Observation Widdershins.Returns Widdershins.Landfall \
-        Clients.Observation Clients.Carry Arithmetic.CarryClock Arithmetic.CarryCells
+        Widdershins.Wheel Widdershins.Completion Widdershins.Grid Widdershins.Home Widdershins.CarriedMark \
+        Clients.Observation Clients.Carry Clients.Wheel Clients.Grid Clients.Home Clients.CarriedMark \
+        Arithmetic.CarryClock Arithmetic.CarryCells
 )
 python3 scripts/check_links.py

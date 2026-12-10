@@ -17,6 +17,8 @@ We study an arithmetic procedure together with its observation, its clock, and i
 
 **What relations does one tick certify, and what work between ticks keeps those relations available for the next certification?** A clock in this investigation earns its tick by departing, reversing and returning. The runner of a simulation can see many private acts between deliveries. A listener can count only what its interface supplies. [Programme and observation model](notes/programme.md) · [Clocks and references](notes/clocks-and-references.md)
 
+At the second harmonic return, the wheel is home and still owes $1/12$ of the fourth request. Its tick reports a completed stroke. Its later acknowledgement reports that the fourth request has finished. Once a request is acknowledged, a receiver on a $1/M$ grid can continue with exactly $M$ possible phase messages. Asking the acknowledgement to certify home requires $2M$. [Completed research account](notes/ready-after-return.md) · [Checked wheel and message bounds](formal/Widdershins/Home.lean)
+
 ## Try a question
 
 | Question | Executable | Argument |
@@ -26,6 +28,9 @@ We study an arithmetic procedure together with its observation, its clock, and i
 | What does one halt signal tell a listener? | [Doubling loop](experiments/affine_halt.py) | [Affine traces and their domains](notes/affine-and-logarithmic.md#the-doubling-loop) |
 | How can one carry tape give deadlines 5 and 17? Who posts before the gate closes? | [Carry and gate replays](experiments/carry_deadlines.py) | [Two deadlines and a race](notes/clocks-and-references.md#one-tape-two-deadlines) |
 | Which logarithmic phase survives a crossing report? | [Harmonic crossings and return wheel](experiments/harmonic_reports.py) | [Averages and crossings](notes/affine-and-logarithmic.md#one-deterministic-sequence) |
+| What has finished at a tick, and what is still owed? | [Transferable wheel](experiments/request_wheel.py) · [Discarded-credit control](experiments/discarded_credit.py) | [Request boundaries](notes/ready-after-return.md#one-accepted-instruction) |
+| Which phase information serves the next grid request? | [Ordinary and exact-home receivers](experiments/phase_summaries.py) | [Reusable phase classification](notes/ready-after-return.md#which-phase-information-can-be-reused) |
+| Does a returned station restore a second carried mark? | [Guard, next image and replacement](experiments/carried_mark.py) | [Geometric control](notes/ready-after-return.md#returning-a-station-and-reusing-a-mark) |
 
 ## Reproduce
 
@@ -38,7 +43,7 @@ python3 experiments/reciprocal_returns.py
 ./scripts/check.sh
 ```
 
-For an existing clone, initialize the source with `git submodule update --init upstream/landfall`. The check verifies the gitlink and dependency revisions, runs exact regressions, builds both Lean targets, replays the local modules and the two named upstream carry modules with `leanchecker`, and checks documentation links. Build products live under `.build/`. The submodule supplies source through local links and stays read-only. [Check command](scripts/check.sh) · [Build layout](scripts/build_view.sh)
+To reproduce the retained research branch, add `--branch ready-after-return` to the clone command. For an existing clone, initialize the source with `git submodule update --init upstream/landfall`. The check verifies the gitlink and dependency revisions, runs exact regressions, builds both Lean targets, replays the local modules and the two named upstream carry modules with `leanchecker`, and checks documentation links. Build products live under `.build/`. The submodule supplies source through local links and stays read-only. [Check command](scripts/check.sh) · [Build layout](scripts/build_view.sh)
 
 [Proof and experiment status](STATUS.md) identifies the kernel results, paper proofs and open constructions. [Source ledger](SOURCES.md) records the revisions, hypotheses and uses. [Contributor instructions](AGENTS.md) give the rules for extending an experiment.
 
