@@ -18,7 +18,7 @@ These are proposed organizations of motion and retained comparisons. Their conte
 
 The central meta-point is a **research obligation**. Which local comparisons construct a reference, what relation certifies it at other stations, and who can reuse it? A proof of existence in a completed diagram does not put a handle in anyone’s register. Depending on the transports, the fixed set could be all positions, a locus, several local answers, or empty. A stage-dependent role is a possible outcome.
 
-The three-point proposal still owes its cyclic variables and their joining law. A product of two circles would require two justified periodic identifications and compatible transport. A twist on return can change how the ends join. Even consistent pairwise comparisons in local charts need an extension argument before one may work in a common plane. The following experiment **assumes** such a plane for its entire duration.
+The three-point proposal still owes its cyclic variables and their joining law. A torus would require two independent periodic identifications and a rule for transport that respects both. A twist on return can change how the ends join. Even consistent pairwise comparisons in local charts need an extension argument before one may work in a common plane. The following experiment **assumes** such a plane for its entire duration.
 
 ## A planar similarity control
 
@@ -78,6 +78,6 @@ The central-reference predicate holds at handoff in both histories. The naming p
 
 ### Optional equipment
 
-A circumcircle constructed from three noncollinear planar vertices passes through all three and supplies a different usable object. Keeping the marks and labels on it preserves the incidences and the original chord distances. An unmarked circle without those positions preserves only its own centre and radius. A mere enclosing circle promises at most containment. A positive sense and a distinguished zero on the rim need explicit retention. Discarding the triangle after drawing the rim can erase exactly the label distinction in the table.
+The perpendicular bisectors of the sides of a noncollinear triangle meet at one centre. Set a compass there and draw the rim through the first vertex. The other two lie at the same radius, so the rim passes through them as well. Keeping the three labelled marks preserves the incidences and chord lengths. Erasing the marks leaves only the centre and radius. A disk may contain all three vertices strictly inside its rim. A positive sense and a distinguished zero on the rim need explicit retention. Discarding the triangle after drawing the rim can erase exactly the label distinction in the table.
 
 For a spatial variant embed the last drawing in the $xy$-plane. A half-turn in space about $GA$ takes the marks to the displayed reflected positions. If labels ride the marks, the observer is held on the positive-$z$ side, and the comparison normal stays $+z$, the same next-label reversal is measured. A material normal carried with the marks would end at $-z$. Comparing with that transported normal gives a different question. The planar control and its spatial embedding leave the general toroidal construction open.
