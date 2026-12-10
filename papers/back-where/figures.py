@@ -70,6 +70,7 @@ class Figure:
             font_weight="bold" if bold else "normal",
         )
         t.text = str(msg)
+        return t
 
     def arrow(self, p, q, color=GREEN, width=1.8, head=6):
         self.line(p, q, color, width)
@@ -416,17 +417,25 @@ MASTERS = {
 
 
 def main():
+    from journey_figures import finger_marks, joined_strips, pause_strips
+
     p = ArgumentParser(description=__doc__)
     p.add_argument("--write", action="store_true", help="write figure masters from the traces")
     args = p.parse_args()
-    for name, make in MASTERS.items():
+    masters = {
+        **MASTERS,
+        "finger-marks": finger_marks,
+        "pause-strips": pause_strips,
+        "joined-strips": joined_strips,
+    }
+    for name, make in masters.items():
         path = HERE / "figures" / (name + ".svg")
         data = make().bytes()
         if args.write:
             path.write_bytes(data)
         elif path.read_bytes() != data:
             raise SystemExit(f"{path.name} differs from its generated traces")
-    print(f"{len(MASTERS)} vector figures verified")
+    print(f"{len(masters)} vector figures verified")
 
 
 if __name__ == "__main__":

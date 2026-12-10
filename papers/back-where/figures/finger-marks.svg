@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="102" viewBox="0 0 516 102" role="img">
+  <title>A dial without a hand and a triangular rim marked in twelfths</title>
+  <circle cx="120" cy="51" r="32" fill="#ffffff" stroke="#adbfba" stroke-width="1.6" />
+  <circle cx="120" cy="19" r="2.4" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <text x="120" y="9.5" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="bold">0</text>
+  <circle cx="136" cy="23.287" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="142.5" y="15.529" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">1</text>
+  <circle cx="147.713" cy="35" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="158.971" y="32" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">2</text>
+  <circle cx="152" cy="51" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="165" y="54.5" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">3</text>
+  <circle cx="147.713" cy="67" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="158.971" y="77" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">4</text>
+  <circle cx="136" cy="78.713" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="142.5" y="93.471" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">5</text>
+  <circle cx="120" cy="83" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="120" y="99.5" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">6</text>
+  <circle cx="104" cy="78.713" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="97.5" y="93.471" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">7</text>
+  <circle cx="92.287" cy="67" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="81.029" y="77" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">8</text>
+  <circle cx="88" cy="51" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="75" y="54.5" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">9</text>
+  <circle cx="92.287" cy="35" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="81.029" y="32" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">10</text>
+  <circle cx="104" cy="23.287" r="2.4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="97.5" y="15.529" font-family="Helvetica" font-size="10" fill="#192f2b" text-anchor="middle" font-weight="normal">11</text>
+  <line x1="307" y1="77" x2="464" y2="77" stroke="#216457" stroke-width="1.2" />
+  <circle cx="333.167" cy="77" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <circle cx="359.333" cy="77" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <circle cx="385.5" cy="77" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <circle cx="411.667" cy="77" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <circle cx="437.833" cy="77" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <line x1="322.7" y1="77" x2="330.55" y2="77" stroke="#216457" stroke-width="1.3" />
+  <polygon points="330.55,77 326.05,79.07 326.05,74.93" fill="#216457" stroke="none" stroke-width="1" />
+  <circle cx="307" cy="77" r="4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <line x1="464" y1="77" x2="367" y2="17" stroke="#216457" stroke-width="1.2" />
+  <circle cx="439.75" cy="62" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <circle cx="415.5" cy="47" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <circle cx="391.25" cy="32" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <line x1="454.3" y1="71" x2="449.45" y2="68" stroke="#216457" stroke-width="1.3" />
+  <polygon points="449.45,68 454.366,68.607 452.188,72.128" fill="#216457" stroke="none" stroke-width="1" />
+  <circle cx="464" cy="77" r="4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <line x1="367" y1="17" x2="307" y2="77" stroke="#216457" stroke-width="1.2" />
+  <circle cx="337" cy="47" r="2.5" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <line x1="361" y1="23" x2="358" y2="26" stroke="#216457" stroke-width="1.3" />
+  <polygon points="358,26 359.718,21.354 362.646,24.282" fill="#216457" stroke="none" stroke-width="1" />
+  <circle cx="367" cy="17" r="4" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="307" y="96" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">0 / 12</text>
+  <text x="464" y="96" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">6</text>
+  <text x="367" y="10" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="bold">10</text>
+  <line x1="379" y1="57" x2="313.48" y2="75.2" stroke="#4b605a" stroke-width="0.95" />
+  <polygon points="313.48,75.2 317.682,71.646 318.913,76.078" fill="#4b605a" stroke="none" stroke-width="1" />
+  <circle cx="379" cy="57" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
+  <text x="385" y="59" font-family="Helvetica" font-size="10.5" fill="#4b605a" text-anchor="start" font-weight="normal">h</text>
+</svg>

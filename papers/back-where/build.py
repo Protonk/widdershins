@@ -45,8 +45,9 @@ class Paper:
         self.c.setFillColor(colors.HexColor(fill))
         self.c.rect(x, HEIGHT - top - h, w, h, fill=1, stroke=0)
 
-    def begin(self, title, section, *, cover=False):
+    def begin(self, title, section, *, cover=False, folio=None):
         self.number += 1
+        self.folio = folio if folio is not None else self.number
         self.text(MARGIN, 34, "WIDDERSHINS" if cover else "BACK WHERE?", "Helvetica-Bold", 9, GREEN)
         self.text(WIDTH - MARGIN, 34, section, "Helvetica", 10, GRAY, "right")
         self.line(MARGIN, 43, WIDTH - MARGIN, 43)
@@ -118,7 +119,7 @@ class Paper:
             raise ValueError(f"page {self.number} runs to {self.y:.1f} pt, beyond its text area")
         self.line(MARGIN, 752, WIDTH - MARGIN, 752)
         self.text(MARGIN, 771, "Widdershins", "Times-Italic", 10, GRAY)
-        self.text(WIDTH - MARGIN, 771, str(self.number), "Helvetica", 10, GRAY, "right")
+        self.text(WIDTH - MARGIN, 771, str(self.folio), "Helvetica", 10, GRAY, "right")
         self.c.showPage()
 
 
@@ -348,8 +349,114 @@ def twelve(p):
     p.end()
 
 
+def at_the_sound(p):
+    p.begin("At the sound", "The covered lap", folio="6a")
+    p.para(
+        "Dido asks for six on Alice's covered dial. No tick. Alice says <i>Away.</i> Dido asks for four.",
+        space=3,
+    )
+    p.para("<i>Tick.</i>", size=24, leading=28, space=7, ink=RUST)
+    p.para(
+        "Put your finger where the hand is on the dial.<br/>"
+        "Now put your other finger where Dido has got to on the triangle.",
+        size=16,
+        leading=20,
+        space=7,
+    )
+    p.figure("finger-marks", space=9)
+    p.para(
+        "Alice's hand is still. Your first finger goes straight to zero. Try the other finger one, "
+        "two, three or four marks along the edge from six to ten. Each could be where the tick "
+        "caught her. Only Alice knows how much of the four she still owes. Even if she owes zero, "
+        "Dido is waiting for the acknowledgement.",
+        space=7,
+    )
+    p.para(
+        "Let Alice finish the four. <i>Away.</i> Place both fingers again. The triangle finger goes "
+        "straight to ten. The dial finger could be on one, two or three.",
+        space=7,
+    )
+    p.para(
+        "Unfold the rim. The distance spent is <i>p</i>, which Dido knows at each acknowledgement. "
+        "Draw a whole strip for each possible centre reading <i>h</i>. Read the spoke arrow from "
+        "centre to rim. Its end minus its start gives the hand, <i>a = p - h</i> modulo twelve. "
+        "At departure <i>p</i> is zero, so the hand reads <i>-h</i>.",
+        space=5,
+    )
+    p.figure("pause-strips", space=5)
+    p.small(
+        "Follow the solid dots as Alice speaks. Cross off the rows she rules out. Open rings mark "
+        "home, where p equals h around the dial. Row 12 starts at zero and earns its tick on returning.",
+        space=0,
+    )
+    p.end()
+
+
+def around_the_seam(p):
+    p.begin("Follow one row", "The same corner", folio="6b")
+    p.para(
+        "After the six, rows seven through twelve fit. At the tick, your finger lay on the home "
+        "diagonal at seven, eight, nine or ten. Row ten spent its last unit reaching zero. Only "
+        "<i>Away</i> crossed it off. Give rows seven, eight and nine each a finger's turn.",
+        space=7,
+    )
+    p.para(
+        "Trace one row to the right edge. Spending twelve brings you around the rim to the left "
+        "edge on the same row. Now hold a corner fixed. Move up one row. The hand reads one place "
+        "back. Cross the top edge at zero and continue from the bottom. Twelve changes bring you "
+        "back to your first row.",
+        space=6,
+    )
+    p.figure("joined-strips", space=6)
+    p.small(
+        "Find the corner loops 0 / 12, 6 and 10. Trace each numbered green row through all three. "
+        "The rust home rings cross the rows. Dashes continue on the far side.",
+        space=8,
+    )
+    p.para(
+        "Dido travels around one circle of this torus. The other runs through the journeys she "
+        "might be making, for all she knows.",
+        size=17,
+        leading=20.5,
+        space=8,
+        ink=GREEN,
+    )
+    p.para(
+        "The dial gives twelve marked rows. Fill the surface by letting both readings vary through "
+        "whole circles. In turns, (<i>p</i>, <i>h</i>) ∈ (<b>R</b>/<b>Z</b>)<super>2</super>, "
+        "<i>a = p - h</i> modulo one. Moving up tries another setting Alice might have chosen at the "
+        "outset. Alice keeps one <i>h</i> throughout the lap.",
+        space=7,
+    )
+    p.para(
+        "Alice spends the final two. Take each surviving row across the join. At the seam the hand "
+        "could read five, four or three. Each hand is exactly where it began.",
+        space=6,
+    )
+    p.para(
+        "When Dido first stood at this corner, how many rows could she have been on? How many now?",
+        size=15.5,
+        leading=18,
+        space=6,
+    )
+    baseline = p.y + 12
+    p.text(MARGIN, baseline, "Twelve going out.", "Helvetica-Bold", 12, GREEN)
+    p.text(WIDTH - MARGIN, baseline, "Three coming back.", "Helvetica-Bold", 12, GREEN, "right")
+    p.line(280, baseline - 2, 293, baseline - 11, GREEN, 1.3)
+    p.line(280, baseline - 2, 297, baseline - 2, GREEN, 1.3)
+    p.c.setFillColor(colors.HexColor(GREEN))
+    p.c.circle(280, HEIGHT - baseline + 2, 2.8, stroke=0, fill=1)
+    p.text(303, baseline, "0 / 12", "Helvetica", 11, INK)
+    p.y += 22
+    p.para(
+        "The joined edges identify a place. Dido has brought a record back with her.",
+        space=0,
+    )
+    p.end()
+
+
 def discovery(p):
-    p.begin("Change the departure", "Two questions of one setting")
+    p.begin("Change the departure", "Two questions of one setting", folio=7)
     p.para(
         "Dido has a second triangular card with 2, 2, 8 around its rim. She can start at the first "
         "two or at the eight. Her choice depends on the first tick. The chosen corner is the new rim zero. Alice carries the same wheel reading into that corner.",
@@ -400,7 +507,7 @@ def discovery(p):
 
 
 def game(p):
-    p.begin("Read a covered dial", "Play this page with a friend")
+    p.begin("Read a covered dial", "Play this page with a friend", folio=8)
     p.para(
         "<b>Alice</b>, secretly pick a mark from 0 through 11. Put a pencil tip on that mark on the "
         "little dial behind a screen, or use a clock face with twelve as zero. "
@@ -456,7 +563,18 @@ def main():
     parser.add_argument("--output", type=Path, default=HERE / "back-where.pdf")
     args = parser.parse_args()
     p = Paper(args.output)
-    for write in (beginning, wheel, close, plane, assembly, twelve, discovery, game):
+    for write in (
+        beginning,
+        wheel,
+        close,
+        plane,
+        assembly,
+        twelve,
+        at_the_sound,
+        around_the_seam,
+        discovery,
+        game,
+    ):
         write(p)
     p.c.save()
     print(f"Built {p.number} pages at {args.output}")

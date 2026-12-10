@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="157" viewBox="0 0 516 157" role="img">
+  <title>One strip per journey, filtered at three successive deliveries</title>
+  <text x="90" y="12" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Six ends away</text>
+  <line x1="31" y1="138" x2="160.6" y2="138" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="140.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="six">1</text>
+  <line x1="15" y1="138" x2="27" y2="138" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="31" y1="128" x2="160.6" y2="128" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="130.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="six">2</text>
+  <line x1="15" y1="128" x2="27" y2="128" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="31" y1="118" x2="160.6" y2="118" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="120.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="six">3</text>
+  <line x1="15" y1="118" x2="27" y2="118" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="31" y1="108" x2="160.6" y2="108" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="110.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="six">4</text>
+  <line x1="15" y1="108" x2="27" y2="108" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="31" y1="98" x2="160.6" y2="98" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="100.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="six">5</text>
+  <line x1="15" y1="98" x2="27" y2="98" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="31" y1="88" x2="160.6" y2="88" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="90.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="six">6</text>
+  <line x1="15" y1="88" x2="27" y2="88" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="31" y1="78" x2="160.6" y2="78" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="80.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="six">7</text>
+  <line x1="31" y1="68" x2="160.6" y2="68" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="70.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="six">8</text>
+  <line x1="31" y1="58" x2="160.6" y2="58" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="60.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="six">9</text>
+  <line x1="31" y1="48" x2="160.6" y2="48" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="50.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="six">10</text>
+  <line x1="31" y1="38" x2="160.6" y2="38" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="40.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="six">11</text>
+  <line x1="31" y1="28" x2="160.6" y2="28" stroke="#adbfba" stroke-width="0.6" />
+  <text x="25" y="30.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="six">12 ≡ 0</text>
+  <line x1="31" y1="138" x2="31" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <text x="31" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="six">0</text>
+  <line x1="95.8" y1="138" x2="95.8" y2="28" stroke="#adbfba" stroke-width="0.85" />
+  <text x="95.8" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="six">6</text>
+  <line x1="139" y1="138" x2="139" y2="28" stroke="#adbfba" stroke-width="0.85" />
+  <text x="139" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="six">10</text>
+  <line x1="160.6" y1="138" x2="160.6" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <text x="160.6" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="six">12</text>
+  <line x1="41.8" y1="138" x2="160.6" y2="28" stroke="#ab4627" stroke-width="1" />
+  <circle cx="31" cy="28" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="0" data-panel="six" />
+  <circle cx="41.8" cy="138" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="1" data-p="1" data-panel="six" />
+  <circle cx="52.6" cy="128" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="2" data-p="2" data-panel="six" />
+  <circle cx="63.4" cy="118" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="3" data-p="3" data-panel="six" />
+  <circle cx="74.2" cy="108" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="4" data-p="4" data-panel="six" />
+  <circle cx="85" cy="98" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="5" data-p="5" data-panel="six" />
+  <circle cx="95.8" cy="88" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="6" data-p="6" data-panel="six" />
+  <circle cx="106.6" cy="78" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="7" data-p="7" data-panel="six" />
+  <circle cx="117.4" cy="68" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="8" data-p="8" data-panel="six" />
+  <circle cx="128.2" cy="58" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="9" data-p="9" data-panel="six" />
+  <circle cx="139" cy="48" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="10" data-p="10" data-panel="six" />
+  <circle cx="149.8" cy="38" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="11" data-p="11" data-panel="six" />
+  <circle cx="160.6" cy="28" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="12" data-panel="six" />
+  <circle cx="95.8" cy="78" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="six" data-h="7" data-p="6" data-a="11" />
+  <circle cx="95.8" cy="68" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="six" data-h="8" data-p="6" data-a="10" />
+  <circle cx="95.8" cy="58" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="six" data-h="9" data-p="6" data-a="9" />
+  <circle cx="95.8" cy="48" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="six" data-h="10" data-p="6" data-a="8" />
+  <circle cx="95.8" cy="38" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="six" data-h="11" data-p="6" data-a="7" />
+  <circle cx="95.8" cy="28" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="six" data-h="12" data-p="6" data-a="6" />
+  <text x="264" y="12" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Tick</text>
+  <line x1="205" y1="138" x2="334.6" y2="138" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="140.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">1</text>
+  <line x1="189" y1="138" x2="201" y2="138" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="128" x2="334.6" y2="128" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="130.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">2</text>
+  <line x1="189" y1="128" x2="201" y2="128" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="118" x2="334.6" y2="118" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="120.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">3</text>
+  <line x1="189" y1="118" x2="201" y2="118" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="108" x2="334.6" y2="108" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="110.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">4</text>
+  <line x1="189" y1="108" x2="201" y2="108" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="98" x2="334.6" y2="98" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="100.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">5</text>
+  <line x1="189" y1="98" x2="201" y2="98" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="88" x2="334.6" y2="88" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="90.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">6</text>
+  <line x1="189" y1="88" x2="201" y2="88" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="78" x2="334.6" y2="78" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="80.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="tick">7</text>
+  <line x1="205" y1="68" x2="334.6" y2="68" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="70.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="tick">8</text>
+  <line x1="205" y1="58" x2="334.6" y2="58" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="60.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="tick">9</text>
+  <line x1="205" y1="48" x2="334.6" y2="48" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="50.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="tick">10</text>
+  <line x1="205" y1="38" x2="334.6" y2="38" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="40.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">11</text>
+  <line x1="189" y1="38" x2="201" y2="38" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="28" x2="334.6" y2="28" stroke="#adbfba" stroke-width="0.6" />
+  <text x="199" y="30.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="tick">12 ≡ 0</text>
+  <line x1="173" y1="28" x2="201" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="205" y1="138" x2="205" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <text x="205" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="tick">0</text>
+  <line x1="269.8" y1="138" x2="269.8" y2="28" stroke="#adbfba" stroke-width="0.85" />
+  <text x="269.8" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="tick">6</text>
+  <line x1="313" y1="138" x2="313" y2="28" stroke="#adbfba" stroke-width="0.85" />
+  <text x="313" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="tick">10</text>
+  <line x1="334.6" y1="138" x2="334.6" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <text x="334.6" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="tick">12</text>
+  <line x1="215.8" y1="138" x2="334.6" y2="28" stroke="#ab4627" stroke-width="1" />
+  <circle cx="205" cy="28" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="0" data-panel="tick" />
+  <circle cx="215.8" cy="138" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="1" data-p="1" data-panel="tick" />
+  <circle cx="226.6" cy="128" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="2" data-p="2" data-panel="tick" />
+  <circle cx="237.4" cy="118" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="3" data-p="3" data-panel="tick" />
+  <circle cx="248.2" cy="108" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="4" data-p="4" data-panel="tick" />
+  <circle cx="259" cy="98" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="5" data-p="5" data-panel="tick" />
+  <circle cx="269.8" cy="88" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="6" data-p="6" data-panel="tick" />
+  <circle cx="280.6" cy="78" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="7" data-p="7" data-panel="tick" />
+  <circle cx="291.4" cy="68" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="8" data-p="8" data-panel="tick" />
+  <circle cx="302.2" cy="58" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="9" data-p="9" data-panel="tick" />
+  <circle cx="313" cy="48" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="10" data-p="10" data-panel="tick" />
+  <circle cx="323.8" cy="38" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="11" data-p="11" data-panel="tick" />
+  <circle cx="334.6" cy="28" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="12" data-panel="tick" />
+  <circle cx="280.6" cy="78" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="tick" data-h="7" data-p="7" data-a="0" />
+  <circle cx="291.4" cy="68" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="tick" data-h="8" data-p="8" data-a="0" />
+  <circle cx="302.2" cy="58" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="tick" data-h="9" data-p="9" data-a="0" />
+  <circle cx="313" cy="48" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="tick" data-h="10" data-p="10" data-a="0" />
+  <text x="438" y="12" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Four ends away</text>
+  <line x1="379" y1="138" x2="508.6" y2="138" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="140.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">1</text>
+  <line x1="363" y1="138" x2="375" y2="138" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="128" x2="508.6" y2="128" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="130.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">2</text>
+  <line x1="363" y1="128" x2="375" y2="128" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="118" x2="508.6" y2="118" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="120.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">3</text>
+  <line x1="363" y1="118" x2="375" y2="118" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="108" x2="508.6" y2="108" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="110.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">4</text>
+  <line x1="363" y1="108" x2="375" y2="108" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="98" x2="508.6" y2="98" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="100.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">5</text>
+  <line x1="363" y1="98" x2="375" y2="98" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="88" x2="508.6" y2="88" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="90.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">6</text>
+  <line x1="363" y1="88" x2="375" y2="88" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="78" x2="508.6" y2="78" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="80.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="four">7</text>
+  <line x1="379" y1="68" x2="508.6" y2="68" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="70.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="four">8</text>
+  <line x1="379" y1="58" x2="508.6" y2="58" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="60.9" font-family="Helvetica" font-size="8.7" fill="#192f2b" text-anchor="end" font-weight="bold" data-h-axis="four">9</text>
+  <line x1="379" y1="48" x2="508.6" y2="48" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="50.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">10</text>
+  <line x1="363" y1="48" x2="375" y2="48" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="38" x2="508.6" y2="38" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="40.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">11</text>
+  <line x1="363" y1="38" x2="375" y2="38" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="28" x2="508.6" y2="28" stroke="#adbfba" stroke-width="0.6" />
+  <text x="373" y="30.9" font-family="Helvetica" font-size="8.7" fill="#4b605a" text-anchor="end" font-weight="normal" data-h-axis="four">12 ≡ 0</text>
+  <line x1="347" y1="28" x2="375" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <line x1="379" y1="138" x2="379" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <text x="379" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="four">0</text>
+  <line x1="443.8" y1="138" x2="443.8" y2="28" stroke="#adbfba" stroke-width="0.85" />
+  <text x="443.8" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="four">6</text>
+  <line x1="487" y1="138" x2="487" y2="28" stroke="#adbfba" stroke-width="0.85" />
+  <text x="487" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="four">10</text>
+  <line x1="508.6" y1="138" x2="508.6" y2="28" stroke="#4b605a" stroke-width="0.85" />
+  <text x="508.6" y="152" font-family="Helvetica" font-size="9" fill="#192f2b" text-anchor="middle" font-weight="normal" data-p-axis="four">12</text>
+  <line x1="389.8" y1="138" x2="508.6" y2="28" stroke="#ab4627" stroke-width="1" />
+  <circle cx="379" cy="28" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="0" data-panel="four" />
+  <circle cx="389.8" cy="138" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="1" data-p="1" data-panel="four" />
+  <circle cx="400.6" cy="128" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="2" data-p="2" data-panel="four" />
+  <circle cx="411.4" cy="118" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="3" data-p="3" data-panel="four" />
+  <circle cx="422.2" cy="108" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="4" data-p="4" data-panel="four" />
+  <circle cx="433" cy="98" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="5" data-p="5" data-panel="four" />
+  <circle cx="443.8" cy="88" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="6" data-p="6" data-panel="four" />
+  <circle cx="454.6" cy="78" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="7" data-p="7" data-panel="four" />
+  <circle cx="465.4" cy="68" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="8" data-p="8" data-panel="four" />
+  <circle cx="476.2" cy="58" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="9" data-p="9" data-panel="four" />
+  <circle cx="487" cy="48" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="10" data-p="10" data-panel="four" />
+  <circle cx="497.8" cy="38" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="11" data-p="11" data-panel="four" />
+  <circle cx="508.6" cy="28" r="1.8" fill="#ffffff" stroke="#ab4627" stroke-width="0.85" data-home="12" data-p="12" data-panel="four" />
+  <circle cx="487" cy="78" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="four" data-h="7" data-p="10" data-a="3" />
+  <circle cx="487" cy="68" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="four" data-h="8" data-p="10" data-a="2" />
+  <circle cx="487" cy="58" r="3" fill="#216457" stroke="#ffffff" stroke-width="0.7" data-panel="four" data-h="9" data-p="10" data-a="1" />
+</svg>
