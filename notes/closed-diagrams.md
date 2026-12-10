@@ -41,3 +41,33 @@ Remove the opening unit. Every remaining leg starts at the same physical phase a
 Let $L=\operatorname{lcm}(1,\ldots,N)$ and $D=2L$. Multiplying each partial harmonic sum and its cut by $L$ gives an integer. The right endpoint of each gap is another cut or $1$. Its midpoint multiplied by $2L$ is the sum of the two integer endpoint numerators. Thus the grid represents the boundary and interior of every cell, including the final gap ending at $1$. The earlier classification gives $N$ distinct cuts including zero, $N$ ordinary half-open cells, and $2N$ enhanced types. Every grid point lies in that same partition. This computes the support of the closed sum without enumerating its potentially enormous grid. [General grid theorem](../formal/Widdershins/ClosedGrid.lean)
 
 From $1/3$ none of the positive-index harmonic requests ever finishes home. The closed enhanced record at each horizon admits its open interval between successive cuts, using $1$ at the last right endpoint. Choose, for example, the midpoint between $1/3$ and that upper endpoint. The rival belongs to this horizon. The original infinite schedule eventually separates each *fixed* pair. At $N=3$, $1/4$ and $1/3$ both cross on leg two and give three negative home bits on the shortened loop. The wheel restores the first to $1/4$ and the second to $1/3$. [Never-home proof](../formal/Widdershins/HarmonicHome.lean) · [Closed interval witness](../formal/Widdershins/ClosedHarmonic.lean)
+
+## Summing over the joined labels
+
+Use ordered words as monomial keys. The local table entry at a directed leg is
+
+$$
+ V_i(a,k,b)={\bf1}_{b=(a+k)\bmod D}\,x_i^{\lfloor(a+k)/D\rfloor} y_i^{[b=0]}.
+$$
+
+Fix the three credits. The product contributes only when the three endpoint labels match cyclically. Each surviving term describes the full ordered tick and home record. Summing gives $\sum_{a,b,c}V_1(a,6,b)V_2(b,4,c)V_3(c,2,a)=\operatorname{tr}(V_1V_2V_3)$. For each initial $a$ the rim recurrence forces exactly one $b,c$. The free inner value $h=-a$ runs over the same twelve legal labellings exactly once. The grid step theorem identifies the quotient and remainder with the completed wheel's tick count and phase, hence the same words occur with the same multiplicities. Lean compares all three lists up to permutation and proves equality of their counts at **every** record. [Kernel tables](../formal/Widdershins/Counting.lean)
+
+On $6,4,2$, the away multiplicities by tick leg are $5,3,1$ and the home multiplicities are $1,1,1$. The rendered polynomial is $x_1(5+y_1)+x_2(3+y_2)+x_3(1+y_3)$. It counts twelve settings when all variables equal one. The exponents retain leg order through their subscripts.
+
+For the pairing calculation, take independent sign vectors $r,s,t$, each with independent symmetric $\pm1$ entries indexed by settings. Expand
+$$
+\mathbb E[(r^T V_1 s)(s^T V_2 t)(t^T V_3 r)].
+$$
+A term with indices $i,j;k,l;m,n$ receives the factor $\mathbb E[r_i r_n]\mathbb E[s_j s_k]\mathbb E[t_l t_m]$. Equal indices give one. For distinct indices, flipping just one sign pairs opposite contributions. The remaining sum is $\sum_{i,j,l}(V_1)_{ij}(V_2)_{jl}(V_3)_{li}$. This identity holds coefficient by coefficient with formal monomials. The regression computes the identity second-moment matrix of the uniform twelve-sign law used independently at all three joins, and directly sums all independent sign triples for a smaller non-diagonal matrix example. [Tables, sign sum and regressions](../tests/test_closed_diagrams.py)
+
+## The covered dial
+
+Alice starts at an arbitrary one of twelve marks with the wheel idle. A card is any ordered positive integer triple summing to twelve. Submit one credit at a time in units of $1/12$. Each card causes one return and restores the starting setting. Only the crossing leg can land on zero because the three partial totals are strictly increasing and span exactly twelve. Its leg number and exact-home bit determine all three words. Dido can obtain these facts by counting Alice's acknowledgements and retaining the bit on the ticked leg.
+
+For a triple $(i,j,k)$ the three cut settings in increasing order are $0,k,12-i$. Starting at or above $12-i$ crosses on leg one. Starting in $[k,12-i)$ crosses on leg two. The rest cross on leg three. Equality at a cut gives the positive home bit. Two preselected triples have at most five distinct cuts. Each cut and each open interval after it has a constant joint record, giving at most ten. The pair $(6,4,2),(4,4,4)$ attains ten. There are $\binom{11}{2}=55$ triples and the ordered-pair enumeration groups their $3{,}025$ outcomes as follows.
+
+| Distinct joint records | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Fixed pairs | 3 | 48 | 310 | 864 | 1110 | 600 | 90 |
+
+Use $(6,4,2)$ first. When the tick is on leg two, Dido departs the second card at eight, giving $(8,2,2)$. Otherwise she departs at the marked two, giving $(2,2,8)$. Both branches ask a fresh question of the same setting. Ordinary reports give only three outcomes per lap, hence at most nine histories even with adaptive departure. With home reported, the two-lap decoder has twelve distinct rows. Dido sees only the two wires, parses and compresses the words, and names the setting on second completion. The harness can inspect Alice's phase and cycle count at both boundaries. [Checked strategy and lower bounds](../formal/Widdershins/Dial.lean) · [Three evaluations and exhaustive fixed pairs](../experiments/closed_diagrams.py)

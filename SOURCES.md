@@ -39,3 +39,7 @@ The public package uses Lean `leanprover/lean4:v4.33.1` and Mathlib `0df444a360e
 ## Rational harmonic sums
 
 At the pinned Mathlib revision, `harmonic_zero` and `harmonic_succ` give the rational initial value and the single reciprocal increment for every natural index. The session correspondence and interval arguments use this checked recurrence. Widdershins proves the consecutive-block obstruction, record classifications and late visits locally. [Pinned Mathlib definitions](https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/Harmonic/Defs.lean) · [Local account](notes/predetermined-continuation.md)
+
+## Questions behind the closed diagram
+
+The *Back Where?* brief carries forward three questions. Can a receiver reconstruct a discarded coordinate? Can a stop rule meet every play exactly once? What does a sum over matched internal labels count? The circles audit supplies an earlier example of discarded scale. The programme distinguishes a sound verdict, its issuance and its delivery. Here the end of a scheduled lap supplies a once-per-play boundary, and the finite trace expansion counts legal wheel labellings by their reports. The local proofs and counting tables supply the evidence for this construction. [Discarded scale](#historical-sources) · [Stopping questions](notes/programme.md#what-it-means-to-stop) · [Matched labels](notes/closed-diagrams.md#summing-over-the-joined-labels)
