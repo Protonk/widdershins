@@ -33,7 +33,12 @@ class Wheel:
         return 1 - self.position if self.returning else self.position
 
     def spend(self, credit):
-        """Consume one rational credit; report unused credit at each earned return."""
+        """Spend the full rational credit, then return the receipts in order.
+
+        Each inward arrival home records the credit still unspent at that instant.
+        The wheel spends any remainder before the caller receives the tuple.
+        Negative credit raises ValueError.
+        """
         if credit < 0:
             raise ValueError("negative credit")
         receipts = []
@@ -58,7 +63,7 @@ def wheel_crossings(how_many):
         if wheel.cycles >= how_many:
             return
         for overshoot in wheel.spend(Fraction(1, n)):
-            # Audit port joins the counted input term to the return latch.
+            # Each harmonic term earns at most one return, so the final count identifies it.
             yield n, wheel.cycles, overshoot
 
 
