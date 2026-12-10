@@ -45,9 +45,14 @@ def check_pencil_spaces(path):
     sheet = ["-f", "10", "-l", "10"]
     bbox = subprocess.check_output(["pdftotext", *sheet, "-bbox", str(path), "-"])
     words = ET.fromstring(bbox).findall(".//{*}word")
-    columns = sorted(int(float(w.get("xMax"))) for w in words if w.text == "Leg")
-    rows = sorted(int(float(w.get("yMax"))) for w in words if w.text == "Lap")
-    assert len(columns) == 3 and len(rows) == 2 and rows[1] - rows[0] >= 20
+    # The two lap labels start at the left margin. The three leg headings share
+    # the last baseline above the first lap, below any mentions in the rules.
+    rows = sorted(int(float(w.get("yMax"))) for w in words if w.text == "Lap" and float(w.get("xMin")) < 80)
+    assert len(rows) == 2 and rows[1] - rows[0] >= 20
+    leg_words = [w for w in words if w.text == "Leg" and float(w.get("yMax")) < rows[0]]
+    heading = max(float(w.get("yMax")) for w in leg_words)
+    columns = sorted(int(float(w.get("xMax"))) for w in leg_words if abs(float(w.get("yMax")) - heading) < 0.3)
+    assert len(columns) == 3
     # At 72 dpi one pixel is one PDF point. Look for six distinct pencil lines,
     # each at least an inch wide, with blank writing room just above it.
     data = subprocess.check_output(["pdftoppm", *sheet, "-singlefile", "-gray", "-r", "72", str(path)])

@@ -385,11 +385,11 @@ def cards():
             p = pts[2]
             f.rect(p[0] - 4.5, p[1] - 4.5, 9, 9, RUST)
             f.text(p[0] - 4, p[1] + 23, "EIGHT", 10, RUST, bold=True)
-            f.text(cx, 177, "First tick on leg 2? Use EIGHT.", 10, INK)
-            f.text(cx, 192, "Otherwise use TWO.", 10, INK)
+            f.text(cx, 177, "Lap one tick on leg 2? EIGHT.", 10, INK)
+            f.text(cx, 192, "On leg 1 or 3? TWO.", 10, INK)
         else:
-            f.text(cx, 177, "Start at the top dot.", 10, INK)
-            f.text(cx, 192, "Follow all three arrows.", 10, INK)
+            f.text(cx, 177, "From START, follow the arrows.", 10, INK)
+            f.text(cx, 192, "6, then 4, then 2.", 11, INK, bold=True)
     cx, cy, r = 428, 102, 47
     f.dot((cx, cy), r + 2, WHITE, GREEN)
     for i in range(12):

@@ -557,19 +557,20 @@ def game(p):
     )
     p.figure("cards", space=5)
     p.para(
-        "Dido reads one edge. Alice moves that many marks clockwise, saying <b>tick</b> as she crosses "
-        "from 11 to 0. At the end of the edge she says <b>done, home</b> if the hand is at zero, or "
-        "<b>done, away</b> otherwise. Dido waits for <i>done</i> before reading the next edge.",
+        "Dido reads the credit. Alice counts that many marks clockwise and says <b>tick</b> on the step "
+        "from 11&nbsp;to&nbsp;0. She ends the edge with <b>done, home</b> at zero or <b>done, away</b> elsewhere. "
+        "Dido waits for <i>done</i>.",
         space=5,
     )
     p.para(
-        "<b>Dido</b>, when you hear <i>tick</i>, put a dot in the space for the current leg. When Alice "
-        "finishes that leg, add H for home or A for away. The four-credit edge on card one is leg 2.",
+        "<b>Dido</b>, dot the current leg at <i>tick</i>. Four is the credit on leg 2 of card one. "
+        "When Alice finishes the ticked leg, add H for home or A for away. A dot and A under Leg 3 "
+        "reads <b>3A</b>. Each lap has exactly one dot. Leave the other two spaces blank.",
         space=5,
     )
     p.para(
-        "Finish lap one. If its middle space holds the dot, start card two at EIGHT. Otherwise start "
-        "at TWO. Leave Alice’s hand in place. Count from leg 1 at that corner and finish lap two.",
+        "Choose once, after lap one. If its dot is under <b>Leg 2</b>, start at EIGHT. Under <b>Leg 1</b> "
+        "or <b>Leg 3</b>, start at TWO. Leave the hand in place. Count from leg 1 and play all three edges.",
         space=4,
     )
     label_width = 53
