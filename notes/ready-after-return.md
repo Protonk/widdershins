@@ -1,0 +1,97 @@
+# Ready after return
+
+The foundation commit (`BASE`) on `main` is `34388d977c021bc539bbbbb2f07a37bff4683616`.
+
+> **What must survive a completed return so that the same mechanism can answer the next request correctly?**
+
+> **A return can finish while an already accepted instruction remains partly unexecuted.**
+
+## Starting evidence
+
+The batch wheel spends one rational credit per call. At each inward arrival home it records the unused credit, spends any remainder, and gives the caller the receipts when the call finishes. At the second harmonic return the receipt records $1/12$. By the time the caller can act, that $1/12$ has already moved the wheel outward. The batch wheel and its exact regressions supply the reference behavior for completed calls. [Wheel](../experiments/harmonic_reports.py) · [Batch tests](../tests/test_foundation.py) · [Phase invariant](affine-and-logarithmic.md#a-wheel-for-the-crossings)
+
+In the existing oriented planar control, the receiver knows labelled $A,B$ in a fixed chart. Its first measured directed segment gives $C-B$ and suffices to construct all three local fixed points. The full circuit of direct similarities fixes both $A$ and $B$ by its ordered-pair incidences and therefore closes on every carried mark. [Planar control and survey protocol](three-point-construction.md)
+
+## Proposed research programme
+
+The following contracts, expected traces and theorem statements are targets for future work.
+
+### 1. Deliver a return during an active request
+
+Give the caller a point at which it can receive a tick and pause before the executor spends the rest of the credit. Preserve the batch wheel as a reference or keep its contract through a wrapper that runs to exhaustion.
+
+| Owner | State and access |
+| --- | --- |
+| Wheel | Hold the position $p\in[0,1/2]$, direction and completed-cycle count $j$. The retained phase is $s=p$ outbound and $s=1-p$ inbound. Positive departure from home arms the return. Reverse at $p=1/2$, then disarm and face outward on reaching home. |
+| Executor | Own the accepted request $u\in\mathbb Q_{\ge0}$, its pending credit $c$, and its status (idle, active, or exhausted awaiting completion delivery). Accept one request when idle. |
+| Reporting controller | Track which tick or completion acknowledgement is due, issued, or already delivered. Preserve delivery order and single delivery across a handoff. |
+| Dido, the requester | Choose credits and retain the ordered public deliveries. An authorized executor taking over the work receives the private motion, request and delivery state. A private auditor can inspect that snapshot. Dido's ordinary port exposes only ticks and completion. |
+
+At a completed inward return, increment $j$, restore home and outward direction, issue exactly one tick and pause. Permit inspection or transfer immediately after issuance. Deliver the tick while the wheel is paused. On explicit resumption, spend the carried $c$ on the same request. Transfer and delivery each consume zero credit. The incoming executor must be able to tell whether the tick still needs delivery.
+
+Once the credit is exhausted and every earned tick has been delivered, issue one completion acknowledgement. Its delivery admits the next request. Zero credit earns no return and can be acknowledged immediately. If the credit runs out exactly at home, Dido receives the tick before the acknowledgement. Waiting at home cannot reissue the tick. Receipt of a tick alone leaves the current request open. Queueing and cancellation would require additional rules.
+
+Starting with no outstanding request and lifted position $j_0+s_0$, require the following invariant at every boundary, including a paused handoff. Count each accepted credit once, including the active one.
+
+$$
+j+s+c = j_0+s_0+\sum_{\text{accepted requests }i}u_i .
+$$
+
+Drive the wheel from home with credits $1,1/2,1/3,1/4$, awaiting each completion before submitting the next term. Compare these two **private** snapshots for term 4.
+
+| Inspection point | Cycles $j$ | Phase $s$ | Pending credit $c$ |
+| --- | ---: | ---: | ---: |
+| Paused at issuance of the second return | 2 | 0 | $1/12$ |
+| Resumed, term 4 exhausted and its acknowledgement delivered | 2 | $1/12$ | 0 |
+
+Test both uninterrupted execution and a handoff at the first row. Resumption must account for the full remainder and produce the second row and the promised deliveries.
+
+### 2. Expose a discarded remainder
+
+Build a separately named faulty control with the same tick and completion ports. It follows the wheel's motion up to exhaustion or a return. At a return it charges the unused part of the current credit to a private loss counter, clears that credit and declares the request exhausted. It delivers the earned tick before acknowledging completion. A positive loss makes its acknowledgement a violation of the accepted-credit contract. Keep its executions outside the retaining machine's legal histories.
+
+Feed each machine the harmonic credits from the root through successive acknowledgements. Regenerate the expected indices by exact arithmetic at a private audit port that counts input terms.
+
+| Implementation | First four return indices | Phase after completing term 4 |
+| --- | --- | ---: |
+| Retaining wheel | $1,4,11,31$ | $1/12$ |
+| Discarding control | $1,4,12,34$ | $0$ |
+
+At that completed handoff, give Dido the same challenge in both runs. She submits $11/12$ and waits for the delivered acknowledgement. Require the retaining response to be `tick, complete` and the faulty response to be `complete` alone. Completion closes the record on which she decides whether a tick preceded it. The negative control is a bare listener with only unindexed ticks. Its first four sounds agree in both runs. Reading the analyst's term indices would require a separate observation.
+
+### 3. Hand off a reusable phase summary
+
+First restrict the theorem to **quiescent handoffs**. Pending credit is zero, completion has been delivered, and no report is in flight. An exhausted request still awaiting acknowledgement lies outside this domain. Allow any rational initial phase $s\in[0,1)$, with the initial cycle count fixed alike across comparisons. A single known rooted harmonic run would give a different family of histories.
+
+The receiver gets a summary and the public request family. Its sole phase-dependent input at handoff is that summary. It has no exact prior credit transcript, reconstructive generator index or access to the original wheel's private phase. For a completed request $u\in\mathbb Q_{\ge0}$, establish the target transition
+
+$$
+q=\lfloor s+u\rfloor,\qquad s'=s+u-q.
+$$
+
+Expose $q$ individual ticks in order followed by one completion. Phase, direction, overshoot, substep count and duration are all outside that response. Compare phases by the deliveries of the actual wheel under the same finite sequences of requests. A proposed summary must earn both its response rule and its update rule against those executions. [Foundation observation model](programme.md#when-an-answer-factors)
+
+- **Integer credits.** Show that a request $k\in\mathbb N$ gives exactly $k$ returns at every phase and that all phases are equivalent for continued integer requests. Include $k=0$.
+- **Fixed grid.** Fix a public integer $M\ge1$. For arbitrary rational $s$, retain the class $r=\lfloor Ms\rfloor$. For every request $k/M$, $k\in\mathbb N$, prove the response count and the next class are
+  $q=\lfloor(r+k)/M\rfloor$ and $r_{\rm next}=(r+k)\bmod M$. Require $r_{\rm next}=\lfloor Ms'\rfloor$, including exact boundary hits. Implement a receiver with $r$ as its only phase register and induct over finite request sequences to justify reuse. For class labels $r<r'$, test the **common** credit $(M-r')/M$ on every choice of one phase in each class. Use separation and reachability of all $M$ classes to prove necessity, and the reusable encoding to prove sufficiency, of $\lceil\log_2 M\rceil$ fixed-width bits. Include the zero-bit case $M=1$.
+- **All nonnegative rational credits.** For each pair of distinct rational phases $s<t$, test $u=1-t$ in both runs. Show that only the upper phase earns a tick before completion. Use that separation to rule out a fixed finite set of summaries serving every phase and every allowed request. A challenger may select the request after finding a colliding pair. It then submits identical input in the two runs. The receiver need not know either hidden phase.
+
+Exact rationals admit finite variable-length descriptions. The proposed lower bound concerns uniform finite state and fixed-width handoffs. Extra measurements, intervention during a request, or a query about whether the final phase is exactly zero can change the classes.
+
+### 4. Test reuse of a carried mark
+
+Keep the original direct-similarity circuit as the positive control. In the same oriented plane with distinct, noncollinear labelled $A,B,C$, its three maps carry the ordered pairs $(A,B)\to(B,C)\to(C,A)\to(A,B)$. Keep $F_A,F_B$ and change the last comparison to $F'_C=R_A\circ F_C$ with nonidentity rotation $R_A$ about $A$. Use the exact half-turn $R_A(z)=2A-z$ first.
+
+Verify the target composite $F'_C F_B F_A=R_A$. The last comparison still sends $C$ to $A$. The removed incidence is the promise that it sends $A$ to $B$. Carry a travelling station initially at $A$ and a second mark initially at $B$. Give Dido only the station's return report `at A`, with the choice of final comparison hidden. Then ask her to start the next $B\to C$ leg **using that same second mark**. The receiver of the mark retains labelled $B$ and accepts the leg exactly when the mark coincides with $B$. Test identical home reports followed by acceptance for the original circuit and refusal for the half-turn, whose carried mark is expected at $2A-B$.
+
+Keep the transformation class explicit. Two distinct fixed points force identity among direct similarities. If orientation-reversing similarities are admitted, test reflection in $AB$, which fixes both points, against a third noncollinear mark. This layer concerns reuse in a declared plane. The free/cylindrical/toroidal progression remains a separate investigation.
+
+## Planned research commits
+
+1. Explicit pending credit, return delivery, and request completion.
+2. Retain/discard control and observable separating requests.
+3. Rational phase update and exact finite-grid continuation theorem.
+4. Minimality and separation for arbitrary rational requests.
+5. Geometric return-versus-reuse witness.
+
+Each implementation commit should include its exact tests, the matching exposition and an update to the evidence in the status ledger. Run `./scripts/check.sh` from the repository root. Extend the general observation model only when a concrete proof needs it. [Contributor rules](../AGENTS.md) · [Status ledger](../STATUS.md) · [Reproduction instructions](../README.md#reproduce)
