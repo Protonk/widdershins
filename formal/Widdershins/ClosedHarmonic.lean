@@ -150,6 +150,17 @@ theorem third_closed_interval (hN : 0 < N) (q : Point) :
   rw [parsed_eq_iff (parsed_enhanced ..) (parsed_enhanced ..),
     (closed_partitions third.property q.property hN).2,home_cell hN,if_neg away]
 
+theorem third_closed_rival (hN : 0 < N) :
+    ∃ q : Point, third.val < q.val ∧ (heard enriched third.val (closedSchedule N)).flatten =
+      (heard enriched q.val (closedSchedule N)).flatten := by
+  let u := upper N (lower hN third)
+  obtain ⟨lo,hi⟩ := (third_closed_interval hN third).mp rfl
+  change third.val < u at hi
+  have cap : u ≤ 1 := upper_le_one ..
+  let q : Point := ⟨(third.val+u)/2,⟨by linarith [third.property.1],by linarith⟩⟩
+  have mid : q.val = (third.val+u)/2 := rfl
+  exact ⟨q,by linarith,(third_closed_interval hN q).mpr ⟨by linarith,by change q.val < u; linarith⟩⟩
+
 theorem shortened_length (hN : 0 < N) : (shortened N).sum = ((⌈harmonic N⌉₊ - 1 : ℕ) : ℚ) := by
   have tail := schedule_sum N
   conv at tail => lhs; arg 1; rw [unit_at_front hN]

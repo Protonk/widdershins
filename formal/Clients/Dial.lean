@@ -17,6 +17,8 @@ example : decode (0,false) (2,false) = some 7 := by decide +kernel
 #print axioms no_fixed_decoder
 #print axioms ten_attained
 #print axioms ordinary_adaptive_bound
+#print axioms erased_wire
+#print axioms ordinary_wire_bound
 #print axioms three_evaluations
 #print axioms coefficients
 

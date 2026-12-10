@@ -79,6 +79,20 @@ theorem incidences (p q : Address) (k : Kind) (h : Half) :
   obtain ⟨i,j⟩ := q
   cases k <;> cases h <;> simp [edges,west,south,north,east,Prod.ext_iff] <;> omega
 
+/-- Twice the signed area in the address display, with the route labels kept in order. -/
+def orientation (p q r : Address) :=
+  (q.1-p.1)*(r.2-p.2) - (q.2-p.2)*(r.1-p.1)
+
+def reflect (p : Address) : Address := (p.1,-p.2)
+
+theorem oriented_faces (p : Address) :
+    orientation p (east p) (across p) = 1 ∧ orientation p (north p) (across p) = -1 := by
+  simp [orientation,across,east,north]
+
+theorem reflection_test (p q r : Address) :
+    orientation (reflect p) (reflect q) (reflect r) = -orientation p q r := by
+  unfold orientation reflect; dsimp; ring
+
 def dial (p : Address) : ℤ := (6*p.1+4*p.2)%12
 
 theorem readings (p : Address) :

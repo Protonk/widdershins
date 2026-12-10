@@ -14,6 +14,8 @@ example : (0+6 : ZMod 12) - 3 = (0-3)+6 ∧ (0+6 : ZMod 12)-4 = (0-4)+6 :=
 #print axioms unique_normal
 #print axioms faces
 #print axioms incidences
+#print axioms oriented_faces
+#print axioms reflection_test
 #print axioms readings
 #print axioms periodic_reading
 #print axioms two_steps

@@ -180,4 +180,23 @@ theorem ordinary_adaptive_bound (c : Card) (choose : Fin 3 → Card) :
   apply le_trans (Finset.card_le_univ _)
   decide
 
+def tickWire (leg : Fin 3) :=
+  (([0,1,2] : List (Fin 3)).map (fun i => word (if i=leg then 1 else 0))).flatten
+
+theorem erased_wire : ∀ r : Report, (expand r).flatten.map eraseHome = tickWire r.1 := by
+  decide +kernel
+
+/-- The next choice may be an arbitrary function of the entire first ordinary wire. -/
+theorem ordinary_wire_bound (c : Card) (choose : List Event → Card) :
+    (Finset.univ.image (fun a =>
+      let one := tickWire (report c a).1
+      (one,tickWire (report (choose one) a).1))).card ≤ 9 := by
+  let io (legs : Fin 3 × Fin 3) := (tickWire legs.1,tickWire legs.2)
+  let legs (a : Setting) :=
+    let i := (report c a).1
+    (i,(report (choose (tickWire i)) a).1)
+  change (Finset.univ.image (io ∘ legs)).card ≤ 9
+  rw [← Finset.image_image]
+  exact le_trans Finset.card_image_le (ordinary_adaptive_bound c (fun i => choose (tickWire i)))
+
 end Widdershins.Dial

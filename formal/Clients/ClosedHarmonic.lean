@@ -20,6 +20,7 @@ example : ¬ Identifies (fun q => (heard enriched q.val (closedSchedule 8)).flat
 #print axioms triangle_collision
 #print axioms closed_identification
 #print axioms third_closed_interval
+#print axioms third_closed_rival
 #print axioms mesh_representatives
 #print axioms closed_grid_counts
 
