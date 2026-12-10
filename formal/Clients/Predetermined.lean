@@ -1,4 +1,5 @@
 import Widdershins.HarmonicHome
+import Widdershins.HarmonicVisits
 
 namespace Widdershins.Clients
 open Wheel Continuation
@@ -49,5 +50,16 @@ example : current (1/3) 64 ≠ 0 := third_never_home _ (by decide)
 #print axioms ordinary_never_identifies
 #print axioms harmonic_den_even
 #print axioms third_never_home
+
+example : ∃ n, 64 < n ∧ (1/3:ℚ) < Int.fract (harmonic n) ∧ Int.fract (harmonic n) < 2/3 :=
+  arbitrarily_late_visits (by norm_num) (by norm_num) (by norm_num) _
+example : ∃ n, 12 < n ∧ total (1/12) n ≠ total (1/4) n :=
+  late_separation (by norm_num [Phase]) (by norm_num [Phase]) (by norm_num) _
+
+#print axioms dyadic_growth
+#print axioms arbitrarily_late_visits
+#print axioms late_separation
+#print axioms fixed_schedule_separates
+#print axioms no_uniform_finite_message
 
 end Widdershins.Clients

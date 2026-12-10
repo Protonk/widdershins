@@ -130,6 +130,36 @@ class PredeterminedTests(unittest.TestCase):
         self.assertEqual(watcher.tally.acknowledgements, 256)
         self.assertTrue(all(h.denominator % 2 == 0 for h in list(pc.harmonic_sums(256))[1:]))
 
+    def test_late_visits_on_the_same_schedule(self):
+        for start in (0, 7, 32, 64):
+            for a, b in ((Q(1, 8), Q(1, 4)), (Q(2, 5), Q(3, 5)), (Q(3, 4), Q(7, 8))):
+                n, frac = pc.late_visit(a, b, start)
+                self.assertGreater(n, start)
+                self.assertTrue(a < frac < b)
+                self.assertEqual(frac, sum(pc.harmonic_credits(n), Q(0)) % 1)
+        phases = [0, Q(1, 12), Q(1, 4), Q(1, 3), Q(7, 8)]
+        for i, s in enumerate(phases):
+            for t in phases[i+1:]:
+                margin = (t-s)/3
+                n, _ = pc.late_visit(1-t+margin, 1-s-margin, 12)
+                counts = []
+                for p in (s, t):
+                    machine = Executor(p)
+                    events = pc.deliveries(pc.harmonic_credits(n), lambda u: request(machine, u))
+                    counts.append(list(pc.cumulative_counts(events))[-1])
+                self.assertEqual(counts[1]-counts[0], 1)
+
+    def test_stopping_the_listener_leaves_controller_running(self):
+        for s, certificate in ((Q(0), [(1, Q(0))]), (Q(1, 6), [(3, Q(1, 6))]), (Q(1, 3), [])):
+            machine, accepted, announced = Executor(s), [], []
+            def submit(u):
+                accepted.append(u)
+                return home_request(machine, u)
+            pc.drive_home(pc.harmonic_credits(16), submit,
+                          lambda n, phase: announced.append((n, phase, len(accepted))))
+            self.assertEqual(accepted, [Q(1, n) for n in range(1, 17)])
+            self.assertEqual(announced, [(n, phase, n) for n, phase in certificate])
+
     def test_generator_and_acknowledgements(self):
         for phase in (Q(0), Q(1, 3), Q(11, 12)):
             for port in (request, home_request):

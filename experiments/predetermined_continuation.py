@@ -64,6 +64,22 @@ def cumulative_counts(events):
             raise ValueError("unrecognized delivery")
 
 
+def late_visit(a, b, after):
+    """An exact witness on the fixed harmonic schedule strictly after an index."""
+    if not all(isinstance(x, (int, Q)) for x in (a, b)) or not 0 < a < b < 1:
+        raise ValueError("expected rational endpoints 0 < a < b < 1")
+    if not isinstance(after, int) or after < 0:
+        raise ValueError("expected a nonnegative starting index")
+    width = Q(b) - a
+    index = max(after, 1 // width)
+    height = sum(harmonic_credits(index), Q(0))
+    integer = (height-a)//1 + 1
+    while height <= integer + a:
+        index += 1
+        height += Q(1, index)
+    return index, height % 1
+
+
 def mixed_audit(phase):
     machine = Executor(phase)
     states = []
@@ -180,14 +196,24 @@ def identify(delivered):
     return observer
 
 
+def drive_home(credits, submit, announce):
+    """Run the complete announced schedule. Deliver a certificate once, as soon as earned."""
+    observer = HomeObserver()
+    for event in deliveries(credits, submit):
+        if observer.identified is None:
+            observer.receive(event)
+            if observer.identified is not None:
+                announce(observer.tally.acknowledgements, observer.identified)
+    return observer
+
+
 def demonstrate(phase, horizon, audit=False, enhanced=False):
     if enhanced:
         machine = Executor(phase)
-        observer = identify(deliveries(harmonic_credits(horizon), lambda u: home_request(machine, u)))
-        n = observer.tally.acknowledgements
-        if observer.identified is not None:
-            print(f"ack {n}: initial phase certified as {observer.identified}")
-        else:
+        observer = drive_home(harmonic_credits(horizon), lambda u: home_request(machine, u),
+                              lambda n, s: print(f"ack {n}: initial phase certified as {s}"))
+        if observer.identified is None:
+            n = observer.tally.acknowledgements
             lo, hi, closed = observer.compatible()
             print(f"ack {n}: compatible {'[' if closed else '('}{lo}, {hi}), identification open")
         if audit:
