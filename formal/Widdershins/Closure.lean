@@ -40,6 +40,17 @@ theorem Requests.balance (hs : Phase s) (run : Requests j s us a k f) :
     simp only [List.map_cons, ordinary, tally_cons, List.sum_cons, Nat.cast_add]
     exact ⟨valid, by omega, by unfold remainder at dist; linarith⟩
 
+theorem Requests.integer_lap {m : ℕ} (hs : Phase s) (run : Requests j s us a k f)
+    (len : us.sum = (m : ℚ)) : k = j+m ∧ f=s := by
+  obtain ⟨hf,count,bal⟩ := run.balance hs
+  rw [len] at bal
+  have total : ⌊s+(m:ℚ)⌋₊ = tally (a.map ordinary) :=
+    (Nat.floor_eq_iff (add_nonneg hs.1 (Nat.cast_nonneg m))).mpr ⟨by linarith [hf.1],by linarith [hf.2]⟩
+  have whole : ⌊s+(m:ℚ)⌋₊ = m :=
+    (Nat.floor_eq_iff (add_nonneg hs.1 (Nat.cast_nonneg m))).mpr ⟨by linarith [hs.1],by linarith [hs.2]⟩
+  rw [← total,whole] at count bal
+  exact ⟨count,by linarith⟩
+
 theorem legal_sum (h : Legal us) : 0 ≤ us.sum := List.sum_nonneg h
 
 theorem closing_sum (h : 0 ≤ U) : U + closing U = ⌈U⌉₊ := by

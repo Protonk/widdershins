@@ -31,6 +31,7 @@ sh scripts/build_view.sh
         Widdershins.HarmonicCells Widdershins.HarmonicHome Widdershins.HarmonicVisits \
         Widdershins.HarmonicWire Clients.Predetermined Widdershins.Closure Clients.Closure \
         Widdershins.Tiles Widdershins.Spokes Clients.Tiles \
+        Widdershins.ClosedHarmonic Widdershins.ClosedGrid Clients.ClosedHarmonic \
         Arithmetic.CarryClock Arithmetic.CarryCells
 )
 python3 scripts/check_links.py
