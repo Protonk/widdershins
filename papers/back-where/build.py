@@ -167,7 +167,7 @@ def beginning(p):
     )
     p.figure("excursions", 0.88, space=6)
     p.para(
-        "On either route the walker makes two moves and ends at station 0. The clock arms on departure, "
+        "Each route takes two moves, one out to the chosen station and one back to 0. The clock arms on departure, "
         "waits for a turn, and ticks once on return. Cover the walker's side of the picture. "
         "What could you say that would be right for both walks?",
         space=4,
@@ -244,8 +244,10 @@ def close(p):
     p.heading("Have you returned to your starting position?")
     p.para(
         "Yes. The schedule already tells Dido which instruction closes the walk. She can predict its reply. She has tallied <i>T</i> ticks, and the "
-        "whole trip gives <i>m</i>. Alice must deliver <i>m&nbsp;−&nbsp;T</i> more ticks and then say <i>done</i>. "
-        "Dido can append that word herself or remove it again."
+        "whole trip gives <i>m</i>. The closing reply is <i>m&nbsp;−&nbsp;T</i> more ticks followed by <i>done</i>. "
+        "Alice still sends the closing reply. Dido can write it in her record before she hears it. "
+        "She waits for Alice’s <i>done</i> before sending another credit. Two starts that sounded "
+        "alike before the close still sound alike afterward."
     )
     p.heading("Which position is it?")
     p.para(
@@ -313,8 +315,9 @@ def assembly(p):
     p.heading("Give the new vertex a reading")
     p.para(
         "Call its reading <i>h</i>. Start the outer rim at zero and add 6, 4, 2, wrapping at twelve. "
-        "The corner readings <i>p</i> are 0, 6, 10, then 0 again. The incoming spoke reading <i>a</i> "
-        "also adds the edge credit. At every corner <i>p&nbsp;−&nbsp;a</i> is therefore the same number. "
+        "The corner readings <i>p</i> are 0, 6, 10, then 0 again. As you spend each credit, advance "
+        "both the rim reading <i>p</i> and the hand reading <i>a</i> on the spoke by that amount. "
+        "At every corner <i>p&nbsp;−&nbsp;a</i> is therefore the same number. "
         "It is <i>h</i>, and every choice of <i>h</i> works. The covered wheel starts at "
         "<i>a = −h</i>, with all numbers taken around the dial."
     )
@@ -324,7 +327,7 @@ def assembly(p):
         "The report supplied its value."
     )
     p.para(
-        "Two triangles can share both marks on an outer edge and still have different centre readings. "
+        "Two triangles can share the rim readings at both ends of an outer edge and still have different centre readings. "
         "Now carry the spoke into the next triangle at a corner with the same rim mark <i>p</i>. "
         "Both triangles have the same hand reading <i>a</i> there. Each centre must read "
         "<i>h = p&nbsp;−&nbsp;a</i>, so the difference between the two centres is zero modulo twelve. "
@@ -340,8 +343,15 @@ def twelve(p):
         "Give request number <i>n</i> a credit of <i>1/n</i>. Stop at request <i>N</i>. "
         "If their sum is <i>H</i>, the gap from <i>H</i> to its ceiling has two uses. It is the "
         "start that makes request <i>N</i> finish home, and it closes the walk from every start. "
-        "Drop the opening unit. Its tick was certain, and its home bit reappears at the close. "
-        "Either record can be recovered from the other. For <i>N</i> = 1 only the zero credit remains."
+        "In the closed walk, drop the opening unit. Its tick was certain. Its home bit reappears at "
+        "the close because both instructions finish at the starting mark. Either record can be recovered "
+        "from the other."
+    )
+    p.para(
+        "Try <i>N</i> = 1 from 1/4. For the original unit Alice says <i>tick, done away</i>. "
+        "For the shortened walk’s zero credit she says only <i>done away</i>. From zero both replies "
+        "end in <i>done home</i>. On the ordinary port just leave off <i>home</i> or <i>away</i>.",
+        space=6,
     )
     p.para(
         "At <i>N</i> = 3 the shortened lap is <b>1/2, 1/3, 1/6</b>. Count in twelfths and it becomes "
@@ -385,7 +395,7 @@ def twelve(p):
 def at_the_sound(p):
     p.begin("At the sound", folio="6a")
     p.para(
-        "Dido asks for six on Alice's covered dial. No tick. Alice says <i>Away.</i> Dido asks for four.",
+        "Dido asks for six on Alice's covered dial. No tick. Alice says <i>Done, away.</i> Dido asks for four.",
         space=3,
     )
     p.para("<i>Tick.</i>", size=18, leading=22, space=7, ink=RUST)
@@ -405,7 +415,7 @@ def at_the_sound(p):
         space=7,
     )
     p.para(
-        "Let Alice finish the four. <i>Away.</i> Place both fingers again. The triangle finger goes "
+        "Let Alice spend what is left of the four. <i>Done, away.</i> Place both fingers again. The triangle finger goes "
         "straight to ten. The dial finger could be on one, two or three.",
         space=7,
     )
@@ -435,8 +445,10 @@ def around_the_seam(p):
     )
     p.para(
         "Trace one row to the right edge. Spending twelve brings you around the rim to the left "
-        "edge on the same row. Now hold a corner fixed. Move up one row. The hand reads one place "
-        "back. Cross the top edge at zero and continue from the bottom. Twelve changes bring you "
+        "edge on the same row. Alice keeps one <i>h</i> throughout the lap. Hold a corner fixed and "
+        "move <i>your finger</i> up one row. You are trying another setting Alice might have chosen "
+        "at the outset. Its hand reads one place back. Cross the top edge at zero and continue from "
+        "the bottom. Twelve changes bring you "
         "back to your first row.",
         space=6,
     )
@@ -457,8 +469,7 @@ def around_the_seam(p):
     p.para(
         "The dial gives twelve marked rows. Fill the surface by letting both readings vary through "
         "whole circles. In turns, (<i>p</i>, <i>h</i>) ∈ (<b>R</b>/<b>Z</b>)<super>2</super>, "
-        "<i>a = p&nbsp;−&nbsp;h</i> modulo one. Moving up tries another setting Alice might have chosen at the "
-        "outset. Alice keeps one <i>h</i> throughout the lap.",
+        "<i>a = p&nbsp;−&nbsp;h</i> modulo one.",
         space=7,
     )
     p.para(
@@ -523,8 +534,8 @@ def discovery(p):
     p.para(
         "One fixed lap has three cut settings. Two starts land exactly home on an interior "
         "corner, and zero lands home at the last corner. Between cuts the tick leg stays constant and all bits "
-        "are away. Two fixed laps share zero. At most five cut points and five gaps remain. Even "
-        "telling a point from its gap gives at most <b>ten</b> records for twelve settings.",
+        "are away. Two fixed laps share zero. Count each cut point and each gap that contains a "
+        "starting mark. At most five points and five occupied gaps give at most <b>ten</b> records for twelve settings.",
         space=2,
     )
     p.figure("cuts", 0.86, 0)
@@ -541,23 +552,36 @@ def game(p):
     p.begin("Read a covered dial", note="Play this page with a friend", folio=8)
     p.para(
         "<b>Alice</b>, set a pencil tip on one of the twelve marks behind a screen. You may use a "
-        "clock with twelve as zero. <b>Dido</b>, cover the decoder and take both cards.",
+        "clock with twelve as zero. <b>Dido</b>, take a pencil and cover the decoder below the rust line.",
         space=5,
     )
     p.figure("cards", space=5)
     p.para(
-        "<b>Play one edge at a time.</b> Dido reads its number. Alice advances that many marks clockwise. "
-        "Say <b>tick</b> each time you move from 11 to 0. At the end of every edge say <b>done, home</b> "
-        "if you are at zero, or <b>done, away</b> otherwise. Dido waits for done before reading the next edge.",
-        space=6,
+        "Dido reads one edge. Alice moves that many marks clockwise, saying <b>tick</b> as she crosses "
+        "from 11 to 0. At the end of the edge she says <b>done, home</b> if the hand is at zero, or "
+        "<b>done, away</b> otherwise. Dido waits for <i>done</i> before reading the next edge.",
+        space=5,
     )
     p.para(
-        "Finish all three edges of the first card. Write the leg number of its only tick and the home "
-        "or away answer <i>on that leg</i>. Leave Alice's dial in place. If that tick was on leg two, "
-        "start card two at the square marked EIGHT. Otherwise start at the dot marked TWO. Number the "
-        "legs afresh from the chosen corner. Finish the second lap and write its pair.",
-        space=9,
+        "<b>Dido</b>, when you hear <i>tick</i>, put a dot in the space for the current leg. When Alice "
+        "finishes that leg, add H for home or A for away. The four-credit edge on card one is leg 2.",
+        space=5,
     )
+    p.para(
+        "Finish lap one. If its middle space holds the dot, start card two at EIGHT. Otherwise start "
+        "at TWO. Leave Alice’s hand in place. Count from leg 1 at that corner and finish lap two.",
+        space=4,
+    )
+    label_width = 53
+    leg_width = (MEASURE - label_width) / 3
+    for i in range(3):
+        left = MARGIN + label_width + i * leg_width
+        p.text(left + leg_width / 2, p.y + 9, f"Leg {i + 1}", BOLD, 10, GREEN, "center")
+        for baseline in (p.y + 29, p.y + 51):
+            p.line(left + 11, baseline, left + leg_width - 11, baseline, GRAY, 0.7)
+    for label, offset in (("Lap one", 28), ("Lap two", 50)):
+        p.text(MARGIN, p.y + offset, label, BOLD, 10)
+    p.y += 62
     p.line(MARGIN, p.y, WIDTH - MARGIN, p.y, RUST, 1.1)
     p.heading("Uncover the decoder after the second lap")
     p.small(
@@ -615,6 +639,7 @@ def ways_back(p):
         space=13,
     )
     p.figure("loop-momentum", space=5)
+    p.small("To trace either drawing on the dial, start the hand at the value on CA, read modulo twelve.", 3)
     source = "Ellis and Zanderighi, Scalar one-loop integrals for QCD, §2.1, Fig. 1."
     p.text(WIDTH - MARGIN, p.y + 9, source, ITALIC, 9.5, GRAY, "right")
     source_width = p.c.stringWidth(source, ITALIC, 9.5)

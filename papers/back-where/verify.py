@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+from xml.etree import ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
@@ -38,6 +39,32 @@ def check_pause_diagrams(sound, join):
         "0 6 10 12 0 6 10 12 0 6 10 12"
     ]
     assert "Twelve going out. 0 / 12 Three coming back." in " ".join(join.split())
+
+
+def check_pencil_spaces(path):
+    sheet = ["-f", "10", "-l", "10"]
+    bbox = subprocess.check_output(["pdftotext", *sheet, "-bbox", str(path), "-"])
+    words = ET.fromstring(bbox).findall(".//{*}word")
+    columns = sorted(int(float(w.get("xMax"))) for w in words if w.text == "Leg")
+    rows = sorted(int(float(w.get("yMax"))) for w in words if w.text == "Lap")
+    assert len(columns) == 3 and len(rows) == 2 and rows[1] - rows[0] >= 20
+    # At 72 dpi one pixel is one PDF point. Look for six distinct pencil lines,
+    # each at least an inch wide, with blank writing room just above it.
+    data = subprocess.check_output(["pdftoppm", *sheet, "-singlefile", "-gray", "-r", "72", str(path)])
+    magic, dimensions, depth, pixels = data.split(b"\n", 3)
+    width, height = map(int, dimensions.split())
+    assert (magic, depth, len(pixels)) == (b"P5", b"255", width * height)
+
+    def strip(x, y):
+        start = y * width + x - 36
+        return pixels[start : start + 72]
+
+    for x in columns:
+        for row in rows:
+            lines = [y for y in range(row - 3, row + 4) if max(strip(x, y)) < 235]
+            assert lines and all(min(strip(x, y)) > 247 for y in range(lines[0] - 10, lines[0] - 2)), (
+                "missing ruled pencil space in the printed lap record"
+            )
 
 
 def check_coin_page(page):
@@ -116,6 +143,8 @@ def verify(path):
     assert "This idea came to me when I was doing something else. Adam (adam@adampunk.com)" in " ".join(
         pages[10].split()
     )
+    assert printed_rows(pages[9], "Leg 1 Leg 2 Leg 3", 2) == ["Lap one", "Lap two"]
+    check_pencil_spaces(path)
     check_pause_diagrams(pages[6], pages[7])
     check_coin_page(pages[11])
     if not re.search(r"phase 5/6\s+phase 0\s+phase 1/12", pages[1]):
@@ -156,7 +185,7 @@ def verify(path):
     check_ways_back(pages[10], decoded)
     print(
         "Twelve printed pages checked, including the two wheel balances, twelve trace rows, "
-        "the delivered-prefix diagrams, six departures, all 36 decoder cells, the report branches, "
+        "the delivered-prefix diagrams, six departures, six pencil spaces, all 36 decoder cells, the report branches, "
         "both momentum labellings and the coin square."
     )
 

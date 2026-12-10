@@ -7,7 +7,7 @@ from experiments.dial_pauses import FOUR, SEAM, SIX, TICK, delivered_positions
 
 
 def finger_marks():
-    f = Figure("A dial without a hand and a triangular rim marked in twelfths", 102)
+    f = Figure("A dial without a hand and a triangular rim marked in twelfths", 120)
     x, y, rad = 120, 51, 32
     f.dot((x, y), rad, WHITE, LIGHT)
     for k in range(12):
@@ -28,6 +28,8 @@ def finger_marks():
     f.arrow(center, interp(center, A, 0.91), GRAY, 0.95, 5)
     f.dot(center, 2.3, GRAY)
     f.text(center[0] + 6, center[1] + 2, "h", 10.5, GRAY, "start")
+    f.text(x, 116, "Dial hand", 11, INK)
+    f.text(center[0], 116, "Credit spent on the rim", 11, INK)
     return f
 
 

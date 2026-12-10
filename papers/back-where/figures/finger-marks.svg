@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="516" height="102" viewBox="0 0 516 102" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="120" viewBox="0 0 516 120" role="img">
   <title>A dial without a hand and a triangular rim marked in twelfths</title>
   <circle cx="120" cy="51" r="32" fill="#ffffff" stroke="#adbfba" stroke-width="1.6" />
   <circle cx="120" cy="19" r="2.4" fill="#ab4627" stroke="none" stroke-width="1.6" />
@@ -54,4 +54,6 @@
   <polygon points="385,20.6 387.3,25.6 382.7,25.6" fill="#4b605a" stroke="none" stroke-width="1" />
   <circle cx="385" cy="57" r="2.3" fill="#4b605a" stroke="none" stroke-width="1.6" />
   <text x="391" y="59" font-family="'Latin Modern Sans', sans-serif" font-size="10.5" fill="#4b605a" text-anchor="start" font-weight="normal">h</text>
+  <text x="120" y="116" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">Dial hand</text>
+  <text x="385" y="116" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">Credit spent on the rim</text>
 </svg>
