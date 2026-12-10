@@ -49,3 +49,7 @@ The *Back Where?* brief carries forward three questions. Can a receiver reconstr
 For the figure review, Adam Hyland's *Note on the Frequency of Leading Digits* (1 June 2026), §2, locates the seam at $0\equiv1$ after passing to a reading modulo one. In *Euclidean geometry in the asymptotic spectrum of tensors* (OpenAI, 24 November 2026), Figure 1 tracks which sites carry the same index. These prompted the checks that a row returns to itself and that the same centre label persists along its whole journey.
 
 R. Telgársky's *Topological games: on the 50th anniversary of the Banach–Mazur game* (1987), p. 251, describes Blackwell's designated stopping prefixes. We used that question to distinguish the unique delivered tick of each lap from its subsequent acknowledgement, including the zero-balance case. The exact prefix table is from the local executor. [Pausing the lap](notes/closed-diagrams.md#pausing-the-covered-lap-at-a-delivery)
+
+## The coin exercise
+
+The University of Cologne's *Quantum Field Theory III*, exercise sheet 10 (21 July 2016), problem 11, defines a loop product of edge signs. Parts (d) and (e) ask about configurations with equal products on every elementary square and a distinction detectable around the torus. The covered coin realizes one pair of such configurations on the paper's twelve-by-twelve grid. [Exercise sheet, pp. 1–2](https://www.thp.uni-koeln.de/~dbagrets/QFT3/Exercises/Blatt_10.pdf#page=1) · [Local construction](notes/closed-diagrams.md#a-coin-on-the-two-circles)
