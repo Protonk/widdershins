@@ -3,6 +3,7 @@ set -eu
 cd "$(dirname "$0")/.."
 python3 scripts/check_pins.py
 python3 -m unittest discover -s tests -v
+python3 papers/back-where/figures.py
 sh scripts/build_view.sh
 (
     cd .build/formal

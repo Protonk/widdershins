@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="201" viewBox="0 0 516 201" role="img">
+  <title>The fourth harmonic request, seen in the executor</title>
+  <rect x="2" y="0" width="164" height="201" fill="#e4efea" />
+  <text x="84" y="22" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Credit accepted</text>
+  <circle cx="84" cy="88" r="35" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <line x1="84" y1="57" x2="84" y2="53" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="99.5" y1="61.153" x2="101.5" y2="57.689" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="110.847" y1="72.5" x2="114.311" y2="70.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="115" y1="88" x2="119" y2="88" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="110.847" y1="103.5" x2="114.311" y2="105.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="99.5" y1="114.847" x2="101.5" y2="118.311" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="84" y1="119" x2="84" y2="123" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="68.5" y1="114.847" x2="66.5" y2="118.311" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="57.153" y1="103.5" x2="53.689" y2="105.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="53" y1="88" x2="49" y2="88" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="57.153" y1="72.5" x2="53.689" y2="70.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="68.5" y1="61.153" x2="66.5" y2="57.689" stroke="#4b605a" stroke-width="0.8" />
+  <text x="84" y="47" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">0</text>
+  <text x="84" y="139" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">1/2</text>
+  <line x1="84" y1="88" x2="58.019" y2="73" stroke="#ab4627" stroke-width="2.2" />
+  <polygon points="58.019,73 64.595,73.61 61.835,78.39" fill="#ab4627" stroke="none" stroke-width="1" />
+  <circle cx="84" cy="88" r="2.8" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <text x="84" y="164" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="normal">phase  5/6</text>
+  <text x="84" y="185" font-family="Helvetica" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">credit owed  1/4</text>
+  <rect x="176" y="0" width="164" height="201" fill="#f7e6d8" />
+  <text x="258" y="22" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Tick delivered</text>
+  <circle cx="258" cy="88" r="35" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <line x1="258" y1="57" x2="258" y2="53" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="273.5" y1="61.153" x2="275.5" y2="57.689" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="284.847" y1="72.5" x2="288.311" y2="70.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="289" y1="88" x2="293" y2="88" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="284.847" y1="103.5" x2="288.311" y2="105.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="273.5" y1="114.847" x2="275.5" y2="118.311" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="258" y1="119" x2="258" y2="123" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="242.5" y1="114.847" x2="240.5" y2="118.311" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="231.153" y1="103.5" x2="227.689" y2="105.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="227" y1="88" x2="223" y2="88" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="231.153" y1="72.5" x2="227.689" y2="70.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="242.5" y1="61.153" x2="240.5" y2="57.689" stroke="#4b605a" stroke-width="0.8" />
+  <text x="258" y="47" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">0</text>
+  <text x="258" y="139" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">1/2</text>
+  <line x1="258" y1="88" x2="258" y2="58" stroke="#ab4627" stroke-width="2.2" />
+  <polygon points="258,58 260.76,64 255.24,64" fill="#ab4627" stroke="none" stroke-width="1" />
+  <circle cx="258" cy="88" r="2.8" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <text x="258" y="164" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="normal">phase  0</text>
+  <text x="258" y="185" font-family="Helvetica" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">credit owed  1/12</text>
+  <rect x="350" y="0" width="164" height="201" fill="#e4efea" />
+  <text x="432" y="22" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Acknowledged</text>
+  <circle cx="432" cy="88" r="35" fill="#ffffff" stroke="#216457" stroke-width="1.6" />
+  <line x1="432" y1="57" x2="432" y2="53" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="447.5" y1="61.153" x2="449.5" y2="57.689" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="458.847" y1="72.5" x2="462.311" y2="70.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="463" y1="88" x2="467" y2="88" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="458.847" y1="103.5" x2="462.311" y2="105.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="447.5" y1="114.847" x2="449.5" y2="118.311" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="432" y1="119" x2="432" y2="123" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="416.5" y1="114.847" x2="414.5" y2="118.311" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="405.153" y1="103.5" x2="401.689" y2="105.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="401" y1="88" x2="397" y2="88" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="405.153" y1="72.5" x2="401.689" y2="70.5" stroke="#4b605a" stroke-width="0.8" />
+  <line x1="416.5" y1="61.153" x2="414.5" y2="57.689" stroke="#4b605a" stroke-width="0.8" />
+  <text x="432" y="47" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">0</text>
+  <text x="432" y="139" font-family="Helvetica" font-size="10" fill="#4b605a" text-anchor="middle" font-weight="normal">1/2</text>
+  <line x1="432" y1="88" x2="447" y2="62.019" stroke="#ab4627" stroke-width="2.2" />
+  <polygon points="447,62.019 446.39,68.595 441.61,65.835" fill="#ab4627" stroke="none" stroke-width="1" />
+  <circle cx="432" cy="88" r="2.8" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <text x="432" y="164" font-family="Helvetica" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="normal">phase  1/12</text>
+  <text x="432" y="185" font-family="Helvetica" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">credit owed  0</text>
+</svg>

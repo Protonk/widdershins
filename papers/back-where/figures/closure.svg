@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="140" viewBox="0 0 516 140" role="img">
+  <title>One closing credit crosses home and restores the starting phase</title>
+  <rect x="0" y="0" width="516" height="140" fill="#e4efea" />
+  <text x="14" y="23" font-family="Helvetica" font-size="10" fill="#216457" text-anchor="start" font-weight="bold">A PRIVATE REVEAL</text>
+  <line x1="34" y1="83" x2="34" y2="92" stroke="#192f2b" stroke-width="1.4" />
+  <line x1="66.667" y1="83" x2="66.667" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="99.333" y1="83" x2="99.333" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="132" y1="83" x2="132" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="164.667" y1="83" x2="164.667" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="197.333" y1="83" x2="197.333" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="230" y1="83" x2="230" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="262.667" y1="83" x2="262.667" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="295.333" y1="83" x2="295.333" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="328" y1="83" x2="328" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="360.667" y1="83" x2="360.667" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="393.333" y1="83" x2="393.333" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="426" y1="83" x2="426" y2="92" stroke="#192f2b" stroke-width="1.4" />
+  <line x1="458.667" y1="83" x2="458.667" y2="92" stroke="#adbfba" stroke-width="1.4" />
+  <line x1="34" y1="87" x2="458.667" y2="87" stroke="#4b605a" stroke-width="1" />
+  <line x1="66.667" y1="77" x2="393.333" y2="77" stroke="#216457" stroke-width="3" />
+  <polygon points="393.333,77 386.333,80.22 386.333,73.78" fill="#216457" stroke="none" stroke-width="1" />
+  <circle cx="66.667" cy="77" r="3" fill="#216457" stroke="none" stroke-width="1.6" />
+  <line x1="393.333" y1="77" x2="458.667" y2="77" stroke="#ab4627" stroke-width="3" />
+  <polygon points="458.667,77 451.667,80.22 451.667,73.78" fill="#ab4627" stroke="none" stroke-width="1" />
+  <circle cx="393.333" cy="77" r="3" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <circle cx="458.667" cy="77" r="3" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <text x="230" y="61" font-family="Helvetica" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">submitted 5/6</text>
+  <text x="426" y="49" font-family="Helvetica" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">close 1/6</text>
+  <text x="34" y="105" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">0</text>
+  <text x="66.667" y="123" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">1/12</text>
+  <text x="393.333" y="123" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">11/12</text>
+  <text x="426" y="105" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">1</text>
+  <text x="458.667" y="123" font-family="Helvetica" font-size="11" fill="#192f2b" text-anchor="middle" font-weight="normal">13/12</text>
+</svg>

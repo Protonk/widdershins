@@ -20,3 +20,22 @@ jobs:
           ./elan-init -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - run: ./scripts/check.sh
+
+  paper:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Rebuild the illustrated paper and read its printed tables
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y poppler-utils
+          fi
+          python3 -m venv "$RUNNER_TEMP/paper"
+          "$RUNNER_TEMP/paper/bin/pip" install -r papers/back-where/requirements.txt
+          python3 papers/back-where/figures.py
+          "$RUNNER_TEMP/paper/bin/python" papers/back-where/build.py --output "$RUNNER_TEMP/back-where.pdf"
+          cmp papers/back-where/back-where.pdf "$RUNNER_TEMP/back-where.pdf"
+          python3 papers/back-where/verify.py "$RUNNER_TEMP/back-where.pdf"

@@ -11,6 +11,8 @@ A walker leaves home, reverses at one of two stations, and comes back. You hear 
 
 You can count both moves and still owe opposite answers. Give the walker a latch that sets on visiting 2. If its value travels with the return tick, you can answer on receipt. The latch has to survive the trip home. [Run the excursions](experiments/reciprocal_returns.py) · [Read the checked impossibility proof](formal/Widdershins/Returns.lean)
 
+Play the continuation in [*Back Where?*](papers/back-where/back-where.pdf). Dido closes a walk without seeing the starting phase. Two triangular cards then let her name a covered dial setting and leave it exactly as she found it. Page eight has everything two players need. [Paper source and build](papers/back-where/README.md) · [Theorem guide](papers/back-where/theorem-to-paper.md)
+
 **What can a continuation make available that was not independently supplied—and what must remain recognizable for that new reference to support the next act?**
 
 We study an arithmetic procedure together with its observation, its clock, and its terminal predicate, written $\mathcal E=(P,O,K,\Phi)$. A reference has an owner, a construction and a permitted use. In a triangle circuit, a receiver given two labelled points in an oriented chart can locate all three local fixed points from the first measured segment. In a reflected equilateral pair, a receiver can have the centre in hand and still need a sighting to name the next vertex.
@@ -33,6 +35,7 @@ One predetermined continuation already forces indefinitely finer distinctions. G
 | What has finished at a tick, and what is still owed? | [Transferable wheel](experiments/request_wheel.py) · [Discarded-credit control](experiments/discarded_credit.py) | [Request boundaries](notes/ready-after-return.md#one-accepted-instruction) |
 | Which phase information serves the next grid request? | [Ordinary and exact-home receivers](experiments/phase_summaries.py) | [Reusable phase classification](notes/ready-after-return.md#which-phase-information-can-be-reused) |
 | Can one scheduled continuation distinguish every pair of initial phases? | [Harmonic observer and handoff emulator](experiments/predetermined_continuation.py) | [Finite records, stopping and eventual separation](notes/predetermined-continuation.md) |
+| Can Dido name a covered setting and restore it in two laps? | [All twelve plays and 3,025 fixed pairs](experiments/closed_diagrams.py) | [Closed walks, joined triangles and the decoder](notes/closed-diagrams.md) |
 | Does a returned station restore a second carried mark? | [Guard, next image and replacement](experiments/carried_mark.py) | [Geometric control](notes/ready-after-return.md#returning-a-station-and-reusing-a-mark) |
 
 ## Reproduce
@@ -46,7 +49,9 @@ python3 experiments/reciprocal_returns.py
 ./scripts/check.sh
 ```
 
-To reproduce the retained research branch, add `--branch ready-after-return` to the clone command. For an existing clone, initialize the source with `git submodule update --init upstream/landfall`. The check verifies the gitlink and dependency revisions, runs exact regressions, builds both Lean targets, replays the local modules and the two named upstream carry modules with `leanchecker`, and checks documentation links. Build products live under `.build/`. The submodule supplies source through local links and stays read-only. [Check command](scripts/check.sh) · [Build layout](scripts/build_view.sh)
+To reproduce the retained research branch, add `--branch ready-after-return` to the clone command. For an existing clone, initialize the source with `git submodule update --init upstream/landfall`. The check verifies the gitlink and dependency revisions, runs exact regressions, builds both Lean targets, replays the local modules and the two named upstream carry modules with `leanchecker`, and checks documentation links and vector masters against the traces. The paper job rebuilds the PDF and checks the printed decoder. [Paper reproduction](papers/back-where/README.md#build-from-the-checkout-root)
+
+Transient build products live under `.build/`. The submodule supplies source through local links and stays read-only. [Check command](scripts/check.sh) · [Build layout](scripts/build_view.sh)
 
 [Proof and experiment status](STATUS.md) identifies the kernel results, paper proofs and open constructions. [Source ledger](SOURCES.md) records the revisions, hypotheses and uses. [Contributor instructions](AGENTS.md) give the rules for extending an experiment.
 
