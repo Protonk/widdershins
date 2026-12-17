@@ -46,7 +46,7 @@ An edge belongs to the guest who can move along it. Put the arrowhead at the end
 
 Each of the six entries offers two choices. Of the sixty-four pairs of slips, just two keep the promise. The drawing gives the slips on the first sheet. Reverse all six arrows for the other pair. Try reversing just one. At one end of that edge you’ll have two guests who want the empty seat. At the other end you’ll have two who want to stay.
 
-Each time someone puts matters right, she gives the other guest the only objection.
+One bit settles all six entries. Try to find one entry you can alter.
 
 With four chairs we’d have eight approvals to cover twelve arrangements. With two chairs everyone would be content. I needed three chairs. I didn’t need the triangle.
 
@@ -187,3 +187,63 @@ Until B arrives Alice is reading AC. When she hears B, her old slip would send h
 For once the two guests can be content with the very same arrangement. Only Alice can tell they’ve managed it.
 
 *In one play Dido has already heard her last tick.*
+
+<!-- page -->
+
+# A letter still on the way
+
+It was no use telling Dido to wait a little longer. Let me give her something to wait *for*.
+
+Put Alice at A and Dido at C. At B put a turn in the road. The three places form a triangle. Alice sends two letters together, one straight to C, the other by B. Dido sends each straight back on arrival. The letters go at one constant speed, pass freely and lose no time at a turn. Neither guest knows the lengths.
+
+Did Alice wait longer between the two returns than she waited for the first? Only the two original letters count.
+
+![Both roads start at A. The green letter goes directly to C, back to A and out to C again. The rust letter goes from A through B to C.](figures/echo.svg)
+
+## Dido has two doors
+
+On getting the first letter back Alice sends it straight out again, just once. Dido can tell which road a letter comes by. Let her arm on the first arrival, ring on the next and disarm. Give her a separate stroke if the two doors open together.
+
+*Dido hears the straight door twice running. Where is the letter sent by B?*
+
+---
+
+It hasn’t reached Dido. She can already answer yes.
+
+The straight letter has made three crossings. The one by B has still to finish its outward journey. Give them both one more crossing home. The straight letter will have taken twice Alice’s first wait. The one by B will take longer still. If B’s letter reaches Dido second, the answer is no. A tie gives equal waits.
+
+Try sides 3, 4 and 6 at one length per tick. With the side of 3 between the guests Alice waits 6 and then 7. With the side of 4 she waits 8 and then 5. In both cases the circuit takes 13.
+
+Cover the doors. In either play Dido would hear three knocks. With arbitrary delays, even a letter coming by B could beat the very first arrival.
+
+Alice has no watch to set for the length of her first wait. She has the road she did her waiting on.
+
+<!-- page -->
+
+# Where can Dido leave her answer?
+
+Put the three chairs back in the room. We’ll use the slips of the second sheet, one answer in each space, at least one approval at every seating.
+
+Dido has a pencil. When her bell rings she is to fill in just one space on her slip. With Alice at A, she will accept B for a longer second wait and C for a shorter one. We’ll set ties aside.
+
+![Two rows of three spaces. Dido fills her answer to A. The other five entries are blank.](figures/reply.svg)
+
+*Fill in the other five spaces. You may take as long as you like.*
+
+---
+
+Give Dido B. She approves of AB. Alice must disapprove there. With Dido at B, Alice must therefore ask for C. This settles the next arrow. Follow the arrows round. Both slips read B, C, A. Give Dido C instead and both read C, A, B.
+
+Seat the guests at AB with bells disarmed. Neither may move yet. Dido fills her own slip and sends just the letter she wrote in the first space, B or C. Both know the promise. On receipt Alice can fill her own slip by the same reckoning. They need never show one another their slips.
+
+On reading B, Alice makes the first move. On reading C, she sends a knock to release Dido, who moves on its arrival. This knock rings neither bell. Play by the old rules from the first move. The first correction uses the answer. The next five bring both guests home with the answer still on the slips.
+
+## Change your answer
+
+Suppose the slips have been filled in. Can Dido now change the answer by altering her entry for A? Look again at AB and AC. One loses its only approval. The other has two.
+
+Either choice can be made first. To change it afterwards and keep the promise, they must change all six entries.
+
+Any one of the six spaces will do for the first entry.
+
+*Try saving it for last.*

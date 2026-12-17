@@ -222,11 +222,46 @@ def record():
     return f
 
 
+def echo():
+    f = Figure("Which letter reaches the second door first?", 139)
+    a, b, c = (48, 89), (210, 24), (461, 89)
+    f.arrow((62, 78), (194, 25), RUST, 1.9, 8)
+    f.arrow((226, 24), (449, 77), RUST, 1.9, 8)
+    for i, (p, q) in enumerate([(70, 440), (440, 70), (70, 440)]):
+        y = 80 + 13*i
+        f.arrow((p, y), (q, y), GREEN, 1.6, 8)
+    for pt, lab, col in [(a, "A", GREEN), (b, "B", RUST), (c, "C", GREEN)]:
+        f.dot(pt, 13, WHITE, col, 1.35)
+        f.text(pt[0], pt[1]+4, lab, 13, col, bold=True)
+    f.text(48, 128, "Alice", 13, GREEN, bold=True)
+    f.text(461, 128, "Dido", 13, GREEN, bold=True)
+    f.text(254, 128, "Out, back and out again", 12, GRAY)
+    return f
+
+
+def reply():
+    f = Figure("A choice of two answers and five empty spaces", 106)
+    for x, title, color, fill in [(0, "Alice", GREEN, PALE), (263, "Dido", RUST, PEACH)]:
+        f.rect(x, 0, 253, 102, fill)
+        f.text(x+14, 21, title, 14, color, "start", True)
+        f.line((x+14, 30), (x+240, 30), color, 0.75)
+        f.text(x+14, 53, "Other guest at", 12, INK, "start")
+        f.text(x+14, 81, "I accept", 12, INK, "start")
+        for i, seat in enumerate(CHAIRS):
+            u = x+131+47*i
+            f.text(u, 53, seat, 14, color, bold=True)
+            if x and i == 0:
+                f.text(u, 81, "B or C", 12, color, bold=True)
+            else:
+                f.line((u-13, 85), (u+13, 85), color, 0.9)
+    return f
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
-    for plate in (seats, slips, circuit, roads, join, receipt, visitor, arcs, concession, record):
+    for plate in (seats, slips, circuit, roads, join, receipt, visitor, arcs, concession, record, echo, reply):
         path = HERE / "figures" / (plate.__name__ + ".svg")
         data = plate().bytes()
         if args.write:
@@ -234,4 +269,4 @@ if __name__ == "__main__":
             path.write_bytes(data)
         elif path.read_bytes() != data:
             raise SystemExit("out of date: " + str(path))
-    print("Ten plates agree with their sources.")
+    print("Twelve plates agree with their sources.")

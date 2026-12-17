@@ -42,7 +42,7 @@ def check(path):
         for line in (HERE / "when-again.md").read_text().splitlines()
         if line.startswith("# ")
     ]
-    assert len(sheets) == len(titles) == 7
+    assert len(sheets) == len(titles) == 9
     for i, (lines, title) in enumerate(zip(sheets, titles), 1):
         assert lines[0] == title and lines[-1] == str(i)
     xml = check_output(["pdftotext", "-bbox", str(path), "-"])
@@ -54,14 +54,17 @@ def check(path):
     assert " ".join(t.seats for t in circuit[::2]) in sheets[2]
     last = seating.Table.open("CB", (seating.AMENDED, seating.FIRST))
     steps = list(seating.replay(last, 6))
-    assert " ".join(t.seats for t in steps[::2]) in sheets[-1]
-    assert "5 4 3 2 1 0" in sheets[-1]
+    assert " ".join(t.seats for t in steps[::2]) in sheets[6]
+    assert "5 4 3 2 1 0" in sheets[6]
     turns = [t.sender for t in steps[1::2]]
-    assert " ".join("I take" if i else "I hear" for i in turns) in sheets[-1]
-    assert " ".join("arm" if i else "ring" for i in turns) in sheets[-1]
+    assert " ".join("I take" if i else "I hear" for i in turns) in sheets[6]
+    assert " ".join("arm" if i else "ring" for i in turns) in sheets[6]
+    assert "Dido has two doors" in sheets[7]
+    assert "B or C" in " ".join(sheets[8])
+    assert "Try saving it for last." in sheets[8]
     fonts = check_output(["pdffonts", str(path)], text=True).splitlines()[2:]
     assert fonts and all(line.split()[-5] == "yes" for line in fonts)
-    print("Seven sheets, embedded fonts, both pairs of slips, circuit and final card checked.")
+    print("Nine sheets, embedded fonts, both pairs of slips, circuit and final card checked.")
 
 
 if __name__ == "__main__":

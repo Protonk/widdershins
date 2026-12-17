@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="139" viewBox="0 0 516 139" role="img">
+  <title>Which letter reaches the second door first?</title>
+  <line x1="62" y1="78" x2="194" y2="25" stroke="#ab4627" stroke-width="1.9" />
+  <polygon points="194,25 187.947,31.396 185.205,24.566" fill="#ab4627" stroke="none" stroke-width="1" />
+  <line x1="226" y1="24" x2="449" y2="77" stroke="#ab4627" stroke-width="1.9" />
+  <polygon points="449,77 440.366,78.73 442.068,71.57" fill="#ab4627" stroke="none" stroke-width="1" />
+  <line x1="70" y1="80" x2="440" y2="80" stroke="#216457" stroke-width="1.6" />
+  <polygon points="440,80 432,83.68 432,76.32" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="440" y1="93" x2="70" y2="93" stroke="#216457" stroke-width="1.6" />
+  <polygon points="70,93 78,89.32 78,96.68" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="70" y1="106" x2="440" y2="106" stroke="#216457" stroke-width="1.6" />
+  <polygon points="440,106 432,109.68 432,102.32" fill="#216457" stroke="none" stroke-width="1" />
+  <ellipse cx="48" cy="89" rx="13" ry="13" fill="#ffffff" stroke="#216457" stroke-width="1.35" />
+  <text x="48" y="93" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="210" cy="24" rx="13" ry="13" fill="#ffffff" stroke="#ab4627" stroke-width="1.35" />
+  <text x="210" y="28" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ab4627" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="461" cy="89" rx="13" ry="13" fill="#ffffff" stroke="#216457" stroke-width="1.35" />
+  <text x="461" y="93" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">C</text>
+  <text x="48" y="128" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">Alice</text>
+  <text x="461" y="128" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">Dido</text>
+  <text x="254" y="128" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#4b605a" text-anchor="middle" font-weight="normal">Out, back and out again</text>
+</svg>

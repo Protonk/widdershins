@@ -1,8 +1,8 @@
 # When, Again?
 
-[Read the seven sheets](when-again.pdf) · [Markdown](when-again.md) · [What the readers tried](reading.md)
+[Read the nine sheets](when-again.pdf) · [Markdown](when-again.md) · [What the readers tried](reading.md)
 
-Print at actual size on US Letter or fit to A4. A finger on each row will do for the third sheet. On the last, cover the answer below the question and write five letters. The game starts on the first sheet and assumes no earlier reading.
+Print at actual size on US Letter or fit to A4. A finger on each row will do for the third sheet. On the seventh, cover the answer below the question and write five letters. The game starts on the first sheet and assumes no earlier reading.
 
 ## Play from the checkout root
 
@@ -20,6 +20,8 @@ python3 -m unittest discover -s tests -p test_seating.py -v
 
 Run [the full check](../../scripts/check.sh) with the pinned submodule initialized to build and replay the proofs. [Repository instructions](../../README.md#reproduce)
 
+* **Sheets 8–9.** A common propagation rule and an extra traversal allow Dido to compare two waits. The letter she sends to the table determines a pair of slips. [What a door supplies](../../notes/two-doors.md) gives the argument, the original return experiment and the equal-arrival case. Run `python3 experiments/two_doors.py` for 13,515 ordered integer triangles. [Tests](../../tests/test_two_doors.py) include a tie and arrivals separated by three units in the fiftieth decimal place.
+
 ## Print from the checkout root
 
 Use Python 3.11 or 3.12 and Poppler. The two papers share a typesetter, Latin Modern fonts and pinned packages.
@@ -33,4 +35,4 @@ cmp papers/when-again/when-again.pdf .build/when-again.pdf
 python3 papers/when-again/verify.py .build/when-again.pdf
 ```
 
-Edit the [manuscript](when-again.md) and [figure source](draw.py). Use `--write` with the latter to renew the ten SVGs. Run [the typesetter](print_paper.py) without `--output` to update the reading copy. The [print check](verify.py) reads the PDF back, including the position of the blank answer, both runs of seats and the instructions on the five writing spaces. [Font provenance](../back-where/fonts/README.md)
+Edit the [manuscript](when-again.md) and [figure source](draw.py). Use `--write` with the latter to renew the twelve SVGs. Run [the typesetter](print_paper.py) without `--output` to update the reading copy. The [print check](verify.py) reads the PDF back, including the position of the blank answer, both runs of seats and the instructions on the five writing spaces. [Font provenance](../back-where/fonts/README.md)

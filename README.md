@@ -13,7 +13,7 @@ You can count both moves and still owe opposite answers. Give the walker a latch
 
 Play the continuation in [*Back Where?*](papers/back-where/back-where.pdf). Dido closes a walk without seeing the starting phase. Put one finger on the dial and another on the triangle when the tick sounds. Two triangular cards then let her name the covered setting and leave it exactly as she found it. Sheet 8 has everything two players need. Sheet 8a follows one free label around a Feynman triangle. The optional game on sheet 9 adds a hidden coin. [Paper source and build](papers/back-where/README.md) · [Theorem guide](papers/back-where/theorem-to-paper.md)
 
-In [*When, Again?*](papers/when-again/when-again.pdf) two guests try to put a seating plan right. Every arrangement already earns the highest possible score. Keep a finger on the guest who approves. [Read in Markdown](papers/when-again/when-again.md) · [Play and check](papers/when-again/README.md)
+In [*When, Again?*](papers/when-again/when-again.pdf) two guests try to put a seating plan right. Every arrangement already earns the highest possible score. Keep a finger on the guest who approves. On sheets 8 and 9 a guest can compare two waits before the last letter arrives, then write the answer into the seating plan. [Read in Markdown](papers/when-again/when-again.md) · [Play and check](papers/when-again/README.md)
 
 **What can a continuation make available that was not independently supplied—and what must remain recognizable for that new reference to support the next act?**
 
