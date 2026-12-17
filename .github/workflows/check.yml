@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Rebuild the illustrated paper and read its printed tables
+      - name: Rebuild both illustrated papers and check their printed tables
         run: |
           if ! command -v pdftotext >/dev/null; then
             sudo apt-get update
@@ -40,3 +40,7 @@ jobs:
           cmp papers/back-where/back-where.pdf "$RUNNER_TEMP/back-where.pdf"
           python3 papers/back-where/verify.py "$RUNNER_TEMP/back-where.pdf"
           "$RUNNER_TEMP/paper/bin/python" papers/back-where/test_print.py
+          python3 papers/when-again/draw.py
+          "$RUNNER_TEMP/paper/bin/python" papers/when-again/print_paper.py --output "$RUNNER_TEMP/when-again.pdf"
+          cmp papers/when-again/when-again.pdf "$RUNNER_TEMP/when-again.pdf"
+          python3 papers/when-again/verify.py "$RUNNER_TEMP/when-again.pdf"

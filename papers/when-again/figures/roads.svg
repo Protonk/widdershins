@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="150" viewBox="0 0 516 150" role="img">
+  <title>Three swings between two straight roads</title>
+  <text x="4" y="110" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="start" font-weight="bold">Alice</text>
+  <line x1="79" y1="106" x2="164" y2="106" stroke="#216457" stroke-width="1.4" />
+  <polygon points="164,106 157,109.22 157,102.78" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="193" y1="106" x2="278" y2="106" stroke="#216457" stroke-width="1.4" />
+  <polygon points="278,106 271,109.22 271,102.78" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="307" y1="106" x2="392" y2="106" stroke="#216457" stroke-width="1.4" />
+  <polygon points="392,106 385,109.22 385,102.78" fill="#216457" stroke="none" stroke-width="1" />
+  <text x="4" y="46" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ab4627" text-anchor="start" font-weight="bold">Dido</text>
+  <line x1="136" y1="42" x2="221" y2="42" stroke="#ab4627" stroke-width="1.4" />
+  <polygon points="221,42 214,45.22 214,38.78" fill="#ab4627" stroke="none" stroke-width="1" />
+  <line x1="250" y1="42" x2="335" y2="42" stroke="#ab4627" stroke-width="1.4" />
+  <polygon points="335,42 328,45.22 328,38.78" fill="#ab4627" stroke="none" stroke-width="1" />
+  <line x1="364" y1="42" x2="449" y2="42" stroke="#ab4627" stroke-width="1.4" />
+  <polygon points="449,42 442,45.22 442,38.78" fill="#ab4627" stroke="none" stroke-width="1" />
+  <line x1="75.83" y1="93.84" x2="111.17" y2="54.16" stroke="#192f2b" stroke-width="1.6" />
+  <polygon points="111.17,54.16 108.919,61.529 104.11,57.246" fill="#192f2b" stroke="none" stroke-width="1" />
+  <rect x="81.5" y="66" width="24" height="16" fill="#ffffff" />
+  <text x="93.5" y="78" font-family="'Latin Modern Sans', sans-serif" font-size="11.8" fill="#192f2b" text-anchor="middle" font-weight="bold">AB</text>
+  <line x1="168.17" y1="93.84" x2="132.83" y2="54.16" stroke="#192f2b" stroke-width="1.6" />
+  <polygon points="132.83,54.16 139.89,57.246 135.081,61.529" fill="#192f2b" stroke="none" stroke-width="1" />
+  <rect x="138.5" y="66" width="24" height="16" fill="#ffffff" />
+  <text x="150.5" y="78" font-family="'Latin Modern Sans', sans-serif" font-size="11.8" fill="#192f2b" text-anchor="middle" font-weight="bold">CB</text>
+  <line x1="189.83" y1="93.84" x2="225.17" y2="54.16" stroke="#192f2b" stroke-width="1.6" />
+  <polygon points="225.17,54.16 222.919,61.529 218.11,57.246" fill="#192f2b" stroke="none" stroke-width="1" />
+  <rect x="195.5" y="66" width="24" height="16" fill="#ffffff" />
+  <text x="207.5" y="78" font-family="'Latin Modern Sans', sans-serif" font-size="11.8" fill="#192f2b" text-anchor="middle" font-weight="bold">CA</text>
+  <line x1="282.17" y1="93.84" x2="246.83" y2="54.16" stroke="#192f2b" stroke-width="1.6" />
+  <polygon points="246.83,54.16 253.89,57.246 249.081,61.529" fill="#192f2b" stroke="none" stroke-width="1" />
+  <rect x="252.5" y="66" width="24" height="16" fill="#ffffff" />
+  <text x="264.5" y="78" font-family="'Latin Modern Sans', sans-serif" font-size="11.8" fill="#192f2b" text-anchor="middle" font-weight="bold">BA</text>
+  <line x1="303.83" y1="93.84" x2="339.17" y2="54.16" stroke="#192f2b" stroke-width="1.6" />
+  <polygon points="339.17,54.16 336.919,61.529 332.11,57.246" fill="#192f2b" stroke="none" stroke-width="1" />
+  <rect x="309.5" y="66" width="24" height="16" fill="#ffffff" />
+  <text x="321.5" y="78" font-family="'Latin Modern Sans', sans-serif" font-size="11.8" fill="#192f2b" text-anchor="middle" font-weight="bold">BC</text>
+  <line x1="396.17" y1="93.84" x2="360.83" y2="54.16" stroke="#192f2b" stroke-width="1.6" />
+  <polygon points="360.83,54.16 367.89,57.246 363.081,61.529" fill="#192f2b" stroke="none" stroke-width="1" />
+  <rect x="366.5" y="66" width="24" height="16" fill="#ffffff" />
+  <text x="378.5" y="78" font-family="'Latin Modern Sans', sans-serif" font-size="11.8" fill="#192f2b" text-anchor="middle" font-weight="bold">AC</text>
+  <line x1="417.83" y1="93.84" x2="453.17" y2="54.16" stroke="#192f2b" stroke-width="1.6" />
+  <polygon points="453.17,54.16 450.919,61.529 446.11,57.246" fill="#192f2b" stroke="none" stroke-width="1" />
+  <rect x="423.5" y="66" width="24" height="16" fill="#ffffff" />
+  <text x="435.5" y="78" font-family="'Latin Modern Sans', sans-serif" font-size="11.8" fill="#192f2b" text-anchor="middle" font-weight="bold">AB</text>
+  <ellipse cx="65" cy="106" rx="11" ry="11" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="65" y="110" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="111" y="31" width="22" height="22" fill="#ab4627" />
+  <text x="122" y="46" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="179" cy="106" rx="11" ry="11" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="179" y="110" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <rect x="225" y="31" width="22" height="22" fill="#ab4627" />
+  <text x="236" y="46" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="293" cy="106" rx="11" ry="11" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="293" y="110" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+  <rect x="339" y="31" width="22" height="22" fill="#ab4627" />
+  <text x="350" y="46" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="407" cy="106" rx="11" ry="11" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="407" y="110" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="453" y="31" width="22" height="22" fill="#ab4627" />
+  <text x="464" y="46" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+  <text x="293" y="15" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ab4627" text-anchor="middle" font-weight="normal">B to A to C to B</text>
+  <text x="236" y="141" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#216457" text-anchor="middle" font-weight="normal">A to C to B to A</text>
+</svg>

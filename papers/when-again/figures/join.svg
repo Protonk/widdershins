@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="173" viewBox="0 0 516 173" role="img">
+  <title>Two translations on the station plan</title>
+  <polygon points="151,148 310,117 310,55 151,86" fill="#e4efea" stroke="none" stroke-width="1" />
+  <line x1="45" y1="148" x2="98" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="45" y1="148" x2="151" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="45" y1="86" x2="98" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="45" y1="86" x2="98" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="45" y1="86" x2="151" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="45" y1="24" x2="98" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="45" y1="24" x2="151" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="98" y1="117" x2="151" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="98" y1="117" x2="151" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="98" y1="117" x2="204" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="98" y1="55" x2="151" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="98" y1="55" x2="151" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="98" y1="55" x2="204" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="148" x2="204" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="148" x2="257" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="86" x2="204" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="86" x2="204" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="86" x2="257" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="24" x2="204" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="24" x2="257" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="204" y1="117" x2="257" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="204" y1="117" x2="257" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="204" y1="117" x2="310" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="204" y1="55" x2="257" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="204" y1="55" x2="257" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="204" y1="55" x2="310" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="257" y1="148" x2="310" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="257" y1="148" x2="363" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="257" y1="86" x2="310" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="257" y1="86" x2="310" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="257" y1="86" x2="363" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="257" y1="24" x2="310" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="257" y1="24" x2="363" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="310" y1="117" x2="363" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="310" y1="117" x2="363" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="310" y1="117" x2="416" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="310" y1="55" x2="363" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="310" y1="55" x2="363" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="310" y1="55" x2="416" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="363" y1="148" x2="416" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="363" y1="148" x2="469" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="363" y1="86" x2="416" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="363" y1="86" x2="416" y2="117" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="363" y1="86" x2="469" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="363" y1="24" x2="416" y2="55" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="363" y1="24" x2="469" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="416" y1="117" x2="469" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="416" y1="117" x2="469" y2="148" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="416" y1="55" x2="469" y2="24" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="416" y1="55" x2="469" y2="86" stroke="#adbfba" stroke-width="0.91" />
+  <line x1="151" y1="148" x2="310" y2="117" stroke="#ab4627" stroke-width="2.1" />
+  <line x1="211.42" y1="136.22" x2="244.81" y2="129.71" stroke="#ab4627" stroke-width="2.1" />
+  <polygon points="244.81,129.71 237.662,134.853 236.254,127.629" fill="#ab4627" stroke="none" stroke-width="1" />
+  <line x1="310" y1="117" x2="310" y2="55" stroke="#216457" stroke-width="2.1" />
+  <line x1="310" y1="93.44" x2="310" y2="80.42" stroke="#216457" stroke-width="2.1" />
+  <polygon points="310,80.42 313.68,88.42 306.32,88.42" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="151" y1="86" x2="310" y2="55" stroke="#ab4627" stroke-width="2.1" />
+  <line x1="211.42" y1="74.22" x2="244.81" y2="67.71" stroke="#ab4627" stroke-width="2.1" />
+  <polygon points="244.81,67.71 237.662,72.853 236.254,65.629" fill="#ab4627" stroke="none" stroke-width="1" />
+  <line x1="151" y1="148" x2="151" y2="86" stroke="#216457" stroke-width="2.1" />
+  <line x1="151" y1="124.44" x2="151" y2="111.42" stroke="#216457" stroke-width="2.1" />
+  <polygon points="151,111.42 154.68,119.42 147.32,119.42" fill="#216457" stroke="none" stroke-width="1" />
+  <line x1="151" y1="86" x2="57" y2="86" stroke="#192f2b" stroke-width="1.75" />
+  <polygon points="57,86 64,82.78 64,89.22" fill="#192f2b" stroke="none" stroke-width="1" />
+  <line x1="151" y1="86" x2="193.642" y2="61.059" stroke="#192f2b" stroke-width="1.75" />
+  <polygon points="193.642,61.059 189.225,67.372 185.974,61.813" fill="#192f2b" stroke="none" stroke-width="1" />
+  <line x1="151" y1="86" x2="193.642" y2="110.941" stroke="#192f2b" stroke-width="1.75" />
+  <polygon points="193.642,110.941 185.974,110.187 189.225,104.628" fill="#192f2b" stroke="none" stroke-width="1" />
+  <ellipse cx="45" cy="148" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="45" y="152" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="45" cy="86" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="45" y="90" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="45" cy="24" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="45" y="28" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="98" cy="117" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="98" y="121" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="98" cy="55" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="98" y="59" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="151" cy="148" rx="9" ry="9" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="151" y="152" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="151" cy="86" rx="9" ry="9" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="151" y="90" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="151" cy="24" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="151" y="28" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="204" cy="117" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="204" y="121" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="204" cy="55" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="204" y="59" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="257" cy="148" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="257" y="152" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="257" cy="86" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="257" y="90" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="257" cy="24" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="257" y="28" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="310" cy="117" rx="9" ry="9" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="310" y="121" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="310" cy="55" rx="9" ry="9" fill="#192f2b" stroke="none" stroke-width="1.6" />
+  <text x="310" y="59" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="363" cy="148" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="363" y="152" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="363" cy="86" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="363" y="90" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="363" cy="24" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="363" y="28" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="416" cy="117" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="416" y="121" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="416" cy="55" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="416" y="59" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="469" cy="148" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="469" y="152" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="469" cy="86" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="469" y="90" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
+  <ellipse cx="469" cy="24" rx="9" ry="9" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <text x="469" y="28" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#192f2b" text-anchor="middle" font-weight="bold">C</text>
+</svg>

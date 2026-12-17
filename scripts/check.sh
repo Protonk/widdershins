@@ -4,6 +4,7 @@ cd "$(dirname "$0")/.."
 python3 scripts/check_pins.py
 python3 -m unittest discover -s tests -v
 python3 papers/back-where/figures.py
+python3 papers/when-again/draw.py
 sh scripts/build_view.sh
 (
     cd .build/formal
@@ -27,9 +28,9 @@ sh scripts/build_view.sh
     lake --wfail build Widdershins Clients
     # Each replay gets its own process so large imported environments are released.
     lake env sh -ec 'for module do leanchecker -v "$module"; done' sh \
-        Widdershins.Observation Widdershins.Returns Widdershins.Landfall \
+        Widdershins.Observation Widdershins.Returns Widdershins.Seating Widdershins.Landfall \
         Widdershins.Wheel Widdershins.Completion Widdershins.Grid Widdershins.Home Widdershins.CarriedMark \
-        Clients.Observation Clients.Carry Clients.Wheel Clients.Grid Clients.Home Clients.CarriedMark \
+        Clients.Observation Clients.Seating Clients.Carry Clients.Wheel Clients.Grid Clients.Home Clients.CarriedMark \
         Widdershins.CreditSession Widdershins.HarmonicSession Widdershins.ReciprocalBlock \
         Widdershins.HarmonicCells Widdershins.HarmonicHome Widdershins.HarmonicVisits \
         Widdershins.HarmonicWire Clients.Predetermined Widdershins.Closure Clients.Closure \

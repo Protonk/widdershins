@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="236" viewBox="0 0 516 236" role="img">
+  <title>One approved end of every edge</title>
+  <line x1="64.981" y1="101.693" x2="142.019" y2="49.307" stroke="#216457" stroke-width="1.9" />
+  <polygon points="142.019,49.307 137.473,56.849 133.334,50.762" fill="#216457" stroke="none" stroke-width="1" />
+  <text x="85.5" y="65.5" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Alice</text>
+  <line x1="195" y1="33" x2="321" y2="33" stroke="#ab4627" stroke-width="1.9" />
+  <polygon points="321,33 313,36.68 313,29.32" fill="#ab4627" stroke="none" stroke-width="1" />
+  <text x="258" y="23" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">Dido</text>
+  <line x1="373.981" y1="49.307" x2="451.019" y2="101.693" stroke="#216457" stroke-width="1.9" />
+  <polygon points="451.019,101.693 442.334,100.238 446.473,94.151" fill="#216457" stroke="none" stroke-width="1" />
+  <text x="430.5" y="65.5" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Alice</text>
+  <line x1="451.019" y1="134.307" x2="373.981" y2="186.693" stroke="#ab4627" stroke-width="1.9" />
+  <polygon points="373.981,186.693 378.527,179.151 382.666,185.238" fill="#ab4627" stroke="none" stroke-width="1" />
+  <text x="430.5" y="178.5" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">Dido</text>
+  <line x1="321" y1="203" x2="195" y2="203" stroke="#216457" stroke-width="1.9" />
+  <polygon points="195,203 203,199.32 203,206.68" fill="#216457" stroke="none" stroke-width="1" />
+  <text x="258" y="221" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">Alice</text>
+  <line x1="142.019" y1="186.693" x2="64.981" y2="134.307" stroke="#ab4627" stroke-width="1.9" />
+  <polygon points="64.981,134.307 73.666,135.762 69.527,141.849" fill="#ab4627" stroke="none" stroke-width="1" />
+  <text x="85.5" y="178.5" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">Dido</text>
+  <ellipse cx="41" cy="118" rx="22" ry="22" fill="#e4efea" stroke="#216457" stroke-width="1" />
+  <text x="41" y="123" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">AB</text>
+  <ellipse cx="166" cy="33" rx="22" ry="22" fill="#e4efea" stroke="#216457" stroke-width="1" />
+  <text x="166" y="38" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">CB</text>
+  <ellipse cx="350" cy="33" rx="22" ry="22" fill="#e4efea" stroke="#216457" stroke-width="1" />
+  <text x="350" y="38" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">CA</text>
+  <ellipse cx="475" cy="118" rx="22" ry="22" fill="#e4efea" stroke="#216457" stroke-width="1" />
+  <text x="475" y="123" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">BA</text>
+  <ellipse cx="350" cy="203" rx="22" ry="22" fill="#e4efea" stroke="#216457" stroke-width="1" />
+  <text x="350" y="208" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">BC</text>
+  <ellipse cx="166" cy="203" rx="22" ry="22" fill="#e4efea" stroke="#216457" stroke-width="1" />
+  <text x="166" y="208" font-family="'Latin Modern Sans', sans-serif" font-size="15" fill="#192f2b" text-anchor="middle" font-weight="bold">AC</text>
+  <text x="258" y="112" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#4b605a" text-anchor="middle" font-weight="normal">The arrow names the guest</text>
+  <text x="258" y="130" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#4b605a" text-anchor="middle" font-weight="normal">who gets her way.</text>
+</svg>

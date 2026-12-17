@@ -13,6 +13,8 @@ You can count both moves and still owe opposite answers. Give the walker a latch
 
 Play the continuation in [*Back Where?*](papers/back-where/back-where.pdf). Dido closes a walk without seeing the starting phase. Put one finger on the dial and another on the triangle when the tick sounds. Two triangular cards then let her name the covered setting and leave it exactly as she found it. Sheet 8 has everything two players need. Sheet 8a follows one free label around a Feynman triangle. The optional game on sheet 9 adds a hidden coin. [Paper source and build](papers/back-where/README.md) · [Theorem guide](papers/back-where/theorem-to-paper.md)
 
+In [*When, Again?*](papers/when-again/when-again.pdf) two guests try to put a seating plan right. Every arrangement already earns the highest possible score. Keep a finger on the guest who approves. [Read in Markdown](papers/when-again/when-again.md) · [Play and check](papers/when-again/README.md)
+
 **What can a continuation make available that was not independently supplied—and what must remain recognizable for that new reference to support the next act?**
 
 We study an arithmetic procedure together with its observation, its clock, and its terminal predicate, written $\mathcal E=(P,O,K,\Phi)$. A reference has an owner, a construction and a permitted use. In a triangle circuit, a receiver given two labelled points in an oriented chart can locate all three local fixed points from the first measured segment. In a reflected equilateral pair, a receiver can have the centre in hand and still need a sighting to name the next vertex.
@@ -27,6 +29,7 @@ One predetermined continuation already forces indefinitely finer distinctions. G
 
 | Question | Executable | Argument |
 | --- | --- | --- |
+| Can Dido predict the letter and still need a knock? | [Slips, bells and strokes](experiments/seating.py) | [Six arrangements](formal/Widdershins/Seating.lean) · [Reader trials](papers/when-again/reading.md) |
 | Did the returning walker visit 2? | [Two excursions](experiments/reciprocal_returns.py) | [Reports and latches](notes/clocks-and-references.md#two-excursions) |
 | Where are the local fixed points? Which label comes next after reflection? | [Exact triangle comparisons](experiments/triangle_continuation.py) | [Point construction and planar control](notes/three-point-construction.md) |
 | What does one halt signal tell a listener? | [Doubling loop](experiments/affine_halt.py) | [Affine traces and their domains](notes/affine-and-logarithmic.md#the-doubling-loop) |

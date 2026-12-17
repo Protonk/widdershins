@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="210" viewBox="0 0 516 210" role="img">
+  <title>The two end contacts and a common arc</title>
+  <text x="87" y="16" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Alice behind</text>
+  <ellipse cx="87" cy="106" rx="65" ry="65" fill="none" stroke="#adbfba" stroke-width="0.9" />
+  <line x1="87" y1="44" x2="87" y2="38" stroke="#4b605a" stroke-width="1" />
+  <line x1="130.841" y1="62.159" x2="135.083" y2="57.917" stroke="#4b605a" stroke-width="1" />
+  <line x1="149" y1="106" x2="155" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="130.841" y1="149.841" x2="135.083" y2="154.083" stroke="#4b605a" stroke-width="1" />
+  <line x1="87" y1="168" x2="87" y2="174" stroke="#4b605a" stroke-width="1" />
+  <line x1="43.159" y1="149.841" x2="38.917" y2="154.083" stroke="#4b605a" stroke-width="1" />
+  <line x1="25" y1="106" x2="19" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="43.159" y1="62.159" x2="38.917" y2="57.917" stroke="#4b605a" stroke-width="1" />
+  <path d="M 41.038059222874416 60.03805922287441 A 65 65 0 0 1 87.0 41.0" fill="none" stroke="#216457" stroke-width="5" />
+  <ellipse cx="41.038" cy="60.038" rx="4.1" ry="4.1" fill="#216457" stroke="none" stroke-width="1.6" />
+  <ellipse cx="87" cy="41" rx="2.6" ry="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.3" />
+  <ellipse cx="87" cy="106" rx="50" ry="50" fill="none" stroke="#adbfba" stroke-width="0.9" />
+  <line x1="87" y1="59" x2="87" y2="53" stroke="#4b605a" stroke-width="1" />
+  <line x1="120.234" y1="72.766" x2="124.477" y2="68.523" stroke="#4b605a" stroke-width="1" />
+  <line x1="134" y1="106" x2="140" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="120.234" y1="139.234" x2="124.477" y2="143.477" stroke="#4b605a" stroke-width="1" />
+  <line x1="87" y1="153" x2="87" y2="159" stroke="#4b605a" stroke-width="1" />
+  <line x1="53.766" y1="139.234" x2="49.523" y2="143.477" stroke="#4b605a" stroke-width="1" />
+  <line x1="40" y1="106" x2="34" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="53.766" y1="72.766" x2="49.523" y2="68.523" stroke="#4b605a" stroke-width="1" />
+  <path d="M 87.0 56.0 A 50 50 0 0 1 122.35533905932738 70.64466094067262" fill="none" stroke="#ab4627" stroke-width="5" />
+  <ellipse cx="87" cy="56" rx="4.1" ry="4.1" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <ellipse cx="122.355" cy="70.645" rx="2.6" ry="2.6" fill="#ffffff" stroke="#ab4627" stroke-width="1.3" />
+  <line x1="87" y1="65" x2="87" y2="32" stroke="#192f2b" stroke-width="1.1" />
+  <text x="87" y="112" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">1 setting</text>
+  <text x="258" y="16" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Even</text>
+  <ellipse cx="258" cy="106" rx="65" ry="65" fill="none" stroke="#adbfba" stroke-width="0.9" />
+  <line x1="258" y1="44" x2="258" y2="38" stroke="#4b605a" stroke-width="1" />
+  <line x1="301.841" y1="62.159" x2="306.083" y2="57.917" stroke="#4b605a" stroke-width="1" />
+  <line x1="320" y1="106" x2="326" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="301.841" y1="149.841" x2="306.083" y2="154.083" stroke="#4b605a" stroke-width="1" />
+  <line x1="258" y1="168" x2="258" y2="174" stroke="#4b605a" stroke-width="1" />
+  <line x1="214.159" y1="149.841" x2="209.917" y2="154.083" stroke="#4b605a" stroke-width="1" />
+  <line x1="196" y1="106" x2="190" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="214.159" y1="62.159" x2="209.917" y2="57.917" stroke="#4b605a" stroke-width="1" />
+  <path d="M 258.0 41.0 A 65 65 0 0 1 303.96194077712556 60.03805922287441" fill="none" stroke="#216457" stroke-width="5" />
+  <ellipse cx="258" cy="41" rx="4.1" ry="4.1" fill="#216457" stroke="none" stroke-width="1.6" />
+  <ellipse cx="303.962" cy="60.038" rx="2.6" ry="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.3" />
+  <ellipse cx="258" cy="106" rx="50" ry="50" fill="none" stroke="#adbfba" stroke-width="0.9" />
+  <line x1="258" y1="59" x2="258" y2="53" stroke="#4b605a" stroke-width="1" />
+  <line x1="291.234" y1="72.766" x2="295.477" y2="68.523" stroke="#4b605a" stroke-width="1" />
+  <line x1="305" y1="106" x2="311" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="291.234" y1="139.234" x2="295.477" y2="143.477" stroke="#4b605a" stroke-width="1" />
+  <line x1="258" y1="153" x2="258" y2="159" stroke="#4b605a" stroke-width="1" />
+  <line x1="224.766" y1="139.234" x2="220.523" y2="143.477" stroke="#4b605a" stroke-width="1" />
+  <line x1="211" y1="106" x2="205" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="224.766" y1="72.766" x2="220.523" y2="68.523" stroke="#4b605a" stroke-width="1" />
+  <path d="M 258.0 56.0 A 50 50 0 0 1 293.3553390593274 70.64466094067262" fill="none" stroke="#ab4627" stroke-width="5" />
+  <ellipse cx="258" cy="56" rx="4.1" ry="4.1" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <ellipse cx="293.355" cy="70.645" rx="2.6" ry="2.6" fill="#ffffff" stroke="#ab4627" stroke-width="1.3" />
+  <line x1="258" y1="65" x2="258" y2="32" stroke="#192f2b" stroke-width="1.1" />
+  <line x1="286.991" y1="77.009" x2="310.326" y2="53.674" stroke="#192f2b" stroke-width="1.1" />
+  <text x="258" y="112" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">whole arc</text>
+  <text x="429" y="16" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#192f2b" text-anchor="middle" font-weight="bold">Alice ahead</text>
+  <ellipse cx="429" cy="106" rx="65" ry="65" fill="none" stroke="#adbfba" stroke-width="0.9" />
+  <line x1="429" y1="44" x2="429" y2="38" stroke="#4b605a" stroke-width="1" />
+  <line x1="472.841" y1="62.159" x2="477.083" y2="57.917" stroke="#4b605a" stroke-width="1" />
+  <line x1="491" y1="106" x2="497" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="472.841" y1="149.841" x2="477.083" y2="154.083" stroke="#4b605a" stroke-width="1" />
+  <line x1="429" y1="168" x2="429" y2="174" stroke="#4b605a" stroke-width="1" />
+  <line x1="385.159" y1="149.841" x2="380.917" y2="154.083" stroke="#4b605a" stroke-width="1" />
+  <line x1="367" y1="106" x2="361" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="385.159" y1="62.159" x2="380.917" y2="57.917" stroke="#4b605a" stroke-width="1" />
+  <path d="M 474.96194077712556 60.03805922287441 A 65 65 0 0 1 494.0 106.0" fill="none" stroke="#216457" stroke-width="5" />
+  <ellipse cx="474.962" cy="60.038" rx="4.1" ry="4.1" fill="#216457" stroke="none" stroke-width="1.6" />
+  <ellipse cx="494" cy="106" rx="2.6" ry="2.6" fill="#ffffff" stroke="#216457" stroke-width="1.3" />
+  <ellipse cx="429" cy="106" rx="50" ry="50" fill="none" stroke="#adbfba" stroke-width="0.9" />
+  <line x1="429" y1="59" x2="429" y2="53" stroke="#4b605a" stroke-width="1" />
+  <line x1="462.234" y1="72.766" x2="466.477" y2="68.523" stroke="#4b605a" stroke-width="1" />
+  <line x1="476" y1="106" x2="482" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="462.234" y1="139.234" x2="466.477" y2="143.477" stroke="#4b605a" stroke-width="1" />
+  <line x1="429" y1="153" x2="429" y2="159" stroke="#4b605a" stroke-width="1" />
+  <line x1="395.766" y1="139.234" x2="391.523" y2="143.477" stroke="#4b605a" stroke-width="1" />
+  <line x1="382" y1="106" x2="376" y2="106" stroke="#4b605a" stroke-width="1" />
+  <line x1="395.766" y1="72.766" x2="391.523" y2="68.523" stroke="#4b605a" stroke-width="1" />
+  <path d="M 429.0 56.0 A 50 50 0 0 1 464.3553390593274 70.64466094067262" fill="none" stroke="#ab4627" stroke-width="5" />
+  <ellipse cx="429" cy="56" rx="4.1" ry="4.1" fill="#ab4627" stroke="none" stroke-width="1.6" />
+  <ellipse cx="464.355" cy="70.645" rx="2.6" ry="2.6" fill="#ffffff" stroke="#ab4627" stroke-width="1.3" />
+  <line x1="457.991" y1="77.009" x2="481.326" y2="53.674" stroke="#192f2b" stroke-width="1.1" />
+  <text x="429" y="112" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">1 setting</text>
+  <text x="258" y="198" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="middle" font-weight="normal">Alice outside, Dido inside.  Read clockwise from the solid dot.</text>
+</svg>

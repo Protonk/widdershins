@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="110" viewBox="0 0 516 110" role="img">
+  <title>Dido's record of five changes</title>
+  <text x="51" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">I take</text>
+  <line x1="17" y1="56" x2="85" y2="56" stroke="#4b605a" stroke-width="1" />
+  <text x="51" y="80" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">arm</text>
+  <text x="154" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">I hear</text>
+  <line x1="120" y1="56" x2="188" y2="56" stroke="#4b605a" stroke-width="1" />
+  <text x="154" y="80" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">ring</text>
+  <text x="257" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">I take</text>
+  <line x1="223" y1="56" x2="291" y2="56" stroke="#4b605a" stroke-width="1" />
+  <text x="257" y="80" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">arm</text>
+  <text x="360" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#216457" text-anchor="middle" font-weight="bold">I hear</text>
+  <line x1="326" y1="56" x2="394" y2="56" stroke="#4b605a" stroke-width="1" />
+  <text x="360" y="80" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">ring</text>
+  <text x="463" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#ab4627" text-anchor="middle" font-weight="bold">I take</text>
+  <line x1="429" y1="56" x2="497" y2="56" stroke="#4b605a" stroke-width="1" />
+  <text x="463" y="80" font-family="'Latin Modern Sans', sans-serif" font-size="11" fill="#4b605a" text-anchor="middle" font-weight="normal">arm</text>
+  <line x1="3" y1="101" x2="513" y2="101" stroke="#adbfba" stroke-width="0.75" />
+</svg>

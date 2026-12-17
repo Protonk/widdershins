@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="103" viewBox="0 0 516 103" role="img">
+  <title>Each guest answers the same three questions</title>
+  <rect x="0" y="0" width="253" height="99" fill="#e4efea" />
+  <text x="14" y="21" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#216457" text-anchor="start" font-weight="bold">Alice</text>
+  <line x1="14" y1="30" x2="240" y2="30" stroke="#216457" stroke-width="0.75" />
+  <text x="14" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">Other guest at</text>
+  <text x="131" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#216457" text-anchor="middle" font-weight="bold">A</text>
+  <text x="178" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#216457" text-anchor="middle" font-weight="bold">B</text>
+  <text x="225" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#216457" text-anchor="middle" font-weight="bold">C</text>
+  <text x="14" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">I accept</text>
+  <text x="131" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#216457" text-anchor="middle" font-weight="bold">B</text>
+  <text x="178" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#216457" text-anchor="middle" font-weight="bold">C</text>
+  <text x="225" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#216457" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="263" y="0" width="253" height="99" fill="#f7e6d8" />
+  <text x="277" y="21" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#ab4627" text-anchor="start" font-weight="bold">Dido</text>
+  <line x1="277" y1="30" x2="503" y2="30" stroke="#ab4627" stroke-width="0.75" />
+  <text x="277" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">Other guest at</text>
+  <text x="394" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#ab4627" text-anchor="middle" font-weight="bold">A</text>
+  <text x="441" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#ab4627" text-anchor="middle" font-weight="bold">B</text>
+  <text x="488" y="53" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#ab4627" text-anchor="middle" font-weight="bold">C</text>
+  <text x="277" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="12" fill="#192f2b" text-anchor="start" font-weight="normal">I accept</text>
+  <text x="394" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#ab4627" text-anchor="middle" font-weight="bold">B</text>
+  <text x="441" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#ab4627" text-anchor="middle" font-weight="bold">C</text>
+  <text x="488" y="81" font-family="'Latin Modern Sans', sans-serif" font-size="14" fill="#ab4627" text-anchor="middle" font-weight="bold">A</text>
+</svg>

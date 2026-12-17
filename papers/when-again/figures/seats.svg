@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="516" height="115" viewBox="0 0 516 115" role="img">
+  <title>Alice first, Dido second</title>
+  <rect x="3" y="0" width="80" height="110" fill="#e4efea" />
+  <text x="43" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">AB</text>
+  <ellipse cx="43" cy="39" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <ellipse cx="43" cy="39" rx="9" ry="9" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="43" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="64" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <rect x="56" y="70" width="16" height="16" fill="#ab4627" />
+  <text x="64" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="22" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <text x="22" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#4b605a" text-anchor="middle" font-weight="bold">C</text>
+  <line x1="25" y1="100" x2="61" y2="100" stroke="#4b605a" stroke-width="0.65" />
+  <rect x="89" y="0" width="80" height="110" fill="#e4efea" />
+  <text x="129" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">AC</text>
+  <ellipse cx="129" cy="39" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <ellipse cx="129" cy="39" rx="9" ry="9" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="129" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="150" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <text x="150" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#4b605a" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="108" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <rect x="100" y="70" width="16" height="16" fill="#ab4627" />
+  <text x="108" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <line x1="111" y1="100" x2="147" y2="100" stroke="#4b605a" stroke-width="0.65" />
+  <rect x="175" y="0" width="80" height="110" fill="#e4efea" />
+  <text x="215" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">BA</text>
+  <ellipse cx="215" cy="39" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <rect x="207" y="31" width="16" height="16" fill="#ab4627" />
+  <text x="215" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="236" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <ellipse cx="236" cy="78" rx="9" ry="9" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="236" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="194" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <text x="194" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#4b605a" text-anchor="middle" font-weight="bold">C</text>
+  <line x1="197" y1="100" x2="233" y2="100" stroke="#4b605a" stroke-width="0.65" />
+  <rect x="261" y="0" width="80" height="110" fill="#e4efea" />
+  <text x="301" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">BC</text>
+  <ellipse cx="301" cy="39" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <text x="301" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#4b605a" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="322" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <ellipse cx="322" cy="78" rx="9" ry="9" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="322" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="280" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <rect x="272" y="70" width="16" height="16" fill="#ab4627" />
+  <text x="280" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <line x1="283" y1="100" x2="319" y2="100" stroke="#4b605a" stroke-width="0.65" />
+  <rect x="347" y="0" width="80" height="110" fill="#e4efea" />
+  <text x="387" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">CA</text>
+  <ellipse cx="387" cy="39" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <rect x="379" y="31" width="16" height="16" fill="#ab4627" />
+  <text x="387" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="408" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <text x="408" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#4b605a" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="366" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <ellipse cx="366" cy="78" rx="9" ry="9" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="366" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <line x1="369" y1="100" x2="405" y2="100" stroke="#4b605a" stroke-width="0.65" />
+  <rect x="433" y="0" width="80" height="110" fill="#e4efea" />
+  <text x="473" y="17" font-family="'Latin Modern Sans', sans-serif" font-size="13" fill="#216457" text-anchor="middle" font-weight="bold">CB</text>
+  <ellipse cx="473" cy="39" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <text x="473" y="43" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#4b605a" text-anchor="middle" font-weight="bold">A</text>
+  <ellipse cx="494" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <rect x="486" y="70" width="16" height="16" fill="#ab4627" />
+  <text x="494" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+  <ellipse cx="452" cy="78" rx="11" ry="11" fill="#ffffff" stroke="#adbfba" stroke-width="1" />
+  <ellipse cx="452" cy="78" rx="9" ry="9" fill="#216457" stroke="none" stroke-width="1.6" />
+  <text x="452" y="82" font-family="'Latin Modern Sans', sans-serif" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+  <line x1="455" y1="100" x2="491" y2="100" stroke="#4b605a" stroke-width="0.65" />
+</svg>

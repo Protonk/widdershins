@@ -1,5 +1,6 @@
 import Widdershins.Observation
 import Widdershins.Returns
+import Widdershins.Seating
 import Widdershins.Home
 import Widdershins.HarmonicWire
 import Widdershins.HarmonicVisits
